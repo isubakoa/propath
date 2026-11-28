@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T16:52:17Z",
+  "generatedAt": "2026-11-28T20:07:47Z",
   "companies": {
     "adyen": {
       "roles": [
@@ -3393,6 +3393,22 @@
         "lastSeenAt": "2026-11-28"
       },
       {
+        "employer": "Deloitte",
+        "market": "Denmark",
+        "title": "Management Consultant, Strategy & Development",
+        "location": "Denmark",
+        "url": "https://jobs.smartrecruiters.com/DeloitteNordic/744000162500739",
+        "postedDate": "2026-11-28",
+        "source": "workindenmark",
+        "sources": [
+          "workindenmark"
+        ],
+        "sponsorshipSignal": [
+          "global talent"
+        ],
+        "lastSeenAt": "2026-11-28"
+      },
+      {
         "employer": "WORK Microwave GmbH",
         "market": "Germany",
         "title": "Product Manager (m/w/d) - Virtual/Digital SATCOM Solutions",
@@ -4531,6 +4547,20 @@
         "source": "arbetsformedlingen",
         "sources": [
           "arbetsformedlingen"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-11-28"
+      },
+      {
+        "employer": "BEC Financial Technologies",
+        "market": "Denmark",
+        "title": "Product Owner (Senior) - Identity & Access Management",
+        "location": "Denmark",
+        "url": "https://dk.linkedin.com/jobs/view/product-owner-senior-identity-access-management-at-bec-financial-technologies-4473756397?refId=OgGOlVPn0CoYzZiOWna3yw%3D%3D&trackingId=CiCUq90HyBNQoo0qqqtIhg%3D%3D",
+        "postedDate": "2026-11-22",
+        "source": "workindenmark",
+        "sources": [
+          "workindenmark"
         ],
         "sponsorshipSignal": [],
         "lastSeenAt": "2026-11-28"
@@ -6539,7 +6569,7 @@
         "employer": "Ambu",
         "market": "Denmark",
         "title": "Product Owner for AI development",
-        "location": "Denmark",
+        "location": "Ballerup, Denmark",
         "url": "https://dk.linkedin.com/jobs/view/product-owner-for-ai-development-at-ambu-4485463856?refId=J28JBVuPZVi%2F50QrQbXzAQ%3D%3D&trackingId=AtIuDnAvG0%2B61xTzDmls9Q%3D%3D",
         "postedDate": "2026-11-09",
         "source": "workindenmark",
@@ -10237,7 +10267,7 @@
         "country": "Netherlands",
         "url": "https://jobs.workinsouthholland.nl/jobs",
         "off": false,
-        "rows": 577,
+        "rows": 574,
         "pages": 46,
         "total": null,
         "error": null
@@ -10325,9 +10355,9 @@
         "country": "Denmark",
         "url": "https://workindenmark.jobnet.dk/find-job",
         "off": false,
-        "rows": 2116,
+        "rows": 2103,
         "pages": 22,
-        "total": 2116,
+        "total": 2103,
         "error": null
       },
       {
@@ -10369,7 +10399,7 @@
         "country": "Norway",
         "url": "https://arbeidsplassen.nav.no/stillinger?v=6&workLanguage=Engelsk",
         "off": false,
-        "rows": 265,
+        "rows": 266,
         "pages": 20,
         "total": null,
         "error": null
@@ -10380,9 +10410,9 @@
         "country": "Finland",
         "url": "https://www.myhelsinki.fi/hire-helsinki/",
         "off": false,
-        "rows": 645,
+        "rows": 646,
         "pages": 13,
-        "total": 645,
+        "total": 646,
         "error": null
       },
       {
@@ -10391,9 +10421,9 @@
         "country": "Finland",
         "url": "https://www.workinfinland.com/en/jobs",
         "off": false,
-        "rows": 1172,
+        "rows": 1173,
         "pages": 12,
-        "total": 1172,
+        "total": 1173,
         "error": null
       },
       {
@@ -10443,5 +10473,5 @@
       "Malta"
     ]
   },
-  "checkedAt": "2026-11-28T16:39:42Z"
+  "checkedAt": "2026-11-28T19:56:40Z"
 }
