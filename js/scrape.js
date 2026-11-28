@@ -5,7 +5,8 @@ import { dirname, join } from "path";
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = dirname(__filename);
-const SNAPSHOT_PATH = join(__dirname, "..", "data", "js-snapshot.json");
+const DATA_DIR = process.env.PP_DATA_DIR || join(__dirname, "..", "data");
+const SNAPSHOT_PATH = join(DATA_DIR, "js-snapshot.json");
 const DEBUG_DIR = join(__dirname, "debug");
 
 const ALWAYS_ALLOW = /(ux engineer|ui engineer|design engineer|design technologist|creative technologist|product marketing|marketing manager)/i;

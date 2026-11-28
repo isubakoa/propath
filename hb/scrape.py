@@ -11,7 +11,8 @@ from registry import HUB_IDS, hubs_off, run_talent_hubs
 from roles import (EXTRA_MARKETS, SEARCH_TERMS, build_fresh_roles, load_snapshot, merge_and_prune,
                    result_urls, set_hub_order, write_snapshot)
 
-OUTPUT_PATH = os.path.normpath(os.path.join(HERE, "..", "data", "hb-snapshot.json"))
+DATA_DIR = os.environ.get("PP_DATA_DIR") or os.path.join(HERE, "..", "data")
+OUTPUT_PATH = os.path.normpath(os.path.join(DATA_DIR, "hb-snapshot.json"))
 SCHEDULE_INTERVAL_HOURS = 2
 
 set_hub_order(HUB_IDS)

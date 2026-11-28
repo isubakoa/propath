@@ -1,7 +1,9 @@
 import json
+import os
 from pathlib import Path
 
-COMPANIES_JSON = Path(__file__).resolve().parent.parent / "data" / "companies.json"
+DATA_DIR = Path(os.environ.get("PP_DATA_DIR") or Path(__file__).resolve().parent.parent / "data")
+COMPANIES_JSON = DATA_DIR / "companies.json"
 
 with COMPANIES_JSON.open(encoding="utf-8") as _f:
     _ALL = json.load(_f)["companies"]
