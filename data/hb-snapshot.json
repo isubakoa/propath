@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T14:42:45Z",
+  "generatedAt": "2026-11-28T16:52:17Z",
   "companies": {
     "adyen": {
       "roles": [
@@ -3541,7 +3541,8 @@
         "postedDate": "2026-11-27",
         "source": "arbetsformedlingen",
         "sources": [
-          "arbetsformedlingen"
+          "arbetsformedlingen",
+          "skane"
         ],
         "sponsorshipSignal": [],
         "lastSeenAt": "2026-11-28"
@@ -4092,7 +4093,8 @@
         "postedDate": "2026-11-25",
         "source": "arbetsformedlingen",
         "sources": [
-          "arbetsformedlingen"
+          "arbetsformedlingen",
+          "skane"
         ],
         "sponsorshipSignal": [],
         "lastSeenAt": "2026-11-28"
@@ -5231,7 +5233,8 @@
         "postedDate": "2026-11-18",
         "source": "arbetsformedlingen",
         "sources": [
-          "arbetsformedlingen"
+          "arbetsformedlingen",
+          "skane"
         ],
         "sponsorshipSignal": [],
         "lastSeenAt": "2026-11-28"
@@ -5597,6 +5600,20 @@
         "source": "arbetsformedlingen",
         "sources": [
           "arbetsformedlingen"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-11-28"
+      },
+      {
+        "employer": "OrderYOYO",
+        "market": "Denmark",
+        "title": "Product Owner",
+        "location": "Denmark",
+        "url": "https://dk.linkedin.com/jobs/view/product-owner-at-orderyoyo-4489004506?refId=MoqqUf5iUcuy9MP5phQs6g%3D%3D&trackingId=eGZuIM3jThsfdCFCtjdUjA%3D%3D",
+        "postedDate": "2026-11-16",
+        "source": "workindenmark",
+        "sources": [
+          "workindenmark"
         ],
         "sponsorshipSignal": [],
         "lastSeenAt": "2026-11-28"
@@ -7637,7 +7654,8 @@
         "postedDate": "2026-10-26",
         "source": "arbetsformedlingen",
         "sources": [
-          "arbetsformedlingen"
+          "arbetsformedlingen",
+          "skane"
         ],
         "sponsorshipSignal": [],
         "lastSeenAt": "2026-11-28"
@@ -10219,7 +10237,7 @@
         "country": "Netherlands",
         "url": "https://jobs.workinsouthholland.nl/jobs",
         "off": false,
-        "rows": 576,
+        "rows": 577,
         "pages": 46,
         "total": null,
         "error": null
@@ -10307,9 +10325,9 @@
         "country": "Denmark",
         "url": "https://workindenmark.jobnet.dk/find-job",
         "off": false,
-        "rows": 2137,
+        "rows": 2116,
         "pages": 22,
-        "total": 2137,
+        "total": 2116,
         "error": null
       },
       {
@@ -10329,10 +10347,10 @@
         "country": "Sweden",
         "url": "https://skane.com/live-work/international-house/stem-jobportal/",
         "off": false,
-        "rows": 0,
-        "pages": 0,
-        "total": null,
-        "error": "page 1: no job list on the page (changed or blocked)"
+        "rows": 210,
+        "pages": 21,
+        "total": 210,
+        "error": null
       },
       {
         "id": "gothenburg",
@@ -10351,7 +10369,7 @@
         "country": "Norway",
         "url": "https://arbeidsplassen.nav.no/stillinger?v=6&workLanguage=Engelsk",
         "off": false,
-        "rows": 266,
+        "rows": 265,
         "pages": 20,
         "total": null,
         "error": null
@@ -10425,5 +10443,5 @@
       "Malta"
     ]
   },
-  "checkedAt": "2026-11-28T14:30:48Z"
+  "checkedAt": "2026-11-28T16:39:42Z"
 }
