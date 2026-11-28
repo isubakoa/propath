@@ -193,8 +193,9 @@ def run_li(coverage, get=None, sleep=time.sleep, now=time.time, variant=None):
             break
         if blocks_in_a_row >= LI_MAX_BLOCKS_IN_A_ROW or waited >= LI_MAX_BLOCK_WAIT_TOTAL_SECONDS:
             stopped = True
-            print(f"[li] {blocks_in_a_row} blocks in a row / {waited}s waited; "
-                  f"no more LI this run ({len(searches) - i} search(es) wait)", file=sys.stderr)
+            reason = (f"{blocks_in_a_row} blocks in a row" if blocks_in_a_row >= LI_MAX_BLOCKS_IN_A_ROW
+                      else f"{int(waited) // 60} min of block waits used (cap {LI_MAX_BLOCK_WAIT_TOTAL_SECONDS // 60} min)")
+            print(f"[li] stopped: {reason}; {len(searches) - i} search(es) wait for the next run", file=sys.stderr)
             break
         if i:
             sleep(random.uniform(*LI_PAUSE_SECONDS))

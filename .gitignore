@@ -14,5 +14,16 @@ __pycache__/
 *.pyc
 
 node_modules/
+package-lock.json
+npm-shrinkwrap.json
+yarn.lock
+pnpm-lock.yaml
+bun.lock
+bun.lockb
+
+Pipfile.lock
+poetry.lock
+uv.lock
+pdm.lock
 
 /js/debug/
