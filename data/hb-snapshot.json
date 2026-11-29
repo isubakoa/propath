@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T09:03:42Z",
+  "generatedAt": "2026-11-29T17:31:36Z",
   "companies": {
     "adyen": {
       "roles": [
@@ -3398,6 +3398,34 @@
         "title": "Product Manager with Solution Architecture Foundation (Asset Protection)",
         "location": "Aarhus, Denmark",
         "url": "https://jobs.systematic.com/job/Aarhus-C-Product-Manager-with-Solution-Architecture-Foundation-%28Asset-Protection%29-8000/1424277833/",
+        "postedDate": "2026-11-29",
+        "source": "workindenmark",
+        "sources": [
+          "workindenmark"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-11-29"
+      },
+      {
+        "employer": "Pandora",
+        "market": "Denmark",
+        "title": "Senior Manager, Product Merchandising, Pandora Sparkling - Interim",
+        "location": "Denmark",
+        "url": "https://careers.pandoragroup.com/senior-manager-product-merchandising-pandora-sparkling-interim/job/3D9C335361F516DD3C36499357CBA5E2",
+        "postedDate": "2026-11-29",
+        "source": "workindenmark",
+        "sources": [
+          "workindenmark"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-11-29"
+      },
+      {
+        "employer": "Pandora",
+        "market": "Denmark",
+        "title": "Manager, Product Management",
+        "location": "Denmark",
+        "url": "https://careers.pandoragroup.com/manager-product-management/job/9E9903E1BF0C8EF675AA2B03D3C0590E",
         "postedDate": "2026-11-29",
         "source": "workindenmark",
         "sources": [
@@ -10393,7 +10421,7 @@
         "country": "Netherlands",
         "url": "https://jobs.workinsouthholland.nl/jobs",
         "off": false,
-        "rows": 575,
+        "rows": 574,
         "pages": 46,
         "total": null,
         "error": null
@@ -10481,9 +10509,9 @@
         "country": "Denmark",
         "url": "https://workindenmark.jobnet.dk/find-job",
         "off": false,
-        "rows": 2121,
+        "rows": 2109,
         "pages": 22,
-        "total": 2121,
+        "total": 2109,
         "error": null
       },
       {
@@ -10492,7 +10520,7 @@
         "country": "Sweden",
         "url": "https://arbetsformedlingen.se/platsbanken",
         "off": false,
-        "rows": 455,
+        "rows": 454,
         "pages": 14,
         "total": null,
         "error": null
@@ -10525,7 +10553,7 @@
         "country": "Norway",
         "url": "https://arbeidsplassen.nav.no/stillinger?v=6&workLanguage=Engelsk",
         "off": false,
-        "rows": 262,
+        "rows": 263,
         "pages": 20,
         "total": null,
         "error": null
@@ -10536,9 +10564,9 @@
         "country": "Finland",
         "url": "https://www.myhelsinki.fi/hire-helsinki/",
         "off": false,
-        "rows": 640,
+        "rows": 639,
         "pages": 13,
-        "total": 640,
+        "total": 639,
         "error": null
       },
       {
@@ -10547,9 +10575,9 @@
         "country": "Finland",
         "url": "https://www.workinfinland.com/en/jobs",
         "off": false,
-        "rows": 1164,
+        "rows": 1163,
         "pages": 12,
-        "total": 1164,
+        "total": 1163,
         "error": null
       },
       {
@@ -10599,5 +10627,5 @@
       "Malta"
     ]
   },
-  "checkedAt": "2026-11-29T08:52:49Z"
+  "checkedAt": "2026-11-29T17:18:55Z"
 }
