@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T17:39:05.724Z",
+  "generatedAt": "2026-11-29T23:36:51.731Z",
   "companies": {
     "adyen": {
       "ok": true,
@@ -277,7 +277,7 @@
     },
     "bank-of-new-zealand-bnz": {
       "ok": true,
-      "found": 10,
+      "found": 11,
       "roles": []
     },
     "national-australia-bank-nab": {
@@ -586,18 +586,12 @@
     },
     "ericsson": {
       "ok": true,
-      "found": 15,
+      "found": 17,
       "roles": [
         {
-          "title": "Radio HW Design Power Amplifier",
-          "url": "https://jobs.ericsson.com/careers/job/563121776262128?domain=ericsson.com",
-          "location": "Yokohama, Japan",
-          "postedDate": null
-        },
-        {
-          "title": "New Grad-Board Power Design-BJ",
-          "url": "https://jobs.ericsson.com/careers/job/563121777172791?domain=ericsson.com",
-          "location": "Beijing, China",
+          "title": "Optical HW Design Engineer",
+          "url": "https://jobs.ericsson.com/careers/job/563121777320956?domain=ericsson.com",
+          "location": "Gothenburg, Sweden",
           "postedDate": null
         },
         {
@@ -607,9 +601,15 @@
           "postedDate": null
         },
         {
-          "title": "Radio Unit Design Lead",
-          "url": "https://jobs.ericsson.com/careers/job/563121777152640?domain=ericsson.com",
-          "location": "Yokohama, Japan",
+          "title": "Principal CAD RTL Methodology and Design Engineer",
+          "url": "https://jobs.ericsson.com/careers/job/563121777481794?domain=ericsson.com",
+          "location": "Flexible Location",
+          "postedDate": null
+        },
+        {
+          "title": "New Grad-Mechanical Design-Material",
+          "url": "https://jobs.ericsson.com/careers/job/563121777171640?domain=ericsson.com",
+          "location": "Beijing, China",
           "postedDate": null
         },
         {
@@ -619,35 +619,23 @@
           "postedDate": null
         },
         {
-          "title": "Radio HW Digital Design",
-          "url": "https://jobs.ericsson.com/careers/job/563121776262135?domain=ericsson.com",
-          "location": "Yokohama, Japan",
+          "title": "New Grad-Board Power Design-BJ",
+          "url": "https://jobs.ericsson.com/careers/job/563121777172791?domain=ericsson.com",
+          "location": "Beijing, China",
           "postedDate": null
         },
         {
-          "title": "Principal CAD RTL Methodology and Design Engineer",
-          "url": "https://jobs.ericsson.com/careers/job/563121777481794?domain=ericsson.com",
-          "location": "Flexible Location",
-          "postedDate": null
-        },
-        {
-          "title": "Optical HW Design Engineer",
-          "url": "https://jobs.ericsson.com/careers/job/563121777320956?domain=ericsson.com",
-          "location": "Gothenburg, Sweden",
+          "title": "RF Designer (m/f/d)",
+          "url": "https://jobs.ericsson.com/careers/job/563121777635579?domain=ericsson.com",
+          "location": "RO, Germany",
           "postedDate": null
         }
       ]
     },
     "vodafone": {
       "ok": true,
-      "found": 17,
+      "found": 19,
       "roles": [
-        {
-          "title": "Secure by Design Manager",
-          "url": "https://jobs.vodafone.com/careers/job/563018698117127?domain=vodafone.com",
-          "location": "Lisbon, Portugal",
-          "postedDate": null
-        },
         {
           "title": "Cloud Solution Design Engineer",
           "url": "https://jobs.vodafone.com/careers/job/563018682603570?domain=vodafone.com",
@@ -661,8 +649,26 @@
           "postedDate": null
         },
         {
-          "title": "Secure by Design Solution Expert",
-          "url": "https://jobs.vodafone.com/careers/job/563018698421674?domain=vodafone.com",
+          "title": "Secure by Design Manager",
+          "url": "https://jobs.vodafone.com/careers/job/563018698117127?domain=vodafone.com",
+          "location": "Lisbon, Portugal",
+          "postedDate": null
+        },
+        {
+          "title": "Secure by Design Solution Expert - VOIS",
+          "url": "https://jobs.vodafone.com/careers/job/563018697777815?domain=vodafone.com",
+          "location": "Pune, India",
+          "postedDate": null
+        },
+        {
+          "title": "VodafoneThree - Solution Design Authority (SD-WAN)",
+          "url": "https://jobs.vodafone.com/careers/job/563018698091320?domain=vodafone.com",
+          "location": "",
+          "postedDate": null
+        },
+        {
+          "title": "Secure by Design Ops (Network Security Risk Management)",
+          "url": "https://jobs.vodafone.com/careers/job/563018698419262?domain=vodafone.com",
           "location": "Pune, India",
           "postedDate": null
         },
@@ -676,48 +682,6 @@
           "title": "Secure by Design Manager Telecom Networks",
           "url": "https://jobs.vodafone.com/careers/job/563018698373038?domain=vodafone.com",
           "location": "Lisbon, Portugal",
-          "postedDate": null
-        },
-        {
-          "title": "IT Solution Design Authority",
-          "url": "https://jobs.vodafone.com/careers/job/563018698373909?domain=vodafone.com",
-          "location": "Lisbon, Portugal",
-          "postedDate": null
-        },
-        {
-          "title": "VodafoneThree - Fixed Network Lead Design Authority",
-          "url": "https://jobs.vodafone.com/careers/job/563018698416005?domain=vodafone.com",
-          "location": "Newbury, United Kingdom",
-          "postedDate": null
-        },
-        {
-          "title": "Praktikant IoT Solution Development & Design (m/w/d) in Düsseldorf",
-          "url": "https://jobs.vodafone.com/careers/job/563018675572200?domain=vodafone.com",
-          "location": "Düsseldorf, Germany",
-          "postedDate": null
-        },
-        {
-          "title": "VodafoneThree - Solution Design Authority (SD-WAN)",
-          "url": "https://jobs.vodafone.com/careers/job/563018698091320?domain=vodafone.com",
-          "location": "",
-          "postedDate": null
-        },
-        {
-          "title": "Secure by Design Manager, Satellite Networks",
-          "url": "https://jobs.vodafone.com/careers/job/563018698377633?domain=vodafone.com",
-          "location": "Lisbon, Portugal",
-          "postedDate": null
-        },
-        {
-          "title": "Secure by Design Ops (Network Security Risk Management)",
-          "url": "https://jobs.vodafone.com/careers/job/563018698419262?domain=vodafone.com",
-          "location": "Pune, India",
-          "postedDate": null
-        },
-        {
-          "title": "Secure by Design Solution Expert - VOIS",
-          "url": "https://jobs.vodafone.com/careers/job/563018697777815?domain=vodafone.com",
-          "location": "Pune, India",
           "postedDate": null
         }
       ]
@@ -838,7 +802,7 @@
     },
     "telenor": {
       "ok": true,
-      "found": 40,
+      "found": 37,
       "roles": [
         {
           "title": "Product Expert Network Security",
@@ -959,11 +923,18 @@
     "aegon": {
       "ok": true,
       "found": 21,
-      "roles": []
+      "roles": [
+        {
+          "title": "Director, Product Leader",
+          "url": "https://www.aegon.com/careers/vacancies/united-states/denver/sales-and-marketing/director-product-leader",
+          "location": "United States",
+          "postedDate": null
+        }
+      ]
     },
     "goldman-sachs": {
       "ok": true,
-      "found": 60,
+      "found": 59,
       "roles": [
         {
           "title": "GBM - Public Dept-London-Vice President-UX Designer – Design the Future of Operations Internal Workflow Platforms",
@@ -1057,7 +1028,7 @@
     },
     "vanderlande": {
       "ok": true,
-      "found": 229,
+      "found": 223,
       "roles": [
         {
           "title": "Mechanical Design Engineer",
@@ -1303,39 +1274,27 @@
       "found": 18,
       "roles": [
         {
-          "title": "Design Engineer Intern (Tamayouz Program)- Great opportunity for fresh Saudi graduates",
-          "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/529030",
-          "location": "Jeddah, Makkah al Mukarramah, Saudi Arabia",
-          "postedDate": null
-        },
-        {
           "title": "Degree Apprentice - Software Design Engineer",
           "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/527509",
           "location": "Congleton, Cheshire East, UNITED KINGDOM OF GREAT BRITAIN AND NORTHERN IRELAND",
           "postedDate": null
         },
         {
-          "title": "Electronics Design Summer Placement (3 months)",
-          "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/529191",
-          "location": "Congleton, Cheshire East, UNITED KINGDOM OF GREAT BRITAIN AND NORTHERN IRELAND",
+          "title": "Design Engineer Intern (Tamayouz Program)- Great opportunity for fresh Saudi graduates",
+          "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/529030",
+          "location": "Jeddah, Makkah al Mukarramah, Saudi Arabia",
+          "postedDate": null
+        },
+        {
+          "title": "AI Process Designer / Use Case Manager (w/m/d)",
+          "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/529658",
+          "location": "Munich, Bayern, Germany",
           "postedDate": null
         },
         {
           "title": "Electromechanical Design Intern (12 Months)",
           "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/527606",
           "location": "Congleton or Newport",
-          "postedDate": null
-        },
-        {
-          "title": "Electrical Design Engineer Schematic - COMOS, Eplan",
-          "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/522256",
-          "location": "Pune, Maharashtra, India",
-          "postedDate": null
-        },
-        {
-          "title": "Mechanical Design Engineer",
-          "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/529284",
-          "location": "Thane, Maharashtra, India",
           "postedDate": null
         },
         {
@@ -1357,27 +1316,27 @@
           "postedDate": null
         },
         {
-          "title": "Product quality manager",
-          "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/529467",
-          "location": "Thane, Maharashtra, India",
-          "postedDate": null
-        },
-        {
-          "title": "Senior Product Manager",
-          "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/526713",
-          "location": "Bellevue, Washington, United States of America",
-          "postedDate": null
-        },
-        {
           "title": "Senior Product Manager",
           "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/526716",
           "location": "",
           "postedDate": null
         },
         {
+          "title": "Product quality manager",
+          "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/529467",
+          "location": "Thane, Maharashtra, India",
+          "postedDate": null
+        },
+        {
           "title": "Principal Product Manager",
           "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/526691",
           "location": "",
+          "postedDate": null
+        },
+        {
+          "title": "Senior Product Manager",
+          "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/526713",
+          "location": "Bellevue, Washington, United States of America",
           "postedDate": null
         },
         {
@@ -1425,7 +1384,7 @@
     },
     "lebara": {
       "ok": true,
-      "found": 0,
+      "found": 2,
       "roles": []
     },
     "revolut": {
