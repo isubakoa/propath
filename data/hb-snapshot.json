@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T17:31:36Z",
+  "generatedAt": "2026-11-29T23:23:33Z",
   "companies": {
     "adyen": {
       "roles": [
@@ -3741,6 +3741,20 @@
         "source": "skane",
         "sources": [
           "skane"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-11-29"
+      },
+      {
+        "employer": "University of Agder",
+        "market": "Norway",
+        "title": "Researcher in Mooring Design and Analysis for Offshore Floating Solar Farms",
+        "location": "Grimstad, Norway",
+        "url": "https://arbeidsplassen.nav.no/stillinger/stilling/ed5ac5f5-92af-4786-849f-94c55c17ff3a",
+        "postedDate": "2026-11-27",
+        "source": "nav",
+        "sources": [
+          "nav"
         ],
         "sponsorshipSignal": [],
         "lastSeenAt": "2026-11-29"
@@ -8689,6 +8703,20 @@
         "lastSeenAt": "2026-11-29"
       },
       {
+        "employer": "AGO Jobs&HR",
+        "market": "Belgium",
+        "title": "Product Portfolio Manager",
+        "location": "Bevere, Belgium",
+        "url": "https://www.vdab.be/vindeenjob/vacatures/74713265",
+        "postedDate": "2026-09-29",
+        "source": "vdab",
+        "sources": [
+          "vdab"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-11-29"
+      },
+      {
         "employer": "Creative Clicks",
         "market": "Netherlands",
         "title": "Freelancer UX/UI Designer (Design Engineer)",
@@ -10162,20 +10190,6 @@
         "lastSeenAt": "2026-11-29"
       },
       {
-        "employer": "University of Agder",
-        "market": "Norway",
-        "title": "Researcher in Mooring Design and Analysis for Offshore Floating Solar Farms",
-        "location": "Grimstad, Norway",
-        "url": "https://arbeidsplassen.nav.no/stillinger/stilling/ed5ac5f5-92af-4786-849f-94c55c17ff3a",
-        "postedDate": null,
-        "source": "nav",
-        "sources": [
-          "nav"
-        ],
-        "sponsorshipSignal": [],
-        "lastSeenAt": "2026-11-29"
-      },
-      {
         "employer": "Company shown after Jobsplus sign-in",
         "market": "Malta",
         "title": "Senior Product Technologist (Category Product Technologist)",
@@ -10509,9 +10523,9 @@
         "country": "Denmark",
         "url": "https://workindenmark.jobnet.dk/find-job",
         "off": false,
-        "rows": 2109,
-        "pages": 22,
-        "total": 2109,
+        "rows": 2051,
+        "pages": 21,
+        "total": 2051,
         "error": null
       },
       {
@@ -10520,7 +10534,7 @@
         "country": "Sweden",
         "url": "https://arbetsformedlingen.se/platsbanken",
         "off": false,
-        "rows": 454,
+        "rows": 449,
         "pages": 14,
         "total": null,
         "error": null
@@ -10531,9 +10545,9 @@
         "country": "Sweden",
         "url": "https://skane.com/live-work/international-house/stem-jobportal/",
         "off": false,
-        "rows": 205,
-        "pages": 21,
-        "total": 205,
+        "rows": 199,
+        "pages": 20,
+        "total": 199,
         "error": null
       },
       {
@@ -10553,8 +10567,8 @@
         "country": "Norway",
         "url": "https://arbeidsplassen.nav.no/stillinger?v=6&workLanguage=Engelsk",
         "off": false,
-        "rows": 263,
-        "pages": 20,
+        "rows": 249,
+        "pages": 18,
         "total": null,
         "error": null
       },
@@ -10564,9 +10578,9 @@
         "country": "Finland",
         "url": "https://www.myhelsinki.fi/hire-helsinki/",
         "off": false,
-        "rows": 639,
+        "rows": 626,
         "pages": 13,
-        "total": 639,
+        "total": 626,
         "error": null
       },
       {
@@ -10575,7 +10589,7 @@
         "country": "Finland",
         "url": "https://www.workinfinland.com/en/jobs",
         "off": false,
-        "rows": 1163,
+        "rows": 1093,
         "pages": 12,
         "total": 1163,
         "error": null
@@ -10597,9 +10611,9 @@
         "country": "Lithuania",
         "url": "https://jobs.workinlithuania.com/",
         "off": false,
-        "rows": 207,
-        "pages": 18,
-        "total": 207,
+        "rows": 200,
+        "pages": 17,
+        "total": 201,
         "error": null
       },
       {
@@ -10627,5 +10641,5 @@
       "Malta"
     ]
   },
-  "checkedAt": "2026-11-29T17:18:55Z"
+  "checkedAt": "2026-11-29T23:12:44Z"
 }
