@@ -4,6 +4,8 @@ import arbetsformedlingen
 import brainport
 import gothenburg
 import hire_helsinki
+import job_bank
+import jobs_ireland
 import jobsplus
 import make_it_in_munich
 import make_it_in_the_north
@@ -18,6 +20,7 @@ import work_in_estonia
 import work_in_finland
 import work_in_lithuania
 import work_in_luxembourg
+import workforce_australia
 import workindenmark
 
 HUBS = [
@@ -59,6 +62,12 @@ HUBS = [
      "url": "https://jobs.workinlithuania.com/", "read": work_in_lithuania.read},
     {"id": "jobsplus", "name": "Jobsplus", "country": "Malta",
      "url": "https://jobsplus.gov.mt/vacancy", "read": jobsplus.read},
+    {"id": "workforceaustralia", "name": "Workforce Australia", "country": "Australia",
+     "url": "https://www.workforceaustralia.gov.au/individuals/jobs/search", "read": workforce_australia.read},
+    {"id": "jobbank", "name": "Job Bank", "country": "Canada",
+     "url": "https://www.jobbank.gc.ca/jobsearch/jobsearch", "read": job_bank.read},
+    {"id": "jobsireland", "name": "JobsIreland", "country": "Ireland",
+     "url": "https://jobsireland.ie/search-jobs", "read": jobs_ireland.read},
 ]
 HUB_IDS = [h["id"] for h in HUBS]
 assert len(set(HUB_IDS)) == len(HUB_IDS), "hub ids must be unique"

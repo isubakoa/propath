@@ -1,3 +1,4 @@
+import json
 import os
 import sys
 
@@ -10,6 +11,8 @@ import brainport
 import common
 import gothenburg
 import hire_helsinki
+import job_bank
+import jobs_ireland
 import jobsplus
 import make_it_in_munich
 import make_it_in_the_north
@@ -24,6 +27,7 @@ import work_in_estonia
 import work_in_finland
 import work_in_lithuania
 import work_in_luxembourg
+import workforce_australia
 import workindenmark
 from registry import HUB_IDS, HUBS, run_talent_hubs
 from roles import (CANONICAL_MARKETS, SEARCHED_MARKETS, SOURCE_PRECEDENCE, build_fresh_roles,
@@ -319,7 +323,7 @@ rows, health = gothenburg.read(sleep=NO_SLEEP, search=no_answer)
 check("missing search answer reported", health["error"], "'product manager' page 1: Timeout 30000ms exceeded")
 
 print("-- registry, switches, markets --")
-check("19 hubs", len(HUB_IDS), 19)
+check("22 hubs", len(HUB_IDS), 22)
 check("every hub's country is a market", all(h["country"] in CANONICAL_MARKETS for h in HUBS), True)
 HUB_ONLY = ("Finland", "Estonia", "Austria", "Denmark", "Sweden", "Norway", "Belgium", "Luxembourg", "Lithuania", "Malta")
 check("hub-only countries aren't searched", [c for c in HUB_ONLY if c in SEARCHED_MARKETS], [])
@@ -498,6 +502,130 @@ def jp_one_page(query, page):
 rows, health = jobsplus.read(sleep=NO_SLEEP, fragment=jp_one_page)
 check("all 12 on page 1 -> no click for a page 2 that doesn't exist", [p for q, p in jp_calls if q == "design"], [1])
 check("...and no error", (len(rows), health["error"]), (12, None))
+
+print("-- Workforce Australia --")
+
+
+def wa_vacancy(i, title="Senior UX Designer", suburb="SYDNEY"):
+    return {"result": {"vacancyId": 2355000000 + i, "title": title, "employerName": "ACME DIGITAL PTY LTD",
+                       "suburb": suburb, "creationDate": "2026-11-29T10:00:00.12", "description": "Design our app."}}
+
+
+def wa_answer(script):
+    def answer(method, url, kw):
+        step = script.pop(0)
+        return step(kw["params"]) if callable(step) else step
+    return answer
+
+
+http = FakeHttp(wa_answer([lambda p: Resp(200, {"totalCount": 150, "results": [wa_vacancy(i) for i in range(100)]}),
+                           lambda p: Resp(200, {"totalCount": 150, "results": [wa_vacancy(100 + i) for i in range(50)]})]
+                          + [Resp(200, {"totalCount": 0, "results": []})] * len(workforce_australia.QUERIES)))
+waits = []
+rows, health = workforce_australia.read(http=http, sleep=waits.append)
+check("first query paged to 150, then one page per other query",
+      [(c[2]["params"]["searchText"], c[2]["params"]["pageNumber"]) for c in http.calls][:3],
+      [("ux designer", 1), ("ux designer", 2), ("product designer", 1)])
+check("row", (len(rows), rows[0]["job_url"], rows[0]["company"], rows[0]["location"], rows[0]["date_posted"]),
+      (150, "https://www.workforceaustralia.gov.au/individuals/jobs/details/2355000000", "Acme Digital Pty Ltd",
+       "Sydney, Australia", "2026-11-29"))
+check("paced between queries", waits.count(workforce_australia.PAUSE_SECONDS) >= len(workforce_australia.QUERIES) - 1, True)
+
+http = FakeHttp(wa_answer([Resp(200, {"totalCount": 2, "results": [wa_vacancy(1, "UX Designer - Remote (TEST Job)"),
+                                                                    wa_vacancy(2, "Product Owner", "")]})]
+                          + [Resp(429), Resp(200, {"totalCount": 0, "results": []})]
+                          + [Resp(200, {"totalCount": 0, "results": []})] * len(workforce_australia.QUERIES)))
+waits = []
+rows, health = workforce_australia.read(http=http, sleep=waits.append)
+check("test ads skipped; no suburb -> Australia", [(r["title"], r["location"]) for r in rows], [("Product Owner", "Australia")])
+check("rate limit: waits, asks again, no error", (workforce_australia.RATE_LIMIT_WAIT_SECONDS in waits, health["error"]), (True, None))
+
+
+class FakePage:
+    def __init__(self):
+        self.visited, self.fetched = [], []
+
+    def goto(self, url, **kw):
+        self.visited.append(url)
+
+    def evaluate(self, js, url):
+        self.fetched.append(url)
+        return {"status": 200, "text": json.dumps({"totalCount": 1, "results": [wa_vacancy(len(self.fetched))]})}
+
+
+fake_page = FakePage()
+
+
+def fake_browser_runner(collector, read_with):
+    read_with(type("B", (), {"page": fake_page})())
+
+
+rows, health = workforce_australia.read(http=FakeHttp(lambda m, u, k: Resp(403)), sleep=NO_SLEEP,
+                                        browser_runner=fake_browser_runner)
+check("refused directly -> read through the browser on the search page",
+      (fake_page.visited, len(fake_page.fetched), "searchText=ux+designer" in fake_page.fetched[0], len(rows), health["error"]),
+      ([workforce_australia.SEARCH_PAGE], len(workforce_australia.QUERIES), True, len(workforce_australia.QUERIES), None))
+rows, health = workforce_australia.read(http=FakeHttp(lambda m, u, k: Resp(500)), sleep=NO_SLEEP)
+check("other failure reported", health["error"], "'ux designer' page 1: HTTP 500")
+
+print("-- Job Bank --")
+
+
+def jb_article(i, title="product manager", where="London (ON)"):
+    return (f'<article id="article-5075{i:04d}" class="action-buttons"><a href="/jobsearch/jobposting/5075{i:04d}?source=searchresults" '
+            f'class="resultJobItem"><h3 class="title"><span class="flag"> </span><span class="noctitle"> {title} </span></h3>'
+            f'<ul class="list-unstyled"><li class="date">November 18, 2026 </li><li class="business">LYNKED Inc.</li>'
+            f'<li class="location"><span class="wb-inv">Location</span> {where} </li></ul></a></article>')
+
+
+def jb_answer(method, url, kw):
+    p = kw["params"]
+    if p["searchstring"] == "product manager":
+        n = 25 if p["page"] == 1 else 3
+        return Resp(200, text="<h2>28 results</h2>" + "".join(jb_article(p["page"] * 100 + i) for i in range(n)))
+    if p["searchstring"] == "ui designer":
+        return Resp(200, text="<h2>1 result</h2>" + jb_article(900, "User interface (UI) designer", "Vancouver (BC)"))
+    return Resp(200, text="<h2>0 results</h2>")
+
+
+http = FakeHttp(jb_answer)
+rows, health = job_bank.read(http=http, sleep=NO_SLEEP)
+check("full first page -> page 2; other queries one page",
+      [(c[2]["params"]["searchstring"], c[2]["params"]["page"]) for c in http.calls][:3],
+      [("product manager", 1), ("product manager", 2), ("product owner", 1)])
+check("row", (len(rows), rows[0]["job_url"], rows[0]["company"], rows[0]["location"], rows[0]["date_posted"], rows[-1]["location"]),
+      (29, "https://www.jobbank.gc.ca/jobsearch/jobposting/50750100", "LYNKED Inc.", "London, Canada", "2026-11-18",
+       "Vancouver, Canada"))
+check("no error", health["error"], None)
+rows, health = job_bank.read(http=FakeHttp(lambda m, u, k: Resp(200, text="<html>Access denied</html>")), sleep=NO_SLEEP)
+check("page without a result list reported", health["error"], "'product manager' page 1: no result list in the page (changed or blocked)")
+
+print("-- JobsIreland --")
+
+
+def ji_job(i, title="Senior Product Designer", company="Fexco", city="Blackrock", county="Co. Dublin", active=True):
+    return {"id": f"abc{i}", "positionTitle": title, "companyName": company, "active": active, "datePosted": "2026-11-30",
+            "location": {"CITY": city, "COUNTY": county, "COUNTRY": "CTY109"}}
+
+
+def ji_answer(method, url, kw):
+    offset = kw["params"]["offset"]
+    if offset == 0:
+        return Resp(200, {"totalCount": 1003, "data": [ji_job(i) for i in range(1000)]})
+    return Resp(200, {"totalCount": 1003, "data": [ji_job(1000, "UX Lead", None, "N/A", "Galway"),
+                                                   ji_job(1001, "Product Owner", "Acme", "Athenry,", "Galway"),
+                                                   ji_job(1002, active=False)]})
+
+
+http = FakeHttp(ji_answer)
+rows, health = jobs_ireland.read(http=http, sleep=NO_SLEEP)
+check("pages by 1000 until the total", [c[2]["params"]["offset"] for c in http.calls], [0, 1000])
+check("row", (rows[0]["job_url"], rows[0]["location"], rows[0]["date_posted"]),
+      ("https://jobsireland.ie/search-jobs/description?jobId=abc0", "Blackrock, Ireland", "2026-11-30"))
+check("hidden company, county when no city, stray comma, inactive dropped",
+      [(r["company"], r["location"]) for r in rows[1000:]],
+      [(jobs_ireland.COMPANY_HIDDEN, "Galway, Ireland"), ("Acme", "Athenry, Ireland")])
+check("health", (health["rows"], health["total"], health["error"]), (1002, 1003, None))
 
 print("-- Brainport (browser answers faked) --")
 bp_calls = []
