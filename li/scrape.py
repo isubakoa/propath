@@ -9,7 +9,7 @@ from datetime import datetime, timezone
 
 from companies import COMPANIES, ALIASES
 from match import build_index
-from roles import SEARCH_TERMS, SEARCHED_MARKETS, build_fresh_roles, load_snapshot, merge_and_prune, result_urls, write_snapshot
+from roles import SEARCH_TERMS, SEARCHED_MARKETS, UNSEARCHED_MARKETS, build_fresh_roles, load_snapshot, merge_and_prune, result_urls, write_snapshot
 
 DATA_DIR = os.environ.get("PP_DATA_DIR") or os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "data")
 OUTPUT_PATH = os.path.normpath(os.path.join(DATA_DIR, "li-snapshot.json"))
@@ -17,21 +17,21 @@ OUTPUT_PATH = os.path.normpath(os.path.join(DATA_DIR, "li-snapshot.json"))
 LOCATIONS = [
     "Singapore",
     "Hong Kong",
-    "New Zealand",
     "Australia",
     "Netherlands",
     "Italy",
     "Germany",
     "United Kingdom",
-    "Ireland",
+    "Canada",
     "Kuala Lumpur, Malaysia",
     "Dubai, United Arab Emirates",
 ]
 
 PRIORITY_LOCATIONS = [
     "Singapore",
-    "Dubai, United Arab Emirates",
     "Netherlands",
+    "Germany",
+    "Dubai, United Arab Emirates",
 ]
 assert all(loc in LOCATIONS for loc in PRIORITY_LOCATIONS), \
     "PRIORITY_LOCATIONS must be an exact subset of LOCATIONS"
@@ -50,13 +50,12 @@ assert list(dict.fromkeys(_canonical_market_name(loc) for loc in LOCATIONS)) == 
 INDEED_COUNTRY = {
     "Singapore": "Singapore",
     "Hong Kong": "Hong Kong",
-    "New Zealand": "New Zealand",
     "Australia": "Australia",
     "Netherlands": "Netherlands",
     "Italy": "Italy",
     "Germany": "Germany",
     "United Kingdom": "UK",
-    "Ireland": "Ireland",
+    "Canada": "Canada",
     "Kuala Lumpur, Malaysia": "Malaysia",
     "Dubai, United Arab Emirates": "United Arab Emirates",
 }
@@ -362,6 +361,7 @@ def main():
 
     snapshot["openMarket"].update({
         "searchedMarkets": list(SEARCHED_MARKETS),
+        "unsearchedMarkets": list(UNSEARCHED_MARKETS),
         "searchTerms": list(SEARCH_TERMS),
         "priorityMarkets": [_canonical_market_name(loc) for loc in PRIORITY_LOCATIONS],
         "runEveryHours": round(run_gap, 1),

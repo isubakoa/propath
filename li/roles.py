@@ -117,11 +117,12 @@ def sponsorship_signal(description):
     return hits
 
 
-SEARCHED_MARKETS = ["Singapore", "Hong Kong", "New Zealand", "Australia", "Netherlands", "Italy", "Germany",
-                    "United Kingdom", "Ireland", "Malaysia", "United Arab Emirates"]
+SEARCHED_MARKETS = ["Singapore", "Hong Kong", "Australia", "Netherlands", "Italy", "Germany",
+                    "United Kingdom", "Canada", "Malaysia", "United Arab Emirates"]
 EXTRA_MARKETS = ["Finland", "Estonia", "Austria", "Denmark", "Sweden", "Norway", "Belgium", "Luxembourg",
                  "Lithuania", "Malta"]
-CANONICAL_MARKETS = SEARCHED_MARKETS + EXTRA_MARKETS
+UNSEARCHED_MARKETS = ["Ireland", "New Zealand"]
+CANONICAL_MARKETS = SEARCHED_MARKETS + EXTRA_MARKETS + UNSEARCHED_MARKETS
 
 MARKET_ALIASES = {
     "United Arab Emirates": ["uae"],
@@ -180,6 +181,8 @@ CITY_ALIASES = {
     "kuala lumpur": "Malaysia",
     "dublin": "Ireland", "cork": "Ireland",
     "auckland": "New Zealand", "wellington": "New Zealand", "christchurch": "New Zealand",
+    "toronto": "Canada", "vancouver": "Canada", "montreal": "Canada", "montréal": "Canada",
+    "calgary": "Canada", "ottawa": "Canada", "mississauga": "Canada", "edmonton": "Canada",
     "blackpool": "United Kingdom",
     "dubai": "United Arab Emirates",
 }
