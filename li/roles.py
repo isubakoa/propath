@@ -412,7 +412,7 @@ def result_urls(rows):
 
 
 def merge_and_prune(existing, fresh_roles, today_iso, fresh_open_market_roles=None, debug=False, keep_sources=None,
-                    seen_urls=None):
+                    seen_urls=None, stats_out=None):
     cutoff = (datetime.now(timezone.utc) - timedelta(days=EXPIRY_DAYS)).strftime("%Y-%m-%d")
     fresh_open_market_roles = fresh_open_market_roles or {}
     seen_urls = seen_urls or set()
@@ -441,6 +441,8 @@ def merge_and_prune(existing, fresh_roles, today_iso, fresh_open_market_roles=No
     kept_open_market_items, om_stats = _merge_identity_roles(
         existing_open_market_items, fresh_open_market_roles, cutoff
     )
+    if stats_out is not None:
+        stats_out.update(added=stats["added"] + om_stats["added"], updated=stats["updated"] + om_stats["updated"])
     open_market_roles_out = [role for _, role in kept_open_market_items]
     open_market_roles_out.sort(key=lambda r: (r.get("postedDate") or "", r.get("lastSeenAt") or ""), reverse=True)
 

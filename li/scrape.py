@@ -334,12 +334,16 @@ def snapshot_lock(path=OUTPUT_PATH):
         yield
 
 
-def merge_rows_into(existing, rows, debug=False):
+def merge_rows_into(existing, rows, debug=False, counts=None):
     index = build_index(COMPANIES, ALIASES)
     today_iso = datetime.now(timezone.utc).strftime("%Y-%m-%d")
     fresh_roles, fresh_open_market_roles = build_fresh_roles(rows, index, today_iso, debug=debug)
+    merge_stats = {}
     snapshot = merge_and_prune(existing, fresh_roles, today_iso, fresh_open_market_roles=fresh_open_market_roles,
-                               debug=debug, keep_sources={"li", "indeed", "bayt"}, seen_urls=result_urls(rows))
+                               debug=debug, keep_sources={"li", "indeed", "bayt"}, seen_urls=result_urls(rows),
+                               stats_out=merge_stats)
+    if counts is not None:
+        counts.update(found=len(rows), relevant=len(fresh_roles) + len(fresh_open_market_roles), new=merge_stats.get("added", 0))
     for key, value in existing.items():
         snapshot.setdefault(key, value)
     for key, value in (existing.get("openMarket") or {}).items():
@@ -378,7 +382,9 @@ def run_indeed_all(every_hours, debug=False, scrape=None):
     print(f"[scrape] {len(indeed_rows)} raw Indeed results this run")
     with snapshot_lock():
         existing = load_snapshot(OUTPUT_PATH)
-        snapshot = merge_rows_into(existing, indeed_rows, debug=debug)
+        counts = {}
+        snapshot = merge_rows_into(existing, indeed_rows, debug=debug, counts=counts)
+        indeed_health.update(relevant=counts["relevant"], new=counts["new"])
         om = snapshot["openMarket"]
         for key in ("fullCycleHours", "prioritySweepHours"):
             om.pop(key, None)
@@ -396,6 +402,7 @@ def run_indeed_all(every_hours, debug=False, scrape=None):
             print(f"[debug] {len(om['roles'])} open-market roles — not written (--debug mode)", file=sys.stderr)
             return snapshot
         write_snapshot(OUTPUT_PATH, snapshot)
+    print(f"[scrape] Indeed this run: {counts['found']} found, {counts['relevant']} relevant, {counts['new']} new to the list")
     print(f"[scrape] wrote {OUTPUT_PATH}: {len(snapshot['openMarket']['roles'])} open-market roles")
     return snapshot
 
@@ -440,6 +447,7 @@ def trickle_health(state, coverage, searches, now_epoch):
     return {
         "mode": "trickle", "searches": len(searches), "done12h": len(ok12), "refusedToday": refused,
         "lastAt": last.get("at"), "lastMarket": last.get("loc"), "lastStatus": last.get("status"), "lastCards": last.get("cards"),
+        "lastRelevant": last.get("relevant"), "lastNew": last.get("new"),
         "pausedUntil": state.get("pausedUntil"), "nextAt": state.get("nextAt"),
         "roundDone": len((state.get("round") or {}).get("done", [])),
         "stalestHours": round(stalest, 1) if stalest is not None else None,
@@ -473,7 +481,7 @@ def run_li_trickle_step(force=False, state_path=TRICKLE_STATE_PATH, get=None, no
     if get is None:
         variant = rand.choice(VARIANTS)
         get = open_session(variant)
-    entry = {"at": _iso_utc(t), "loc": location, "g": groups.index(keywords), "windowH": round(window / 3600, 1)}
+    entry = {"at": _iso_utc(t), "loc": location, "g": groups.index(keywords), "windowH": round(window / 3600, 1), "variant": variant}
     rows = []
     try:
         found, _ = search(get, keywords, location, window)
@@ -500,7 +508,11 @@ def run_li_trickle_step(force=False, state_path=TRICKLE_STATE_PATH, get=None, no
     with snapshot_lock():
         snapshot = load_snapshot(OUTPUT_PATH)
         if rows:
-            snapshot = merge_rows_into(snapshot, rows)
+            counts = {}
+            snapshot = merge_rows_into(snapshot, rows, counts=counts)
+            entry.update(relevant=counts["relevant"], new=counts["new"])
+        elif entry["status"] == "ok":
+            entry.update(relevant=0, new=0)
         snapshot.setdefault("openMarket", {"roles": []})
         cov = dict(snapshot.get("liCoverage") or {})
         if entry["status"] == "ok":
@@ -517,10 +529,11 @@ def run_li_trickle_step(force=False, state_path=TRICKLE_STATE_PATH, get=None, no
 
     where = f"{location} (keyword group {entry['g'] + 1} of {len(groups)})"
     if entry["status"] == "ok":
-        print(f"[li-trickle] {where}: {entry['cards']} job(s) in the last {entry['windowH']} h"
-              f"{' via ' + variant if variant else ''}; next search {state['nextAt']}")
+        print(f"[li-trickle] {where}: {entry['cards']} found, {entry['relevant']} relevant, {entry['new']} new to the list "
+              f"(looked back {entry['windowH']} h{', via ' + variant if variant else ''}); next search {state['nextAt']}")
     elif entry["status"] == "refused":
-        print(f"[li-trickle] {where}: LinkedIn refused (HTTP {entry.get('http')}); pausing LinkedIn until {state['pausedUntil']}")
+        print(f"[li-trickle] {where}: LinkedIn refused (HTTP {entry.get('http')}{', via ' + variant if variant else ''}); "
+              f"pausing LinkedIn until {state['pausedUntil']}")
     else:
         print(f"[li-trickle] {where}: failed ({entry['error']}); next search {state['nextAt']}")
     return entry["status"]

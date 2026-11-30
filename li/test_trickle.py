@@ -88,6 +88,9 @@ check("Indeed health kept", snap()["openMarket"]["sourceHealth"]["indeed"], {"se
 check("trickle health written", snap()["openMarket"]["sourceHealth"]["li"]["mode"], "trickle")
 check("trickle settings written", snap()["openMarket"]["liTrickle"]["searches"], len(searches))
 check("roles merged into the open market", len(snap()["openMarket"]["roles"]) > 0, True)
+first = state()["log"][0]
+check("each search records found / relevant / new", (first["cards"], first["relevant"] <= first["cards"], "new" in first), (1, True, True))
+check("health carries the last search's relevant and new counts", "lastNew" in snap()["openMarket"]["sourceHealth"]["li"], True)
 
 print("-- pacing --")
 n = len(calls)
@@ -135,6 +138,7 @@ check("priority markets searched first", {loc for _, loc in seen[:len(PRIORITY_L
 check("LinkedIn coverage kept", after["liCoverage"], before["liCoverage"])
 check("LinkedIn health kept", after["openMarket"]["sourceHealth"]["li"], before["openMarket"]["sourceHealth"]["li"])
 check("Indeed health replaced", after["openMarket"]["sourceHealth"]["indeed"]["searches"], len(seen))
+check("Indeed health counts relevant and new", "new" in after["openMarket"]["sourceHealth"]["indeed"], True)
 check("full-sweep flag set", after["openMarket"]["indeedFullSweep"], True)
 check("run gap recorded", after["openMarket"]["runEveryHours"], 3)
 check("rotation fields dropped", "fullCycleHours" in after["openMarket"], False)
