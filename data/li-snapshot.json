@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T00:11:46Z",
+  "generatedAt": "2026-11-30T04:47:30Z",
   "companies": {
     "google": {
       "roles": [
@@ -4063,7 +4063,7 @@
             "indeed"
           ],
           "sponsorshipSignal": [],
-          "lastSeenAt": "2026-11-29"
+          "lastSeenAt": "2026-11-30"
         },
         {
           "title": "Product Manager, Pricing Experience",
@@ -6554,7 +6554,7 @@
             "indeed"
           ],
           "sponsorshipSignal": [],
-          "lastSeenAt": "2026-11-29"
+          "lastSeenAt": "2026-11-30"
         },
         {
           "title": "Corporate Actions Product Manager",
@@ -7253,7 +7253,7 @@
             "indeed"
           ],
           "sponsorshipSignal": [],
-          "lastSeenAt": "2026-11-29"
+          "lastSeenAt": "2026-11-30"
         },
         {
           "title": "Care Strategy Lead",
@@ -7265,7 +7265,7 @@
             "indeed"
           ],
           "sponsorshipSignal": [],
-          "lastSeenAt": "2026-11-29"
+          "lastSeenAt": "2026-11-30"
         },
         {
           "title": "Lead Product Manager, Landing Pages",
@@ -7718,7 +7718,7 @@
             "indeed"
           ],
           "sponsorshipSignal": [],
-          "lastSeenAt": "2026-11-29"
+          "lastSeenAt": "2026-11-30"
         }
       ]
     },
@@ -8377,7 +8377,7 @@
             "indeed"
           ],
           "sponsorshipSignal": [],
-          "lastSeenAt": "2026-11-29"
+          "lastSeenAt": "2026-11-30"
         },
         {
           "title": "Senior Solution Designer",
@@ -11390,10 +11390,54 @@
           "lastSeenAt": "2026-11-29"
         }
       ]
+    },
+    "spark-nz": {
+      "roles": [
+        {
+          "title": "CX Strategy & Innovation Lead",
+          "location": "Auckland, New Zealand",
+          "url": "https://www.linkedin.com/jobs/view/4495622798",
+          "postedDate": "2026-11-29",
+          "source": "li",
+          "sources": [
+            "li"
+          ],
+          "sponsorshipSignal": [],
+          "lastSeenAt": "2026-11-30"
+        }
+      ]
     }
   },
   "openMarket": {
     "roles": [
+      {
+        "employer": "Pedders Suspension and Brakes",
+        "market": "Australia",
+        "title": "Creative Strategy and Design Manager",
+        "location": "Dandenong, VIC, Australia",
+        "url": "https://au.indeed.com/viewjob?jk=b21acea00d1cb781",
+        "postedDate": "2026-11-30",
+        "source": "indeed",
+        "sources": [
+          "indeed"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-11-30"
+      },
+      {
+        "employer": "Resonate Solutions Pty Limited",
+        "market": "Australia",
+        "title": "Product Designer",
+        "location": "North Sydney, NSW, Australia",
+        "url": "https://au.indeed.com/viewjob?jk=da17cbdf2d6cae86",
+        "postedDate": "2026-11-30",
+        "source": "indeed",
+        "sources": [
+          "indeed"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-11-30"
+      },
       {
         "employer": "WHOOSHPRO PTE. LTD.",
         "market": "Singapore",
@@ -11564,6 +11608,90 @@
         "lastSeenAt": "2026-11-30"
       },
       {
+        "employer": "FeedbackFruits",
+        "market": "Netherlands",
+        "title": "Product Manager",
+        "location": "Amsterdam, North Holland, Netherlands",
+        "url": "https://www.linkedin.com/jobs/view/4495614501",
+        "postedDate": "2026-11-29",
+        "source": "li",
+        "sources": [
+          "li"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-11-30"
+      },
+      {
+        "employer": "Lely",
+        "market": "Netherlands",
+        "title": "Teamlead Project Manager Product Development",
+        "location": "Maassluis, South Holland, Netherlands",
+        "url": "https://www.linkedin.com/jobs/view/4472220628",
+        "postedDate": "2026-11-29",
+        "source": "li",
+        "sources": [
+          "li"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-11-30"
+      },
+      {
+        "employer": "Kami",
+        "market": "New Zealand",
+        "title": "Product Design and Experience Manager",
+        "location": "Auckland, Auckland, New Zealand",
+        "url": "https://www.linkedin.com/jobs/view/4495646510",
+        "postedDate": "2026-11-29",
+        "source": "li",
+        "sources": [
+          "li"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-11-30"
+      },
+      {
+        "employer": "Southern Cross Health Insurance",
+        "market": "New Zealand",
+        "title": "Product Manager",
+        "location": "Auckland, Auckland, New Zealand",
+        "url": "https://www.linkedin.com/jobs/view/4494288816",
+        "postedDate": "2026-11-29",
+        "source": "li",
+        "sources": [
+          "li"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-11-30"
+      },
+      {
+        "employer": "Deloitte",
+        "market": "New Zealand",
+        "title": "Consultant / Senior Consultant - Strategy & Business Design",
+        "location": "Wellington, Wellington, New Zealand",
+        "url": "https://www.linkedin.com/jobs/view/4444233380",
+        "postedDate": "2026-11-29",
+        "source": "li",
+        "sources": [
+          "li"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-11-30"
+      },
+      {
+        "employer": "Monks",
+        "market": "Netherlands",
+        "title": "Strategy Director",
+        "location": "Amsterdam Area",
+        "url": "https://www.linkedin.com/jobs/view/4480545616",
+        "postedDate": "2026-11-29",
+        "source": "li",
+        "sources": [
+          "li"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-11-30"
+      },
+      {
         "employer": "JPC TEXSON LTD",
         "market": "Hong Kong",
         "title": "INTERIOR DESIGN DIRECTOR - Award-Winning Luxury Interior Design Firm - hotel & high-end residential (Mongkok)",
@@ -11696,20 +11824,6 @@
         "title": "FS Business Consulting - Strategy and Operations Transformation - Manager - Dublin",
         "location": "Dublin 2, County Dublin, Ireland",
         "url": "https://www.linkedin.com/jobs/view/4443821072",
-        "postedDate": "2026-11-29",
-        "source": "li",
-        "sources": [
-          "li"
-        ],
-        "sponsorshipSignal": [],
-        "lastSeenAt": "2026-11-29"
-      },
-      {
-        "employer": "FeedbackFruits",
-        "market": "Netherlands",
-        "title": "Product Manager",
-        "location": "Amsterdam, North Holland, Netherlands",
-        "url": "https://www.linkedin.com/jobs/view/4495614501",
         "postedDate": "2026-11-29",
         "source": "li",
         "sources": [
@@ -13002,20 +13116,6 @@
         "lastSeenAt": "2026-11-28"
       },
       {
-        "employer": "Lely",
-        "market": "Netherlands",
-        "title": "Teamlead Project Manager Product Development",
-        "location": "Maassluis, South Holland, Netherlands",
-        "url": "https://www.linkedin.com/jobs/view/4472230377",
-        "postedDate": "2026-11-28",
-        "source": "li",
-        "sources": [
-          "li"
-        ],
-        "sponsorshipSignal": [],
-        "lastSeenAt": "2026-11-28"
-      },
-      {
         "employer": "Satispay",
         "market": "Italy",
         "title": "Product Manager - Credit",
@@ -14154,21 +14254,6 @@
         "lastSeenAt": "2026-11-30"
       },
       {
-        "employer": "zvoove Group",
-        "market": "Germany",
-        "title": "(Senior) Product Manager (m/f/d) - zvoove Insights",
-        "location": "Munich, Bavaria, Germany",
-        "url": "https://www.linkedin.com/jobs/view/4496050203",
-        "postedDate": "2026-11-27",
-        "source": "li",
-        "sources": [
-          "li",
-          "indeed"
-        ],
-        "sponsorshipSignal": [],
-        "lastSeenAt": "2026-11-29"
-      },
-      {
         "employer": "MPB",
         "market": "United Kingdom",
         "title": "Senior Product Manager",
@@ -14181,7 +14266,7 @@
           "indeed"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-11-29"
+        "lastSeenAt": "2026-11-30"
       },
       {
         "employer": "Elsevier",
@@ -14196,7 +14281,7 @@
           "indeed"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-11-29"
+        "lastSeenAt": "2026-11-30"
       },
       {
         "employer": "GHD",
@@ -14210,7 +14295,7 @@
           "indeed"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-11-29"
+        "lastSeenAt": "2026-11-30"
       },
       {
         "employer": "Suntory Oceania",
@@ -14224,7 +14309,7 @@
           "indeed"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-11-29"
+        "lastSeenAt": "2026-11-30"
       },
       {
         "employer": "Rhein-Main-Verkehrsverbund Servicegesellschaft mbH",
@@ -14238,7 +14323,7 @@
           "indeed"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-11-29"
+        "lastSeenAt": "2026-11-30"
       },
       {
         "employer": "GXO Logistics",
@@ -14252,7 +14337,7 @@
           "indeed"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-11-29"
+        "lastSeenAt": "2026-11-30"
       },
       {
         "employer": "VML",
@@ -14260,6 +14345,63 @@
         "title": "Lead Experience Strategist",
         "location": "Perth, Western Australia, Australia",
         "url": "https://www.linkedin.com/jobs/view/4495587941",
+        "postedDate": "2026-11-27",
+        "source": "li",
+        "sources": [
+          "li",
+          "indeed"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-11-30"
+      },
+      {
+        "employer": "GHD",
+        "market": "Australia",
+        "title": "Senior Civil Designer / Design Lead - Wide Bay",
+        "location": "Bundaberg, QLD, Australia",
+        "url": "https://au.indeed.com/viewjob?jk=144ccbf13bebb93c",
+        "postedDate": "2026-11-27",
+        "source": "indeed",
+        "sources": [
+          "indeed"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-11-30"
+      },
+      {
+        "employer": "Thyme",
+        "market": "United Kingdom",
+        "title": "Product Development & Brand Coordinator",
+        "location": "Lechlade, ENG, UK",
+        "url": "https://uk.indeed.com/viewjob?jk=c61156b2db041dcc",
+        "postedDate": "2026-11-27",
+        "source": "indeed",
+        "sources": [
+          "indeed"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-11-30"
+      },
+      {
+        "employer": "DZ BANK AG",
+        "market": "Germany",
+        "title": "(Senior) Manager Innovation & Digital Strategy (m|w|d)",
+        "location": "Frankfurt am Main, HE, Germany",
+        "url": "https://de.indeed.com/viewjob?jk=1b30542475072ac4",
+        "postedDate": "2026-11-27",
+        "source": "indeed",
+        "sources": [
+          "indeed"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-11-30"
+      },
+      {
+        "employer": "zvoove Group",
+        "market": "Germany",
+        "title": "(Senior) Product Manager (m/f/d) - zvoove Insights",
+        "location": "Munich, Bavaria, Germany",
+        "url": "https://www.linkedin.com/jobs/view/4496050203",
         "postedDate": "2026-11-27",
         "source": "li",
         "sources": [
@@ -14289,20 +14431,6 @@
         "title": "WA Urban Design Director",
         "location": "Perth, WA, Australia",
         "url": "https://au.indeed.com/viewjob?jk=83952c5bde26e90a",
-        "postedDate": "2026-11-27",
-        "source": "indeed",
-        "sources": [
-          "indeed"
-        ],
-        "sponsorshipSignal": [],
-        "lastSeenAt": "2026-11-29"
-      },
-      {
-        "employer": "GHD",
-        "market": "Australia",
-        "title": "Senior Civil Designer / Design Lead - Wide Bay",
-        "location": "Bundaberg, QLD, Australia",
-        "url": "https://au.indeed.com/viewjob?jk=144ccbf13bebb93c",
         "postedDate": "2026-11-27",
         "source": "indeed",
         "sources": [
@@ -19118,7 +19246,7 @@
           "indeed"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-11-29"
+        "lastSeenAt": "2026-11-30"
       },
       {
         "employer": "NCFE",
@@ -19132,7 +19260,7 @@
           "indeed"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-11-29"
+        "lastSeenAt": "2026-11-30"
       },
       {
         "employer": "NCFE",
@@ -19146,7 +19274,7 @@
           "indeed"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-11-29"
+        "lastSeenAt": "2026-11-30"
       },
       {
         "employer": "QA",
@@ -19160,7 +19288,7 @@
           "indeed"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-11-29"
+        "lastSeenAt": "2026-11-30"
       },
       {
         "employer": "NSW Department of Communities and Justice",
@@ -19175,7 +19303,7 @@
           "indeed"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-11-29"
+        "lastSeenAt": "2026-11-30"
       },
       {
         "employer": "Mott MacDonald",
@@ -19189,21 +19317,7 @@
           "indeed"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-11-29"
-      },
-      {
-        "employer": "finAPI GmbH",
-        "market": "Germany",
-        "title": "Product Designer UX/UI (m/w/d)",
-        "location": "M\u00fcnchen, BY, Germany",
-        "url": "https://de.indeed.com/viewjob?jk=216fecd59d9c9987",
-        "postedDate": "2026-11-26",
-        "source": "indeed",
-        "sources": [
-          "indeed"
-        ],
-        "sponsorshipSignal": [],
-        "lastSeenAt": "2026-11-29"
+        "lastSeenAt": "2026-11-30"
       },
       {
         "employer": "City of Greater Geelong",
@@ -19211,6 +19325,20 @@
         "title": "Senior Strategy Lead",
         "location": "Geelong, VIC, Australia",
         "url": "https://au.indeed.com/viewjob?jk=2e5409dca5cf1446",
+        "postedDate": "2026-11-26",
+        "source": "indeed",
+        "sources": [
+          "indeed"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-11-30"
+      },
+      {
+        "employer": "finAPI GmbH",
+        "market": "Germany",
+        "title": "Product Designer UX/UI (m/w/d)",
+        "location": "M\u00fcnchen, BY, Germany",
+        "url": "https://de.indeed.com/viewjob?jk=216fecd59d9c9987",
         "postedDate": "2026-11-26",
         "source": "indeed",
         "sources": [
@@ -24081,7 +24209,7 @@
           "indeed"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-11-29"
+        "lastSeenAt": "2026-11-30"
       },
       {
         "employer": "Ralph Lauren",
@@ -24095,7 +24223,7 @@
           "indeed"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-11-29"
+        "lastSeenAt": "2026-11-30"
       },
       {
         "employer": "Primark",
@@ -24109,21 +24237,7 @@
           "indeed"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-11-29"
-      },
-      {
-        "employer": "Department of Education",
-        "market": "Australia",
-        "title": "Strategy and Implementation Senior Strategy Advisor",
-        "location": "Melbourne, VIC, Australia",
-        "url": "https://au.indeed.com/viewjob?jk=12c1c9733ee12e1a",
-        "postedDate": "2026-11-25",
-        "source": "indeed",
-        "sources": [
-          "indeed"
-        ],
-        "sponsorshipSignal": [],
-        "lastSeenAt": "2026-11-29"
+        "lastSeenAt": "2026-11-30"
       },
       {
         "employer": "Civica",
@@ -24138,7 +24252,7 @@
           "indeed"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-11-29"
+        "lastSeenAt": "2026-11-30"
       },
       {
         "employer": "Hiscox",
@@ -24153,7 +24267,7 @@
           "indeed"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-11-29"
+        "lastSeenAt": "2026-11-30"
       },
       {
         "employer": "Intercom",
@@ -24167,7 +24281,7 @@
           "indeed"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-11-29"
+        "lastSeenAt": "2026-11-30"
       },
       {
         "employer": "Axis PED",
@@ -24181,7 +24295,7 @@
           "indeed"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-11-29"
+        "lastSeenAt": "2026-11-30"
       },
       {
         "employer": "Easygo",
@@ -24196,7 +24310,7 @@
           "indeed"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-11-29"
+        "lastSeenAt": "2026-11-30"
       },
       {
         "employer": "ZURU",
@@ -24210,7 +24324,7 @@
           "indeed"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-11-29"
+        "lastSeenAt": "2026-11-30"
       },
       {
         "employer": "KiwiRail",
@@ -24218,6 +24332,48 @@
         "title": "Digital Product and Delivery Lead",
         "location": "Wellington City, N, New Zealand",
         "url": "https://nz.indeed.com/viewjob?jk=fdee2e240094af7a",
+        "postedDate": "2026-11-25",
+        "source": "indeed",
+        "sources": [
+          "indeed"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-11-30"
+      },
+      {
+        "employer": "Ofgem",
+        "market": "United Kingdom",
+        "title": "Senior Strategy Manager - Future Organisation Design and Capability",
+        "location": "Cardiff, WLS, UK",
+        "url": "https://uk.indeed.com/viewjob?jk=9546075f050ddebb",
+        "postedDate": "2026-11-25",
+        "source": "indeed",
+        "sources": [
+          "indeed"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-11-30"
+      },
+      {
+        "employer": "JPMorganChase",
+        "market": "United Kingdom",
+        "title": "IPB - Digital & Data Transformation (DDT) - Digital Product Manager \u2014 Vice President",
+        "location": "London, ENG, UK",
+        "url": "https://uk.indeed.com/viewjob?jk=76ffaa95f5d85abd",
+        "postedDate": "2026-11-25",
+        "source": "indeed",
+        "sources": [
+          "indeed"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-11-30"
+      },
+      {
+        "employer": "Department of Education",
+        "market": "Australia",
+        "title": "Strategy and Implementation Senior Strategy Advisor",
+        "location": "Melbourne, VIC, Australia",
+        "url": "https://au.indeed.com/viewjob?jk=12c1c9733ee12e1a",
         "postedDate": "2026-11-25",
         "source": "indeed",
         "sources": [
@@ -24330,20 +24486,6 @@
         "title": "Integrated Owned Channel Strategy Lead",
         "location": "London, ENG, UK",
         "url": "https://uk.indeed.com/viewjob?jk=fb4686da520d67ff",
-        "postedDate": "2026-11-25",
-        "source": "indeed",
-        "sources": [
-          "indeed"
-        ],
-        "sponsorshipSignal": [],
-        "lastSeenAt": "2026-11-29"
-      },
-      {
-        "employer": "Ofgem",
-        "market": "United Kingdom",
-        "title": "Senior Strategy Manager - Future Organisation Design and Capability",
-        "location": "Cardiff, WLS, UK",
-        "url": "https://uk.indeed.com/viewjob?jk=9546075f050ddebb",
         "postedDate": "2026-11-25",
         "source": "indeed",
         "sources": [
@@ -28723,7 +28865,7 @@
           "indeed"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-11-29"
+        "lastSeenAt": "2026-11-30"
       },
       {
         "employer": "NZ Qualifications Authority",
@@ -28737,7 +28879,7 @@
           "indeed"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-11-29"
+        "lastSeenAt": "2026-11-30"
       },
       {
         "employer": "CARDATA",
@@ -28751,7 +28893,7 @@
           "indeed"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-11-29"
+        "lastSeenAt": "2026-11-30"
       },
       {
         "employer": "Contact Energy Ltd",
@@ -28766,7 +28908,7 @@
           "indeed"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-11-29"
+        "lastSeenAt": "2026-11-30"
       },
       {
         "employer": "EVEREST GmbH",
@@ -28781,7 +28923,7 @@
           "indeed"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-11-29"
+        "lastSeenAt": "2026-11-30"
       },
       {
         "employer": "Wayland Games Limited",
@@ -28795,7 +28937,7 @@
           "indeed"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-11-29"
+        "lastSeenAt": "2026-11-30"
       },
       {
         "employer": "Quadmark",
@@ -28810,7 +28952,35 @@
           "indeed"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-11-29"
+        "lastSeenAt": "2026-11-30"
+      },
+      {
+        "employer": "Natulim",
+        "market": "Italy",
+        "title": "Creative Strategist Ads - Italia",
+        "location": "Roma, LAZ, Italy",
+        "url": "https://it.indeed.com/viewjob?jk=d8c4863ce574fce2",
+        "postedDate": "2026-11-24",
+        "source": "indeed",
+        "sources": [
+          "indeed"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-11-30"
+      },
+      {
+        "employer": "Natulim",
+        "market": "Italy",
+        "title": "Creative Strategist Ads - Italy",
+        "location": "Milano, LOM, Italy",
+        "url": "https://it.indeed.com/viewjob?jk=afef155de835f154",
+        "postedDate": "2026-11-24",
+        "source": "indeed",
+        "sources": [
+          "indeed"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-11-30"
       },
       {
         "employer": "Artefact",
@@ -29169,34 +29339,6 @@
         ],
         "sponsorshipSignal": [],
         "lastSeenAt": "2026-11-29"
-      },
-      {
-        "employer": "Natulim",
-        "market": "Italy",
-        "title": "Creative Strategist Ads - Italia",
-        "location": "Roma, LAZ, Italy",
-        "url": "https://it.indeed.com/viewjob?jk=d8c4863ce574fce2",
-        "postedDate": "2026-11-24",
-        "source": "indeed",
-        "sources": [
-          "indeed"
-        ],
-        "sponsorshipSignal": [],
-        "lastSeenAt": "2026-11-28"
-      },
-      {
-        "employer": "Natulim",
-        "market": "Italy",
-        "title": "Creative Strategist Ads - Italy",
-        "location": "Milano, LOM, Italy",
-        "url": "https://it.indeed.com/viewjob?jk=afef155de835f154",
-        "postedDate": "2026-11-24",
-        "source": "indeed",
-        "sources": [
-          "indeed"
-        ],
-        "sponsorshipSignal": [],
-        "lastSeenAt": "2026-11-28"
       },
       {
         "employer": "Fospha",
@@ -32435,21 +32577,6 @@
         "lastSeenAt": "2026-11-30"
       },
       {
-        "employer": "CreditorWatch",
-        "market": "Australia",
-        "title": "Product Manager",
-        "location": "Sydney, New South Wales, Australia",
-        "url": "https://www.linkedin.com/jobs/view/4493392483",
-        "postedDate": "2026-11-23",
-        "source": "li",
-        "sources": [
-          "li",
-          "indeed"
-        ],
-        "sponsorshipSignal": [],
-        "lastSeenAt": "2026-11-29"
-      },
-      {
         "employer": "Digital Garage",
         "market": "New Zealand",
         "title": "Senior Design Strategist",
@@ -32461,7 +32588,7 @@
           "indeed"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-11-29"
+        "lastSeenAt": "2026-11-30"
       },
       {
         "employer": "Barker College",
@@ -32475,7 +32602,7 @@
           "indeed"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-11-29"
+        "lastSeenAt": "2026-11-30"
       },
       {
         "employer": "Planet",
@@ -32489,7 +32616,7 @@
           "indeed"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-11-29"
+        "lastSeenAt": "2026-11-30"
       },
       {
         "employer": "Tesco",
@@ -32503,7 +32630,7 @@
           "indeed"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-11-29"
+        "lastSeenAt": "2026-11-30"
       },
       {
         "employer": "Boots",
@@ -32517,7 +32644,7 @@
           "indeed"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-11-29"
+        "lastSeenAt": "2026-11-30"
       },
       {
         "employer": "We Are Social",
@@ -32528,6 +32655,21 @@
         "postedDate": "2026-11-23",
         "source": "indeed",
         "sources": [
+          "indeed"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-11-30"
+      },
+      {
+        "employer": "CreditorWatch",
+        "market": "Australia",
+        "title": "Product Manager",
+        "location": "Sydney, New South Wales, Australia",
+        "url": "https://www.linkedin.com/jobs/view/4493392483",
+        "postedDate": "2026-11-23",
+        "source": "li",
+        "sources": [
+          "li",
           "indeed"
         ],
         "sponsorshipSignal": [],
@@ -38625,7 +38767,7 @@
           "indeed"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-11-29"
+        "lastSeenAt": "2026-11-30"
       },
       {
         "employer": "Hostaway",
@@ -38639,7 +38781,7 @@
           "indeed"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-11-29"
+        "lastSeenAt": "2026-11-30"
       },
       {
         "employer": "Custodia",
@@ -38653,7 +38795,7 @@
           "indeed"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-11-29"
+        "lastSeenAt": "2026-11-30"
       },
       {
         "employer": "TRAFFORD COUNCIL",
@@ -38667,7 +38809,7 @@
           "indeed"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-11-29"
+        "lastSeenAt": "2026-11-30"
       },
       {
         "employer": "Thomson Reuters",
@@ -38681,7 +38823,7 @@
           "indeed"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-11-29"
+        "lastSeenAt": "2026-11-30"
       },
       {
         "employer": "Tripledot Studios",
@@ -38695,7 +38837,7 @@
           "indeed"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-11-29"
+        "lastSeenAt": "2026-11-30"
       },
       {
         "employer": "Dorelan",
@@ -38709,7 +38851,7 @@
           "indeed"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-11-29"
+        "lastSeenAt": "2026-11-30"
       },
       {
         "employer": "Decentralized Masters",
@@ -38723,7 +38865,7 @@
           "indeed"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-11-29"
+        "lastSeenAt": "2026-11-30"
       },
       {
         "employer": "Hostaway",
@@ -38737,7 +38879,7 @@
           "indeed"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-11-29"
+        "lastSeenAt": "2026-11-30"
       },
       {
         "employer": "ABB",
@@ -38751,7 +38893,35 @@
           "indeed"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-11-29"
+        "lastSeenAt": "2026-11-30"
+      },
+      {
+        "employer": "Citco",
+        "market": "Ireland",
+        "title": "Project Coordinator, Chief of Staff Office (Strategy, Operations)",
+        "location": "D, Ireland",
+        "url": "https://ie.indeed.com/viewjob?jk=cae1ee1cc2c278da",
+        "postedDate": "2026-11-20",
+        "source": "indeed",
+        "sources": [
+          "indeed"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-11-30"
+      },
+      {
+        "employer": "Hostaway",
+        "market": "Germany",
+        "title": "Staff Product Manager, Money Movement - 100% Remote - EMEA",
+        "location": "Berlin, BE, Germany",
+        "url": "https://de.indeed.com/viewjob?jk=8b99fc71721db825",
+        "postedDate": "2026-11-20",
+        "source": "indeed",
+        "sources": [
+          "indeed"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-11-30"
       },
       {
         "employer": "indus moro general trading llc",
@@ -38773,20 +38943,6 @@
         "title": "Brand Strategy Consultant",
         "location": "London, ENG, UK",
         "url": "https://uk.indeed.com/viewjob?jk=e8c27a2c99313d9b",
-        "postedDate": "2026-11-20",
-        "source": "indeed",
-        "sources": [
-          "indeed"
-        ],
-        "sponsorshipSignal": [],
-        "lastSeenAt": "2026-11-29"
-      },
-      {
-        "employer": "Citco",
-        "market": "Ireland",
-        "title": "Project Coordinator, Chief of Staff Office (Strategy, Operations)",
-        "location": "D, Ireland",
-        "url": "https://ie.indeed.com/viewjob?jk=cae1ee1cc2c278da",
         "postedDate": "2026-11-20",
         "source": "indeed",
         "sources": [
@@ -39344,20 +39500,6 @@
         "sponsorshipSignal": [
           "relocation support"
         ],
-        "lastSeenAt": "2026-11-27"
-      },
-      {
-        "employer": "Hostaway",
-        "market": "Germany",
-        "title": "Staff Product Manager, Money Movement - 100% Remote - EMEA",
-        "location": "Berlin, BE, Germany",
-        "url": "https://de.indeed.com/viewjob?jk=8b99fc71721db825",
-        "postedDate": "2026-11-20",
-        "source": "indeed",
-        "sources": [
-          "indeed"
-        ],
-        "sponsorshipSignal": [],
         "lastSeenAt": "2026-11-27"
       },
       {
@@ -69669,30 +69811,30 @@
       "United Arab Emirates",
       "Netherlands"
     ],
-    "runEveryHours": 7.6,
-    "fullCycleHours": 30,
-    "prioritySweepHours": 15,
-    "liEveryHours": 8,
+    "runEveryHours": 7.2,
+    "fullCycleHours": 29,
+    "prioritySweepHours": 14,
+    "liEveryHours": 7,
     "sourceHealth": {
-      "checkedAt": "2026-11-29T23:48:15Z",
+      "checkedAt": "2026-11-30T04:33:19Z",
       "li": {
-        "variant": "requests",
+        "variant": "chrome",
         "searches": 33,
         "done": 2,
-        "requests": 6,
-        "blocked": 4,
+        "requests": 5,
+        "blocked": 3,
         "stoppedEarly": true,
-        "rows": 23,
+        "rows": 15,
         "capped": 0,
-        "stalestHours": 31.2,
-        "firstBlockRequest": 1,
-        "firstBlockSecs": 0,
-        "minutes": 23.5
+        "stalestHours": 32.6,
+        "firstBlockRequest": 3,
+        "firstBlockSecs": 176,
+        "minutes": 14.2
       },
       "indeed": {
-        "searches": 170,
+        "searches": 68,
         "failed": 0,
-        "rows": 1943
+        "rows": 586
       }
     }
   },
@@ -69703,7 +69845,7 @@
     "Hong Kong|\"product manager\" OR \"product owner\" OR \"product lead\" OR \"product strategist\" OR \"senior product designer\" OR \"senior ux designer\" OR \"senior ux/ui designer\" OR \"experience designer\" OR \"cx designer\" OR \"lead product designer\"": "2026-11-29T09:14:10Z",
     "Hong Kong|\"principal product designer\" OR \"staff product designer\" OR \"design lead\" OR \"ux lead\" OR \"ux strategist\" OR \"ux consultant\" OR \"ux specialist\" OR \"senior design manager\" OR \"senior ux manager\" OR \"design strategist\"": "2026-11-29T17:58:51Z",
     "Hong Kong|\"design thinking lead\" OR \"design technologist\" OR \"creative technologist\" OR \"vp of design\" OR \"head of product design\" OR \"head of design\" OR \"design director\"": "2026-11-29T17:54:57Z",
-    "New Zealand|\"product manager\" OR \"product owner\" OR \"product lead\" OR \"product strategist\" OR \"senior product designer\" OR \"senior ux designer\" OR \"senior ux/ui designer\" OR \"experience designer\" OR \"cx designer\" OR \"lead product designer\"": "2026-11-28T16:58:20Z",
+    "New Zealand|\"product manager\" OR \"product owner\" OR \"product lead\" OR \"product strategist\" OR \"senior product designer\" OR \"senior ux designer\" OR \"senior ux/ui designer\" OR \"experience designer\" OR \"cx designer\" OR \"lead product designer\"": "2026-11-30T04:33:19Z",
     "New Zealand|\"principal product designer\" OR \"staff product designer\" OR \"design lead\" OR \"ux lead\" OR \"ux strategist\" OR \"ux consultant\" OR \"ux specialist\" OR \"senior design manager\" OR \"senior ux manager\" OR \"design strategist\"": "2026-11-28T20:32:04Z",
     "New Zealand|\"design thinking lead\" OR \"design technologist\" OR \"creative technologist\" OR \"vp of design\" OR \"head of product design\" OR \"head of design\" OR \"design director\"": "2026-11-28T20:12:46Z",
     "Australia|\"product manager\" OR \"product owner\" OR \"product lead\" OR \"product strategist\" OR \"senior product designer\" OR \"senior ux designer\" OR \"senior ux/ui designer\" OR \"experience designer\" OR \"cx designer\" OR \"lead product designer\"": "2026-11-29T23:59:25Z",
@@ -69711,7 +69853,7 @@
     "Australia|\"design thinking lead\" OR \"design technologist\" OR \"creative technologist\" OR \"vp of design\" OR \"head of product design\" OR \"head of design\" OR \"design director\"": "2026-11-29T18:02:33Z",
     "Netherlands|\"product manager\" OR \"product owner\" OR \"product lead\" OR \"product strategist\" OR \"senior product designer\" OR \"senior ux designer\" OR \"senior ux/ui designer\" OR \"experience designer\" OR \"cx designer\" OR \"lead product designer\"": "2026-11-29T18:15:30Z",
     "Netherlands|\"principal product designer\" OR \"staff product designer\" OR \"design lead\" OR \"ux lead\" OR \"ux strategist\" OR \"ux consultant\" OR \"ux specialist\" OR \"senior design manager\" OR \"senior ux manager\" OR \"design strategist\"": "2026-11-30T00:00:30Z",
-    "Netherlands|\"design thinking lead\" OR \"design technologist\" OR \"creative technologist\" OR \"vp of design\" OR \"head of product design\" OR \"head of design\" OR \"design director\"": "2026-11-28T20:08:44Z",
+    "Netherlands|\"design thinking lead\" OR \"design technologist\" OR \"creative technologist\" OR \"vp of design\" OR \"head of product design\" OR \"head of design\" OR \"design director\"": "2026-11-30T04:34:49Z",
     "Italy|\"product manager\" OR \"product owner\" OR \"product lead\" OR \"product strategist\" OR \"senior product designer\" OR \"senior ux designer\" OR \"senior ux/ui designer\" OR \"experience designer\" OR \"cx designer\" OR \"lead product designer\"": "2026-11-28T20:09:54Z",
     "Italy|\"principal product designer\" OR \"staff product designer\" OR \"design lead\" OR \"ux lead\" OR \"ux strategist\" OR \"ux consultant\" OR \"ux specialist\" OR \"senior design manager\" OR \"senior ux manager\" OR \"design strategist\"": "2026-11-28T20:11:17Z",
     "Italy|\"design thinking lead\" OR \"design technologist\" OR \"creative technologist\" OR \"vp of design\" OR \"head of product design\" OR \"head of design\" OR \"design director\"": "2026-11-29T09:11:17Z",
@@ -69736,55 +69878,45 @@
       "s": 0,
       "loc": "New Zealand",
       "g": 0,
-      "windowH": 31.8,
-      "status": 429,
-      "blocked": true,
-      "title": "",
-      "bytes": 24633
-    },
-    {
-      "s": 300,
-      "loc": "New Zealand",
-      "g": 0,
-      "windowH": 31.8,
-      "status": 429,
-      "blocked": true,
-      "title": "",
-      "bytes": 24633
-    },
-    {
-      "s": 669,
-      "loc": "Australia",
-      "g": 0,
-      "windowH": 28.9,
+      "windowH": 36.6,
       "status": 200,
-      "cards": 17,
-      "bytes": 169574
+      "cards": 7,
+      "bytes": 125327
     },
     {
-      "s": 734,
+      "s": 90,
       "loc": "Netherlands",
+      "g": 2,
+      "windowH": 33.4,
+      "status": 200,
+      "cards": 8,
+      "bytes": 126520
+    },
+    {
+      "s": 176,
+      "loc": "Italy",
+      "g": 0,
+      "windowH": 33.4,
+      "status": 429,
+      "blocked": true,
+      "title": "",
+      "bytes": 24633
+    },
+    {
+      "s": 476,
+      "loc": "Italy",
+      "g": 0,
+      "windowH": 33.4,
+      "status": 429,
+      "blocked": true,
+      "title": "",
+      "bytes": 24633
+    },
+    {
+      "s": 850,
+      "loc": "Italy",
       "g": 1,
-      "windowH": 28.9,
-      "status": 200,
-      "cards": 6,
-      "bytes": 132490
-    },
-    {
-      "s": 810,
-      "loc": "Netherlands",
-      "g": 2,
-      "windowH": 28.9,
-      "status": 429,
-      "blocked": true,
-      "title": "",
-      "bytes": 24633
-    },
-    {
-      "s": 1110,
-      "loc": "Netherlands",
-      "g": 2,
-      "windowH": 28.9,
+      "windowH": 33.6,
       "status": 429,
       "blocked": true,
       "title": "",
@@ -69792,21 +69924,6 @@
     }
   ],
   "liHistory": [
-    {
-      "at": "2026-10-28T01:48:59Z",
-      "variant": "chrome",
-      "searches": 33,
-      "done": 33,
-      "requests": 33,
-      "blocked": 0,
-      "stoppedEarly": false,
-      "rows": 656,
-      "capped": 3,
-      "stalestHours": 0.7,
-      "firstBlockRequest": null,
-      "firstBlockSecs": null,
-      "minutes": 40.2
-    },
     {
       "at": "2026-10-28T08:18:04Z",
       "variant": "requests",
@@ -71591,10 +71708,25 @@
       "firstBlockRequest": 1,
       "firstBlockSecs": 0,
       "minutes": 23.5
+    },
+    {
+      "at": "2026-11-30T04:33:19Z",
+      "variant": "chrome",
+      "searches": 33,
+      "done": 2,
+      "requests": 5,
+      "blocked": 3,
+      "stoppedEarly": true,
+      "rows": 15,
+      "capped": 0,
+      "stalestHours": 32.6,
+      "firstBlockRequest": 3,
+      "firstBlockSecs": 176,
+      "minutes": 14.2
     }
   ],
   "indeedRotation": {
-    "chunk": 1,
-    "priority": true
+    "chunk": 2,
+    "priority": false
   }
 }
