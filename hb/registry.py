@@ -1,5 +1,3 @@
-import json
-import os
 import sys
 
 import arbetsformedlingen
@@ -66,35 +64,18 @@ HUB_IDS = [h["id"] for h in HUBS]
 assert len(set(HUB_IDS)) == len(HUB_IDS), "hub ids must be unique"
 
 
-def hubs_off(path=None):
-    path = path if path is not None else os.environ.get("PP_CONTROL_FILE", "")
-    if not path:
-        return set()
-    try:
-        with open(path) as f:
-            data = json.load(f)
-    except (OSError, ValueError):
-        return set()
-    off = data.get("hubsOff") if isinstance(data, dict) else None
-    return {h for h in off if h in HUB_IDS} if isinstance(off, list) else set()
-
-
-def run_talent_hubs(terms, off=frozenset(), debug=False, hubs=None):
+def run_talent_hubs(terms, debug=False, hubs=None):
     rows, report = [], []
     for hub in (hubs if hubs is not None else HUBS):
         entry = {k: hub[k] for k in ("id", "name", "country", "url")}
-        if hub["id"] in off:
-            entry.update(off=True, rows=0, pages=0, total=None, error=None)
-        else:
-            try:
-                hub_rows, health = hub["read"](terms=terms)
-            except Exception as e:
-                hub_rows, health = [], {"rows": 0, "pages": 0, "total": None, "error": f"{type(e).__name__}: {e}"}
-            rows.extend((hub["id"], row) for row in hub_rows)
-            entry.update(off=False, **health)
+        try:
+            hub_rows, health = hub["read"](terms=terms)
+        except Exception as e:
+            hub_rows, health = [], {"rows": 0, "pages": 0, "total": None, "error": f"{type(e).__name__}: {e}"}
+        rows.extend((hub["id"], row) for row in hub_rows)
+        entry.update(**health)
         if debug or entry.get("error"):
-            print(f"[talent-hubs] {hub['id']}: " + ("off" if entry["off"] else
-                  f"{entry['rows']} rows, {entry['pages']} pages" + (f", error: {entry['error']}" if entry["error"] else "")),
-                  file=sys.stderr)
+            print(f"[talent-hubs] {hub['id']}: {entry['rows']} rows, {entry['pages']} pages"
+                  + (f", error: {entry['error']}" if entry["error"] else ""), file=sys.stderr)
         report.append(entry)
     return rows, report

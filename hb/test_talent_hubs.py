@@ -1,7 +1,5 @@
-import json
 import os
 import sys
-import tempfile
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
@@ -27,7 +25,7 @@ import work_in_finland
 import work_in_lithuania
 import work_in_luxembourg
 import workindenmark
-from registry import HUB_IDS, HUBS, hubs_off, run_talent_hubs
+from registry import HUB_IDS, HUBS, run_talent_hubs
 from roles import (CANONICAL_MARKETS, SEARCHED_MARKETS, SOURCE_PRECEDENCE, build_fresh_roles,
                    market_for_location, merge_and_prune, set_hub_order)
 from companies import ALIASES, COMPANIES
@@ -333,28 +331,22 @@ for raw, want in [("Tallinn, Estonia", "Estonia"), ("Linz, Austria", "Austria"),
                   ("Luxembourg", "Luxembourg"), ("Buenos Aires, Argentina", None), ("Bergen op Zoom", None)]:
     check(f"market {raw}", market_for_location(raw), want)
 
-with tempfile.NamedTemporaryFile("w", suffix=".json", delete=False) as f:
-    json.dump({"paused": False, "hubsOff": ["skane", "nonsense"]}, f)
-check("hubsOff read, unknown ids ignored", hubs_off(f.name), {"skane"})
-os.unlink(f.name)
-check("no control file -> none off", hubs_off(""), set())
-check("unreadable control file -> none off", hubs_off("/nonexistent/x.json"), set())
-
 calls = []
 fake_hubs = [
     {"id": "a", "name": "A", "country": "Estonia", "url": "https://a.test", "read":
         lambda terms: (calls.append("a") or [common.make_row("https://a.test/1", "X", "UX Designer", "Estonia")],
                        {"rows": 1, "pages": 1, "total": 1, "error": None})},
-    {"id": "b", "name": "B", "country": "Sweden", "url": "https://b.test", "read": lambda terms: calls.append("b")},
+    {"id": "b", "name": "B", "country": "Sweden", "url": "https://b.test", "read":
+        lambda terms: (calls.append("b") or [], {"rows": 0, "pages": 1, "total": 0, "error": None})},
     {"id": "c", "name": "C", "country": "Denmark", "url": "https://c.test", "read": lambda terms: 1 / 0},
 ]
-rows, report = run_talent_hubs(["UX"], off={"b"}, hubs=fake_hubs)
-check("off hub not read", calls, ["a"])
+rows, report = run_talent_hubs(["UX"], hubs=fake_hubs)
+check("every hub read", calls, ["a", "b"])
 check("rows tagged with hub id", [s for s, _ in rows], ["a"])
-check("report", [(r["id"], r["off"], r["rows"]) for r in report], [("a", False, 1), ("b", True, 0), ("c", False, 0)])
+check("report", [(r["id"], r["rows"]) for r in report], [("a", 1), ("b", 0), ("c", 0)])
 check("a reader bug is reported, not raised", report[2]["error"], "ZeroDivisionError: division by zero")
 check("report carries name/country/url, not the reader", sorted(report[0]),
-      ["country", "error", "id", "name", "off", "pages", "rows", "total", "url"])
+      ["country", "error", "id", "name", "pages", "rows", "total", "url"])
 
 print("-- Arbetsförmedlingen --")
 EN = "We are looking for a designer to join our team and you will work with the product"

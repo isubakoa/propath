@@ -7,7 +7,7 @@ sys.path.insert(0, os.path.join(HERE, "..", "li"))
 
 from companies import ALIASES, COMPANIES
 from match import build_index
-from registry import HUB_IDS, hubs_off, run_talent_hubs
+from registry import HUB_IDS, run_talent_hubs
 from roles import (EXTRA_MARKETS, SEARCH_TERMS, build_fresh_roles, load_snapshot, merge_and_prune,
                    result_urls, set_hub_order, write_snapshot)
 
@@ -22,10 +22,9 @@ def main():
     debug = "--debug" in sys.argv
     checked_at = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
     existing = load_snapshot(OUTPUT_PATH)
-    off = hubs_off()
-    print(f"[hb-scrape] {len(HUB_IDS) - len(off)} of {len(HUB_IDS)} hubs on" + (f" (off: {', '.join(sorted(off))})" if off else ""))
+    print(f"[hb-scrape] reading {len(HUB_IDS)} hubs")
 
-    rows, report = run_talent_hubs(SEARCH_TERMS, off=off, debug=debug)
+    rows, report = run_talent_hubs(SEARCH_TERMS, debug=debug)
     counts = {}
     for source, _ in rows:
         counts[source] = counts.get(source, 0) + 1

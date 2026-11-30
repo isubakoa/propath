@@ -1,5 +1,5 @@
 import { chromium } from "playwright";
-import { mkdirSync, readFileSync, writeFileSync } from "fs";
+import { mkdirSync, readFileSync, renameSync, writeFileSync } from "fs";
 import { fileURLToPath } from "url";
 import { dirname, join } from "path";
 
@@ -708,7 +708,8 @@ async function main() {
 
   if (!debug) {
     const snapshot = { generatedAt: new Date().toISOString(), companies };
-    writeFileSync(SNAPSHOT_PATH, JSON.stringify(snapshot, null, 2));
+    writeFileSync(`${SNAPSHOT_PATH}.tmp`, JSON.stringify(snapshot, null, 2));
+    renameSync(`${SNAPSHOT_PATH}.tmp`, SNAPSHOT_PATH);
     console.log(`\nWrote ${SNAPSHOT_PATH} (${Object.keys(companies).length} compan${Object.keys(companies).length === 1 ? "y" : "ies"}).`);
   }
 }

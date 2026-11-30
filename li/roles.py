@@ -352,9 +352,11 @@ def load_snapshot(path):
 
 
 def write_snapshot(path, snapshot):
-    with open(path, "w") as f:
+    tmp = f"{path}.tmp"
+    with open(tmp, "w") as f:
         json.dump(snapshot, f, indent=2)
         f.write("\n")
+    os.replace(tmp, path)
 
 
 def _merge_identity_roles(existing_items, fresh_roles, cutoff):

@@ -38,7 +38,6 @@ jobs:
           set -euo pipefail
           STATE=$(curl -sS -m 10 -A "ProPath-Scraper/1.0 (+GitHub Actions)" \
             "https://isubakoa.com/propath/scraper-control.php?scraper=hb" || true)
-          echo "$STATE" > "$RUNNER_TEMP/pp-control.json"
           if [ "${{ github.event_name }}" = "schedule" ]; then
             if [ "$(echo "$STATE" | jq -r '.paused // false' 2>/dev/null || echo false)" = "true" ]; then
               echo "Paused in ProPath Settings (until: $(echo "$STATE" | jq -r '.until // "resumed by hand"')) — skipping."
@@ -84,8 +83,6 @@ jobs:
 
       - name: Run scraper
         if: steps.gate.outputs.should_run == 'true'
-        env:
-          PP_CONTROL_FILE: ${{ runner.temp }}/pp-control.json
         run: python scrape.py
 
       - name: Commit updated snapshot
