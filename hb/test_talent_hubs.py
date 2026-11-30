@@ -485,6 +485,20 @@ check("row", (len(rows), rows[0]["title"], rows[0]["location"], rows[0]["company
       (12, "Front-End / UI-UX Designer", "Tas-Sliema, Malta", jobsplus.COMPANY_HIDDEN,
        "https://jobsplus.gov.mt/vacancy/vacancy-details?id=4510", "MedTrips is seeking a designer."))
 
+jp_calls = []
+
+
+def jp_one_page(query, page):
+    jp_calls.append((query, page))
+    items = "".join(f'<li id="46{i:02d}"><a href="#"><h3>UX DESIGNER</h3><p>Design role.</p></a></li>' for i in range(12))
+    return f"<ul><li><strong>12 Job(s)</strong></li></ul><ul class='list-d'>{items}</ul>" if query == "design" else \
+        "<ul><li><strong>0 Job(s)</strong></li></ul><ul class='list-d'></ul>"
+
+
+rows, health = jobsplus.read(sleep=NO_SLEEP, fragment=jp_one_page)
+check("all 12 on page 1 -> no click for a page 2 that doesn't exist", [p for q, p in jp_calls if q == "design"], [1])
+check("...and no error", (len(rows), health["error"]), (12, None))
+
 print("-- Brainport (browser answers faked) --")
 bp_calls = []
 

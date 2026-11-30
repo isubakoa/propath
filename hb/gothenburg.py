@@ -6,7 +6,7 @@ from browser import PAGE_TIMEOUT_MS, run_in_browser
 from common import Collector, epoch_date, make_row, place
 
 PORTAL_URL = "https://careersingothenburg.com/"
-SEARCH_HOST = "tenfifty.io"
+SEARCH_URL_PART = "tenfifty.io/indexes/jobs/search"
 FILTERS = {"english": True, "employment_type": [], "working_hours_type": [],
            "location.lvl0": [], "location.lvl1": [], "published": "any"}
 QUERIES = ("product manager", "product owner", "designer", "ux")
@@ -24,7 +24,7 @@ def browser_search(browser):
     def search(query, offset):
         bodies = browser.answers(
             lambda page: page.goto(page_url(query, offset), wait_until="domcontentloaded", timeout=PAGE_TIMEOUT_MS),
-            SEARCH_HOST,
+            SEARCH_URL_PART,
             accept=lambda r: r.request.method == "POST" and json.dumps(query) in (r.request.post_data or ""))
         if not bodies:
             raise RuntimeError("no readable search answer")

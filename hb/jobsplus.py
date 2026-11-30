@@ -11,7 +11,6 @@ SITE_URL = "https://jobsplus.gov.mt"
 ANSWER_URL = "/Umbraco/Surface/Vacancy/GetVacancyListData"
 COMPANY_HIDDEN = "Company shown after Jobsplus sign-in"
 QUERIES = ("product", "designer", "ux", "design")
-PAGE_SIZE = 10
 MAX_PAGES_PER_QUERY = 5
 PAUSE_SECONDS = 0.5
 
@@ -50,14 +49,17 @@ def browser_fragments(browser):
 
 def _read_with(fragment, c, sleep):
     for query in QUERIES:
-        def fetch(page, query=query):
+        seen = {"items": 0}
+
+        def fetch(page, query=query, seen=seen):
             soup = BeautifulSoup(fragment(query, page), "html.parser")
             items = soup.select("ul.list-d > li[id]")
             count = re.search(r"(\d+)\s+Job\(s\)", soup.get_text(" ", strip=True))
             if page == 1 and not items and not count:
                 raise RuntimeError("no vacancy list in the answer (changed or blocked)")
             total = int(count.group(1)) if count else None
-            return [_item_to_row(i) for i in items], None, bool(items) and (total is None or page * PAGE_SIZE < total)
+            seen["items"] += len(items)
+            return [_item_to_row(i) for i in items], None, bool(items) and (total is None or seen["items"] < total)
         if not c.run(fetch, sleep=sleep, pause=PAUSE_SECONDS, max_pages=MAX_PAGES_PER_QUERY, label=f"{query!r} "):
             break
 
