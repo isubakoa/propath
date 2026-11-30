@@ -693,7 +693,7 @@ async function main() {
     process.exit(1);
   }
 
-  const browser = await chromium.launch();
+  const browser = await chromium.launch(process.env.PP_BROWSER_CHANNEL ? { channel: process.env.PP_BROWSER_CHANNEL } : {});
   const companies = {};
   for (const company of targets) {
     console.log(`Scraping ${company.slug}...`);

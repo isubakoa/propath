@@ -811,9 +811,9 @@
       "url": "https://truelayer.com/careers/",
       "openStatus": "none",
       "openRoles": [],
-      "openNote": "Full Greenhouse jobs API enumerated (8 open roles: Compliance, Policy, PM, Customer Success, Engineering, People) — no Design/UX/Product Design roles.",
+      "openNote": "Jobs on Ashby (jobs.ashbyhq.com/truelayer; moved from Greenhouse by Nov 2026), read in full.",
       "ats": {
-        "type": "greenhouse",
+        "type": "ashby",
         "slug": "truelayer"
       }
     },
