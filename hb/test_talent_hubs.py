@@ -315,6 +315,14 @@ check("page url carries the English-only filter", "%22english%22%3Atrue" in goth
       and "offset=20" in gothenburg.page_url("ux", 20), True)
 
 
+multi = {"results": [{"indexUid": "jobs", "hits": [{"title": "UX Designer"}], "limit": 20, "offset": 0, "estimatedTotalHits": 1},
+                     {"indexUid": "jobs", "hits": [], "limit": 0, "estimatedTotalHits": 900}]}
+check("multi-search answer: the hits query is picked, not the facet-only one", gothenburg.search_answer(multi)["hits"], [{"title": "UX Designer"}])
+check("old single-index answer still read", gothenburg.search_answer({"hits": [], "estimatedTotalHits": 0})["hits"], [])
+check("answer without hits ignored", gothenburg.search_answer({"results": [{"limit": 0, "hits": []}]}), None)
+check("listens for the multi-search endpoint", gothenburg.SEARCH_URL_PART, "tenfifty.io/multi-search")
+
+
 def no_answer(query, offset):
     raise TimeoutError("Timeout 30000ms exceeded")
 

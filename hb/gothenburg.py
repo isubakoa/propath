@@ -6,7 +6,7 @@ from browser import PAGE_TIMEOUT_MS, run_in_browser
 from common import Collector, epoch_date, make_row, place
 
 PORTAL_URL = "https://careersingothenburg.com/"
-SEARCH_URL_PART = "tenfifty.io/indexes/jobs/search"
+SEARCH_URL_PART = "tenfifty.io/multi-search"
 FILTERS = {"english": True, "employment_type": [], "working_hours_type": [],
            "location.lvl0": [], "location.lvl1": [], "published": "any"}
 QUERIES = ("product manager", "product owner", "designer", "ux")
@@ -25,11 +25,21 @@ def browser_search(browser):
         bodies = browser.answers(
             lambda page: page.goto(page_url(query, offset), wait_until="domcontentloaded", timeout=PAGE_TIMEOUT_MS),
             SEARCH_URL_PART,
-            accept=lambda r: r.request.method == "POST" and json.dumps(query) in (r.request.post_data or ""))
-        if not bodies:
+            accept=lambda r: r.request.method == "POST" and f'"q":{json.dumps(query)}' in (r.request.post_data or ""))
+        answers = [a for a in (search_answer(b) for b in bodies) if a is not None]
+        if not answers:
             raise RuntimeError("no readable search answer")
-        return bodies[-1]
+        return answers[-1]
     return search
+
+
+def search_answer(body):
+    if not isinstance(body, dict):
+        return None
+    results = body.get("results")
+    if not isinstance(results, list):
+        return body if isinstance(body.get("hits"), list) else None
+    return next((r for r in results if isinstance(r, dict) and isinstance(r.get("hits"), list) and r.get("limit") != 0), None)
 
 
 def _hit_to_row(hit):
