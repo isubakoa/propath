@@ -25,5 +25,6 @@ Pipfile.lock
 poetry.lock
 uv.lock
 pdm.lock
+*.json.lock
 
 /js/debug/

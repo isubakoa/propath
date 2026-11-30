@@ -289,7 +289,12 @@ combos = [("Design Lead", "Netherlands"), ("Blocked", "Netherlands"), ("Crash", 
 pauses = []
 rows, health = scrape.run_indeed_searches(combos, scrape_jobs=fake_jobspy, sleep=pauses.append)
 check("rows from the good searches, tagged indeed", rows == [("indeed", {"title": "Design Lead"}), ("indeed", {"title": "UX Lead"})])
-check("health counts the logged block and the exception as failed", health == {"searches": 4, "failed": 2, "rows": 2})
+check("health counts the logged block and the exception as failed", health == {"searches": 4, "failed": 2, "rows": 2, "resultsCap": scrape.RESULTS_WANTED_PER_SEARCH, "capped": 0, "cappedByMarket": {}})
+full = type("Full", (), {"__len__": lambda self: scrape.RESULTS_WANTED_PER_SEARCH, "to_dict": lambda self, orient=None: [{"title": "x"}] * scrape.RESULTS_WANTED_PER_SEARCH})
+_, capped_health = scrape.run_indeed_searches([("Design Lead", "Kuala Lumpur, Malaysia"), ("UX Lead", "Germany")],
+                                              scrape_jobs=lambda search_term, **kw: full() if search_term == "Design Lead" else Frame([{"title": "y"}]),
+                                              sleep=lambda s: None)
+check("a search that fills the results cap is counted by market", capped_health["capped"] == 1 and capped_health["cappedByMarket"] == {"Malaysia": 1})
 check("paced between searches", len(pauses) == 3)
 check("the log counter is removed afterwards",
       not any(isinstance(h, scrape.ErrorLogCount) for h in logging.getLogger("jobspy.indeed").handlers))

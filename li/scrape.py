@@ -1,3 +1,5 @@
+import fcntl
+import json
 import logging
 import math
 import os
@@ -5,6 +7,7 @@ import random
 import sys
 import time
 from concurrent.futures import ThreadPoolExecutor
+from contextlib import contextmanager
 from datetime import datetime, timezone
 
 from companies import COMPANIES, ALIASES
@@ -13,6 +16,7 @@ from roles import SEARCH_TERMS, SEARCHED_MARKETS, UNSEARCHED_MARKETS, build_fres
 
 DATA_DIR = os.environ.get("PP_DATA_DIR") or os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "data")
 OUTPUT_PATH = os.path.normpath(os.path.join(DATA_DIR, "li-snapshot.json"))
+TRICKLE_STATE_PATH = os.path.normpath(os.path.join(DATA_DIR, "li-trickle.json"))
 
 LOCATIONS = [
     "Singapore",
@@ -31,7 +35,8 @@ PRIORITY_LOCATIONS = [
     "Singapore",
     "Netherlands",
     "Germany",
-    "Dubai, United Arab Emirates",
+    "United Kingdom",
+    "Kuala Lumpur, Malaysia",
 ]
 assert all(loc in LOCATIONS for loc in PRIORITY_LOCATIONS), \
     "PRIORITY_LOCATIONS must be an exact subset of LOCATIONS"
@@ -81,6 +86,11 @@ LI_MAX_BLOCKS_IN_A_ROW = 3
 LI_MAX_BLOCK_WAIT_TOTAL_SECONDS = 15 * 60
 LI_MAX_REQUESTS_PER_RUN = 36
 LI_HISTORY_RUNS = 120
+
+TRICKLE_PACE_MINUTES = (15, 25)
+TRICKLE_PAUSE_MINUTES = 60
+TRICKLE_NEW_ROUND_GAP_HOURS = 2
+TRICKLE_LOG_KEEP = 200
 
 
 class ErrorLogCount(logging.Handler):
@@ -274,6 +284,7 @@ def run_indeed_searches(combos, debug=False, scrape_jobs=None, sleep=time.sleep)
     indeed_logger = logging.getLogger("jobspy.indeed")
     indeed_logger.addHandler(errors)
     rows, failed = [], 0
+    capped_by_market = {}
     try:
         for i, (term, location) in enumerate(combos):
             if i:
@@ -302,14 +313,228 @@ def run_indeed_searches(combos, debug=False, scrape_jobs=None, sleep=time.sleep)
             failed += errors.count > before
             if df is not None and len(df):
                 rows.extend(("indeed", row) for row in df.to_dict(orient="records"))
+                if len(df) >= RESULTS_WANTED_PER_SEARCH:
+                    market = _canonical_market_name(location)
+                    capped_by_market[market] = capped_by_market.get(market, 0) + 1
     finally:
         indeed_logger.removeHandler(errors)
+    capped = sum(capped_by_market.values())
     print(f"[scrape] indeed: {len(combos) - failed} of {len(combos)} searches ok, {len(rows)} results", file=sys.stderr)
-    return rows, {"searches": len(combos), "failed": failed, "rows": len(rows)}
+    if capped:
+        print(f"[scrape] indeed: {capped} search(es) hit the {RESULTS_WANTED_PER_SEARCH}-result cap: "
+              + ", ".join(f"{m} {n}" for m, n in sorted(capped_by_market.items(), key=lambda kv: -kv[1])), file=sys.stderr)
+    return rows, {"searches": len(combos), "failed": failed, "rows": len(rows), "resultsCap": RESULTS_WANTED_PER_SEARCH,
+                  "capped": capped, "cappedByMarket": capped_by_market}
+
+
+@contextmanager
+def snapshot_lock(path=OUTPUT_PATH):
+    with open(f"{path}.lock", "w") as lock:
+        fcntl.flock(lock, fcntl.LOCK_EX)
+        yield
+
+
+def merge_rows_into(existing, rows, debug=False):
+    index = build_index(COMPANIES, ALIASES)
+    today_iso = datetime.now(timezone.utc).strftime("%Y-%m-%d")
+    fresh_roles, fresh_open_market_roles = build_fresh_roles(rows, index, today_iso, debug=debug)
+    snapshot = merge_and_prune(existing, fresh_roles, today_iso, fresh_open_market_roles=fresh_open_market_roles,
+                               debug=debug, keep_sources={"li", "indeed", "bayt"}, seen_urls=result_urls(rows))
+    for key, value in existing.items():
+        snapshot.setdefault(key, value)
+    for key, value in (existing.get("openMarket") or {}).items():
+        snapshot["openMarket"].setdefault(key, value)
+    return snapshot
+
+
+def market_fields():
+    return {
+        "searchedMarkets": list(SEARCHED_MARKETS),
+        "unsearchedMarkets": list(UNSEARCHED_MARKETS),
+        "searchTerms": list(SEARCH_TERMS),
+        "priorityMarkets": [_canonical_market_name(loc) for loc in PRIORITY_LOCATIONS],
+    }
+
+
+def trickle_round_hours():
+    return round(len(li_searches()) * sum(TRICKLE_PACE_MINUTES) / 2 / 60)
+
+
+def trickle_settings():
+    return {"paceMinutes": list(TRICKLE_PACE_MINUTES), "pauseMinutes": TRICKLE_PAUSE_MINUTES,
+            "searches": len(li_searches()), "roundHours": trickle_round_hours()}
+
+
+def priority_first(locations):
+    return [loc for loc in locations if loc in PRIORITY_LOCATIONS] + [loc for loc in locations if loc not in PRIORITY_LOCATIONS]
+
+
+def run_indeed_all(every_hours, debug=False, scrape=None):
+    combos = [(term, loc) for loc in priority_first(LOCATIONS) for term in SEARCH_TERMS]
+    print(f"[scrape] Indeed: all {len(LOCATIONS)} markets x {len(SEARCH_TERMS)} terms = {len(combos)} searches, "
+          f"priority markets first ({', '.join(PRIORITY_LOCATIONS)}). LinkedIn runs separately, one search at a time.")
+    checked_at = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+    indeed_rows, indeed_health = (scrape or run_indeed_searches)(combos, debug=debug)
+    print(f"[scrape] {len(indeed_rows)} raw Indeed results this run")
+    with snapshot_lock():
+        existing = load_snapshot(OUTPUT_PATH)
+        snapshot = merge_rows_into(existing, indeed_rows, debug=debug)
+        om = snapshot["openMarket"]
+        for key in ("fullCycleHours", "prioritySweepHours"):
+            om.pop(key, None)
+        om.update(market_fields())
+        om.update({
+            "runEveryHours": every_hours,
+            "indeedFullSweep": True,
+            "liTrickle": trickle_settings(),
+            "liEveryHours": trickle_round_hours(),
+        })
+        health = dict(om.get("sourceHealth") or {})
+        health.update({"checkedAt": checked_at, "indeed": indeed_health})
+        om["sourceHealth"] = health
+        if debug:
+            print(f"[debug] {len(om['roles'])} open-market roles — not written (--debug mode)", file=sys.stderr)
+            return snapshot
+        write_snapshot(OUTPUT_PATH, snapshot)
+    print(f"[scrape] wrote {OUTPUT_PATH}: {len(snapshot['openMarket']['roles'])} open-market roles")
+    return snapshot
+
+
+def load_trickle_state(path):
+    try:
+        with open(path) as f:
+            data = json.load(f)
+        return data if isinstance(data, dict) else {}
+    except (OSError, ValueError):
+        return {}
+
+
+def save_trickle_state(path, state):
+    tmp = f"{path}.tmp"
+    with open(tmp, "w") as f:
+        json.dump(state, f, indent=1)
+    os.replace(tmp, path)
+
+
+def pick_trickle_search(searches, coverage, state, now_epoch):
+    keys = [li_key(*s) for s in searches]
+    rnd = state.get("round") if isinstance(state.get("round"), dict) else {}
+    done = [k for k in rnd.get("done", []) if k in keys]
+    last = _epoch(state.get("lastAt"))
+    if not rnd or last is None or now_epoch - last > TRICKLE_NEW_ROUND_GAP_HOURS * 3600 or len(done) >= len(keys):
+        rnd, done = {"started": _iso_utc(now_epoch)}, []
+    waiting = [s for s in searches if li_key(*s) not in done]
+    waiting.sort(key=lambda s: (s[0] not in PRIORITY_LOCATIONS, _epoch(coverage.get(li_key(*s))) or 0))
+    rnd["done"] = done
+    return waiting[0], rnd
+
+
+def trickle_health(state, coverage, searches, now_epoch):
+    log = state.get("log") or []
+    ok12 = {f"{e['loc']}|{e['g']}" for e in log if e.get("status") == "ok" and (_epoch(e.get("at")) or 0) > now_epoch - 12 * 3600}
+    midnight = datetime.fromtimestamp(now_epoch).replace(hour=0, minute=0, second=0, microsecond=0).timestamp()
+    refused = sum(1 for e in log if e.get("status") == "refused" and (_epoch(e.get("at")) or 0) >= midnight)
+    covered = [_epoch(coverage.get(li_key(*s))) for s in searches]
+    stalest = max((now_epoch - c) / 3600 for c in covered) if all(covered) else None
+    last = log[-1] if log else {}
+    return {
+        "mode": "trickle", "searches": len(searches), "done12h": len(ok12), "refusedToday": refused,
+        "lastAt": last.get("at"), "lastMarket": last.get("loc"), "lastStatus": last.get("status"), "lastCards": last.get("cards"),
+        "pausedUntil": state.get("pausedUntil"), "nextAt": state.get("nextAt"),
+        "roundDone": len((state.get("round") or {}).get("done", [])),
+        "stalestHours": round(stalest, 1) if stalest is not None else None,
+        "stoppedEarly": False,
+    }
+
+
+def run_li_trickle_step(force=False, state_path=TRICKLE_STATE_PATH, get=None, now=time.time, rand=random):
+    from li_guest import VARIANTS, Blocked, open_session, search
+
+    t = now()
+    state = load_trickle_state(state_path)
+    paused_until = _epoch(state.get("pausedUntil"))
+    if paused_until and t < paused_until:
+        print(f"[li-trickle] LinkedIn refused a recent search; paused until {state['pausedUntil']}")
+        return "paused"
+    next_at = _epoch(state.get("nextAt"))
+    if not force and next_at and t < next_at:
+        print(f"[li-trickle] next search due {state['nextAt']}")
+        return "not due"
+
+    searches = li_searches()
+    groups = sorted({kw for _, kw in searches}, key=[kw for _, kw in searches].index)
+    existing = load_snapshot(OUTPUT_PATH)
+    coverage = {k: v for k, v in (existing.get("liCoverage") or {}).items() if k in {li_key(*s) for s in searches}}
+    (location, keywords), rnd = pick_trickle_search(searches, coverage, state, t)
+    last = _epoch(coverage.get(li_key(location, keywords)))
+    window = (LI_FIRST_WINDOW_SECONDS if last is None
+              else min(max(t - last + LI_WINDOW_MARGIN_SECONDS, LI_MIN_WINDOW_SECONDS), LI_MAX_WINDOW_SECONDS))
+    variant = None
+    if get is None:
+        variant = rand.choice(VARIANTS)
+        get = open_session(variant)
+    entry = {"at": _iso_utc(t), "loc": location, "g": groups.index(keywords), "windowH": round(window / 3600, 1)}
+    rows = []
+    try:
+        found, _ = search(get, keywords, location, window)
+        rows = [("li", r) for r in found]
+        entry.update(status="ok", cards=len(found))
+    except Blocked as b:
+        entry.update(status="refused", http=b.status)
+    except Exception as e:
+        entry.update(status="error", error=f"{type(e).__name__}: {e}"[:200])
+
+    if entry["status"] == "ok":
+        rnd["done"] = rnd.get("done", []) + [li_key(location, keywords)]
+        state["pausedUntil"] = None
+        state["nextAt"] = _iso_utc(t + rand.uniform(*TRICKLE_PACE_MINUTES) * 60)
+    elif entry["status"] == "refused":
+        state["pausedUntil"] = _iso_utc(t + TRICKLE_PAUSE_MINUTES * 60)
+        state["nextAt"] = state["pausedUntil"]
+    else:
+        state["nextAt"] = _iso_utc(t + rand.uniform(*TRICKLE_PACE_MINUTES) * 60)
+    state["round"] = rnd
+    state["lastAt"] = entry["at"]
+    state["log"] = ((state.get("log") or []) + [entry])[-TRICKLE_LOG_KEEP:]
+
+    with snapshot_lock():
+        snapshot = load_snapshot(OUTPUT_PATH)
+        if rows:
+            snapshot = merge_rows_into(snapshot, rows)
+        snapshot.setdefault("openMarket", {"roles": []})
+        cov = dict(snapshot.get("liCoverage") or {})
+        if entry["status"] == "ok":
+            cov[li_key(location, keywords)] = entry["at"]
+        snapshot["liCoverage"] = cov
+        om = snapshot["openMarket"]
+        om.update(market_fields())
+        om.update({"liTrickle": trickle_settings(), "liEveryHours": trickle_round_hours()})
+        health = dict(om.get("sourceHealth") or {})
+        health["li"] = trickle_health(state, cov, searches, t)
+        om["sourceHealth"] = health
+        write_snapshot(OUTPUT_PATH, snapshot)
+    save_trickle_state(state_path, state)
+
+    where = f"{location} (keyword group {entry['g'] + 1} of {len(groups)})"
+    if entry["status"] == "ok":
+        print(f"[li-trickle] {where}: {entry['cards']} job(s) in the last {entry['windowH']} h"
+              f"{' via ' + variant if variant else ''}; next search {state['nextAt']}")
+    elif entry["status"] == "refused":
+        print(f"[li-trickle] {where}: LinkedIn refused (HTTP {entry.get('http')}); pausing LinkedIn until {state['pausedUntil']}")
+    else:
+        print(f"[li-trickle] {where}: failed ({entry['error']}); next search {state['nextAt']}")
+    return entry["status"]
 
 
 def main():
     debug = "--debug" in sys.argv
+    if "--li-one" in sys.argv:
+        run_li_trickle_step(force="--force" in sys.argv)
+        return
+    if "--indeed-all" in sys.argv:
+        every = float(sys.argv[sys.argv.index("--every-hours") + 1]) if "--every-hours" in sys.argv else 3
+        run_indeed_all(every + 0 if every % 1 else int(every), debug=debug)
+        return
     forced_chunk = None
     if "--chunk" in sys.argv:
         forced_chunk = int(sys.argv[sys.argv.index("--chunk") + 1])
@@ -383,7 +608,8 @@ def main():
               f"not written to {OUTPUT_PATH} (--debug mode)", file=sys.stderr)
         return
 
-    write_snapshot(OUTPUT_PATH, snapshot)
+    with snapshot_lock():
+        write_snapshot(OUTPUT_PATH, snapshot)
     total_roles = sum(len(c["roles"]) for c in snapshot["companies"].values())
     print(
         f"[scrape] wrote {OUTPUT_PATH}: {len(snapshot['companies'])} companies, {total_roles} roles, "
