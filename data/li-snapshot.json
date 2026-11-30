@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T20:33:12Z",
+  "generatedAt": "2026-11-30T23:49:09Z",
   "companies": {
     "google": {
       "roles": [
@@ -12007,7 +12007,8 @@
         "postedDate": "2026-11-30",
         "source": "li",
         "sources": [
-          "li"
+          "li",
+          "indeed"
         ],
         "sponsorshipSignal": [],
         "lastSeenAt": "2026-11-30"
@@ -13498,6 +13499,120 @@
         "lastSeenAt": "2026-11-30"
       },
       {
+        "employer": "Product Heroes",
+        "market": "Italy",
+        "title": "Product Manager - Insurtech @ Scaleup Insurtech",
+        "location": "Milan, Lombardy, Italy",
+        "url": "https://www.linkedin.com/jobs/view/4496318636",
+        "postedDate": "2026-11-30",
+        "source": "li",
+        "sources": [
+          "li"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-11-30"
+      },
+      {
+        "employer": "AGL Energy",
+        "market": "Australia",
+        "title": "Product Owner",
+        "location": "Docklands, VIC, Australia",
+        "url": "https://au.indeed.com/viewjob?jk=01ffb8d13c230eeb",
+        "postedDate": "2026-11-30",
+        "source": "indeed",
+        "sources": [
+          "indeed"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-11-30"
+      },
+      {
+        "employer": "Teknion Ltd",
+        "market": "Canada",
+        "title": "Team Lead - Product Solutions Designer",
+        "location": "Toronto, ON, Canada",
+        "url": "https://ca.indeed.com/viewjob?jk=a80c1ab03466e188",
+        "postedDate": "2026-11-30",
+        "source": "indeed",
+        "sources": [
+          "indeed"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-11-30"
+      },
+      {
+        "employer": "Deloitte",
+        "market": "Canada",
+        "title": "Manager, Digital Product Management - Digital Customer",
+        "location": "Toronto, ON, Canada",
+        "url": "https://ca.indeed.com/viewjob?jk=ee2b5d5083407519",
+        "postedDate": "2026-11-30",
+        "source": "indeed",
+        "sources": [
+          "indeed"
+        ],
+        "sponsorshipSignal": [
+          "global talent"
+        ],
+        "lastSeenAt": "2026-11-30"
+      },
+      {
+        "employer": "Commission des normes, de l'\u00e9quit\u00e9, de la sant\u00e9 et de la s\u00e9curit\u00e9 du travail (CNESST)",
+        "market": "Canada",
+        "title": "Conseill\u00e8re ou conseiller ux et strat\u00e9gie web",
+        "location": "Quebec City, QC, Canada",
+        "url": "https://ca.indeed.com/viewjob?jk=6df58bf200050b64",
+        "postedDate": "2026-11-30",
+        "source": "indeed",
+        "sources": [
+          "indeed"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-11-30"
+      },
+      {
+        "employer": "CIBC",
+        "market": "Canada",
+        "title": "Senior Product Designer",
+        "location": "Toronto, ON, Canada",
+        "url": "https://ca.indeed.com/viewjob?jk=4140d20ec185a89b",
+        "postedDate": "2026-11-30",
+        "source": "indeed",
+        "sources": [
+          "indeed"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-11-30"
+      },
+      {
+        "employer": "RateHub",
+        "market": "Canada",
+        "title": "Creative Strategist - Freelancer",
+        "location": "Remote, Canada",
+        "url": "https://ca.indeed.com/viewjob?jk=ba8d1f11917d5124",
+        "postedDate": "2026-11-30",
+        "source": "indeed",
+        "sources": [
+          "indeed"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-11-30"
+      },
+      {
+        "employer": "Spiire",
+        "market": "Australia",
+        "title": "Senior Civil Designer / Design Lead",
+        "location": "SA, Australia",
+        "url": "https://au.indeed.com/viewjob?jk=686e9233414044d4",
+        "postedDate": "2026-11-30",
+        "source": "indeed",
+        "sources": [
+          "indeed"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-11-30"
+      },
+      {
         "employer": "WHOOSHPRO PTE. LTD.",
         "market": "Singapore",
         "title": "Digital Project Executive (Project Management / UX)",
@@ -13860,7 +13975,7 @@
           "indeed"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-11-29"
+        "lastSeenAt": "2026-11-30"
       },
       {
         "employer": "PHC Partners",
@@ -14243,6 +14358,34 @@
         "lastSeenAt": "2026-11-30"
       },
       {
+        "employer": "OKB Technology Company Limited",
+        "market": "Hong Kong",
+        "title": "Senior Product Manager, DevOps and AI AgentNew",
+        "location": "Hong Kong",
+        "url": "https://hk.indeed.com/viewjob?jk=918cfef6fbf53074",
+        "postedDate": "2026-11-28",
+        "source": "indeed",
+        "sources": [
+          "indeed"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-11-30"
+      },
+      {
+        "employer": "Manulife",
+        "market": "Canada",
+        "title": "Senior Data & AI Strategist, GTO",
+        "location": "Toronto, ON, Canada",
+        "url": "https://ca.indeed.com/viewjob?jk=4e66f0b235ca42a0",
+        "postedDate": "2026-11-28",
+        "source": "indeed",
+        "sources": [
+          "indeed"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-11-30"
+      },
+      {
         "employer": "Smart Bricks",
         "market": "United Arab Emirates",
         "title": "Chief Product Officer",
@@ -14561,20 +14704,6 @@
         "source": "li",
         "sources": [
           "li"
-        ],
-        "sponsorshipSignal": [],
-        "lastSeenAt": "2026-11-29"
-      },
-      {
-        "employer": "OKB Technology Company Limited",
-        "market": "Hong Kong",
-        "title": "Senior Product Manager, DevOps and AI AgentNew",
-        "location": "Hong Kong",
-        "url": "https://hk.indeed.com/viewjob?jk=918cfef6fbf53074",
-        "postedDate": "2026-11-28",
-        "source": "indeed",
-        "sources": [
-          "indeed"
         ],
         "sponsorshipSignal": [],
         "lastSeenAt": "2026-11-29"
@@ -17113,20 +17242,6 @@
         "lastSeenAt": "2026-11-30"
       },
       {
-        "employer": "HCLTech",
-        "market": "Canada",
-        "title": "Senior Design Lead",
-        "location": "Ajax, ON, Canada",
-        "url": "https://ca.indeed.com/viewjob?jk=75f978d0a91d917e",
-        "postedDate": "2026-11-27",
-        "source": "indeed",
-        "sources": [
-          "indeed"
-        ],
-        "sponsorshipSignal": [],
-        "lastSeenAt": "2026-11-30"
-      },
-      {
         "employer": "Camlin Group Ltd",
         "market": "United Kingdom",
         "title": "Product Manager - Software",
@@ -17183,21 +17298,6 @@
         "lastSeenAt": "2026-11-30"
       },
       {
-        "employer": "zvoove Group",
-        "market": "Germany",
-        "title": "(Senior) Product Manager (m/f/d) - zvoove Insights",
-        "location": "Munich, Bavaria, Germany",
-        "url": "https://www.linkedin.com/jobs/view/4496050203",
-        "postedDate": "2026-11-27",
-        "source": "li",
-        "sources": [
-          "li",
-          "indeed"
-        ],
-        "sponsorshipSignal": [],
-        "lastSeenAt": "2026-11-29"
-      },
-      {
         "employer": "Hasbro, Inc.",
         "market": "Hong Kong",
         "title": "Manager, Product Costing",
@@ -17209,7 +17309,7 @@
           "indeed"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-11-29"
+        "lastSeenAt": "2026-11-30"
       },
       {
         "employer": "GHD",
@@ -17220,6 +17320,49 @@
         "postedDate": "2026-11-27",
         "source": "indeed",
         "sources": [
+          "indeed"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-11-30"
+      },
+      {
+        "employer": "TripArc",
+        "market": "Canada",
+        "title": "Senior Product Manager - Mobile",
+        "location": "Toronto, ON, Canada",
+        "url": "https://ca.indeed.com/viewjob?jk=132e71ce02c719d8",
+        "postedDate": "2026-11-27",
+        "source": "indeed",
+        "sources": [
+          "indeed"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-11-30"
+      },
+      {
+        "employer": "Mosaic North America",
+        "market": "Canada",
+        "title": "Strategist",
+        "location": "Toronto, ON, Canada",
+        "url": "https://ca.indeed.com/viewjob?jk=00ff4b01821eb072",
+        "postedDate": "2026-11-27",
+        "source": "indeed",
+        "sources": [
+          "indeed"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-11-30"
+      },
+      {
+        "employer": "zvoove Group",
+        "market": "Germany",
+        "title": "(Senior) Product Manager (m/f/d) - zvoove Insights",
+        "location": "Munich, Bavaria, Germany",
+        "url": "https://www.linkedin.com/jobs/view/4496050203",
+        "postedDate": "2026-11-27",
+        "source": "li",
+        "sources": [
+          "li",
           "indeed"
         ],
         "sponsorshipSignal": [],
@@ -22205,6 +22348,48 @@
         "title": "Senior Product Specialist - Home \u2013 CHO Herengracht Amsterdam | 40h",
         "location": "Amsterdam, NH, Netherlands",
         "url": "https://nl.indeed.com/viewjob?jk=dd8d3569fa7ed382",
+        "postedDate": "2026-11-26",
+        "source": "indeed",
+        "sources": [
+          "indeed"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-11-30"
+      },
+      {
+        "employer": "CCM Hockey",
+        "market": "Canada",
+        "title": "Product Manager, Helmets & Facial Protection",
+        "location": "Montr\u00e9al, QC, Canada",
+        "url": "https://ca.indeed.com/viewjob?jk=ede8e2eae30b7047",
+        "postedDate": "2026-11-26",
+        "source": "indeed",
+        "sources": [
+          "indeed"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-11-30"
+      },
+      {
+        "employer": "Corus Entertainment",
+        "market": "Canada",
+        "title": "Sr Product Manager, Digital Tech Req# 4243",
+        "location": "Toronto, ON, Canada",
+        "url": "https://ca.indeed.com/viewjob?jk=b3a936c69a1a0bb4",
+        "postedDate": "2026-11-26",
+        "source": "indeed",
+        "sources": [
+          "indeed"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-11-30"
+      },
+      {
+        "employer": "DAC Group / Canada Ltd.",
+        "market": "Canada",
+        "title": "Content Strategist",
+        "location": "Toronto, ON, Canada",
+        "url": "https://ca.indeed.com/viewjob?jk=b07a44e04fbb7fcc",
         "postedDate": "2026-11-26",
         "source": "indeed",
         "sources": [
@@ -27570,25 +27755,53 @@
         "lastSeenAt": "2026-11-30"
       },
       {
-        "employer": "Department of Education",
-        "market": "Australia",
-        "title": "Strategy and Implementation Senior Strategy Advisor",
-        "location": "Melbourne, VIC, Australia",
-        "url": "https://au.indeed.com/viewjob?jk=12c1c9733ee12e1a",
+        "employer": "Mandarin Oriental Hotel Group",
+        "market": "Italy",
+        "title": "Director of Commercial Strategy",
+        "location": "Milano, LOM, Italy",
+        "url": "https://it.indeed.com/viewjob?jk=c086d07cc9cfa8f0",
         "postedDate": "2026-11-25",
         "source": "indeed",
         "sources": [
           "indeed"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-11-29"
+        "lastSeenAt": "2026-11-30"
       },
       {
-        "employer": "Mandarin Oriental Hotel Group",
-        "market": "Italy",
-        "title": "Director of Commercial Strategy",
-        "location": "Milano, LOM, Italy",
-        "url": "https://it.indeed.com/viewjob?jk=c086d07cc9cfa8f0",
+        "employer": "HCLTech",
+        "market": "Canada",
+        "title": "Senior Design Lead",
+        "location": "Vancouver, BC, Canada",
+        "url": "https://ca.indeed.com/viewjob?jk=b4fa8879f8e167d8",
+        "postedDate": "2026-11-25",
+        "source": "indeed",
+        "sources": [
+          "indeed"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-11-30"
+      },
+      {
+        "employer": "Confirmed Attics & insulation",
+        "market": "Canada",
+        "title": "Video Editor & Content Strategist (Social Media)",
+        "location": "Markham, ON, Canada",
+        "url": "https://ca.indeed.com/viewjob?jk=a3396beab3bc710f",
+        "postedDate": "2026-11-25",
+        "source": "indeed",
+        "sources": [
+          "indeed"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-11-30"
+      },
+      {
+        "employer": "Department of Education",
+        "market": "Australia",
+        "title": "Strategy and Implementation Senior Strategy Advisor",
+        "location": "Melbourne, VIC, Australia",
+        "url": "https://au.indeed.com/viewjob?jk=12c1c9733ee12e1a",
         "postedDate": "2026-11-25",
         "source": "indeed",
         "sources": [
@@ -32340,7 +32553,63 @@
           "indeed"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-11-29"
+        "lastSeenAt": "2026-11-30"
+      },
+      {
+        "employer": "Government of South Australia",
+        "market": "Australia",
+        "title": "ASO8 - Lead, Country Education Strategy",
+        "location": "Adelaide, SA, Australia",
+        "url": "https://au.indeed.com/viewjob?jk=dfe470079f885774",
+        "postedDate": "2026-11-24",
+        "source": "indeed",
+        "sources": [
+          "indeed"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-11-30"
+      },
+      {
+        "employer": "Intact",
+        "market": "Canada",
+        "title": "D\u00e9veloppeur web, c\u00f4t\u00e9 client (Front-End) et c\u00f4t\u00e9 serveur (Back-End) / JavaScript / UX",
+        "location": "Laval, QC, Canada",
+        "url": "https://ca.indeed.com/viewjob?jk=9000742b313edb62",
+        "postedDate": "2026-11-24",
+        "source": "indeed",
+        "sources": [
+          "indeed"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-11-30"
+      },
+      {
+        "employer": "McMaster University",
+        "market": "Canada",
+        "title": "Director, Advancement Communications & Editorial Strategy",
+        "location": "Hamilton, ON, Canada",
+        "url": "https://ca.indeed.com/viewjob?jk=a5f56c550f59afe6",
+        "postedDate": "2026-11-24",
+        "source": "indeed",
+        "sources": [
+          "indeed"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-11-30"
+      },
+      {
+        "employer": "Arup",
+        "market": "Australia",
+        "title": "First Nations Strategy and Programs Lead | Part-Time",
+        "location": "Brisbane, QLD, Australia",
+        "url": "https://au.indeed.com/viewjob?jk=e4ad3ea4c9414a4b",
+        "postedDate": "2026-11-24",
+        "source": "indeed",
+        "sources": [
+          "indeed"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-11-30"
       },
       {
         "employer": "World Food Programme",
@@ -32352,20 +32621,6 @@
         "source": "li",
         "sources": [
           "li",
-          "indeed"
-        ],
-        "sponsorshipSignal": [],
-        "lastSeenAt": "2026-11-29"
-      },
-      {
-        "employer": "Government of South Australia",
-        "market": "Australia",
-        "title": "ASO8 - Lead, Country Education Strategy",
-        "location": "Adelaide, SA, Australia",
-        "url": "https://au.indeed.com/viewjob?jk=dfe470079f885774",
-        "postedDate": "2026-11-24",
-        "source": "indeed",
-        "sources": [
           "indeed"
         ],
         "sponsorshipSignal": [],
@@ -40159,6 +40414,20 @@
         "title": "Staff Product Designer",
         "location": "Toronto, ON, Canada",
         "url": "https://ca.indeed.com/viewjob?jk=7e678cc2ef408761",
+        "postedDate": "2026-11-21",
+        "source": "indeed",
+        "sources": [
+          "indeed"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-11-30"
+      },
+      {
+        "employer": "Finlink Group",
+        "market": "Canada",
+        "title": "Senior Product Manager",
+        "location": "Aurora, ON, Canada",
+        "url": "https://ca.indeed.com/viewjob?jk=5e7fc84f6990b5c7",
         "postedDate": "2026-11-21",
         "source": "indeed",
         "sources": [
@@ -73071,43 +73340,38 @@
       "United Kingdom",
       "Malaysia"
     ],
-    "runEveryHours": 7.2,
-    "fullCycleHours": 22,
-    "prioritySweepHours": 14,
+    "runEveryHours": 6.6,
+    "fullCycleHours": 20,
+    "prioritySweepHours": 13,
     "liEveryHours": 7,
     "sourceHealth": {
-      "checkedAt": "2026-11-30T19:59:54Z",
+      "checkedAt": "2026-11-30T23:26:20Z",
       "li": {
-        "variant": "chrome",
+        "variant": "requests",
         "searches": 30,
-        "done": 3,
-        "requests": 7,
+        "done": 1,
+        "requests": 5,
         "blocked": 4,
         "stoppedEarly": true,
-        "rows": 165,
-        "capped": 2,
+        "rows": 13,
+        "capped": 0,
         "stalestHours": null,
-        "firstBlockRequest": 2,
-        "firstBlockSecs": 78,
-        "minutes": 25.2
+        "firstBlockRequest": 1,
+        "firstBlockSecs": 0,
+        "minutes": 22.8
       },
       "indeed": {
-        "searches": 238,
+        "searches": 68,
         "failed": 0,
-        "rows": 3246,
+        "rows": 652,
         "resultsCap": 20,
-        "capped": 130,
+        "capped": 23,
         "cappedByMarket": {
-          "Hong Kong": 8,
-          "Australia": 11,
-          "Italy": 4,
-          "Canada": 11,
-          "United Arab Emirates": 8,
-          "Singapore": 24,
-          "Netherlands": 11,
-          "Germany": 17,
-          "United Kingdom": 24,
-          "Malaysia": 12
+          "Canada": 10,
+          "Australia": 5,
+          "Hong Kong": 3,
+          "Italy": 2,
+          "United Arab Emirates": 3
         }
       }
     }
@@ -73126,7 +73390,7 @@
     "Netherlands|\"principal product designer\" OR \"staff product designer\" OR \"design lead\" OR \"ux lead\" OR \"ux strategist\" OR \"ux consultant\" OR \"ux specialist\" OR \"senior design manager\" OR \"senior ux manager\" OR \"design strategist\"": "2026-11-30T00:00:30Z",
     "Netherlands|\"design thinking lead\" OR \"design technologist\" OR \"creative technologist\" OR \"vp of design\" OR \"head of product design\" OR \"head of design\" OR \"design director\"": "2026-11-30T04:34:49Z",
     "Italy|\"product manager\" OR \"product owner\" OR \"product lead\" OR \"product strategist\" OR \"senior product designer\" OR \"senior ux designer\" OR \"senior ux/ui designer\" OR \"experience designer\" OR \"cx designer\" OR \"lead product designer\"": "2026-11-30T20:13:36Z",
-    "Italy|\"principal product designer\" OR \"staff product designer\" OR \"design lead\" OR \"ux lead\" OR \"ux strategist\" OR \"ux consultant\" OR \"ux specialist\" OR \"senior design manager\" OR \"senior ux manager\" OR \"design strategist\"": "2026-11-28T20:11:17Z",
+    "Italy|\"principal product designer\" OR \"staff product designer\" OR \"design lead\" OR \"ux lead\" OR \"ux strategist\" OR \"ux consultant\" OR \"ux specialist\" OR \"senior design manager\" OR \"senior ux manager\" OR \"design strategist\"": "2026-11-30T23:37:48Z",
     "Italy|\"design thinking lead\" OR \"design technologist\" OR \"creative technologist\" OR \"vp of design\" OR \"head of product design\" OR \"head of design\" OR \"design director\"": "2026-11-29T09:11:17Z",
     "Germany|\"product manager\" OR \"product owner\" OR \"product lead\" OR \"product strategist\" OR \"senior product designer\" OR \"senior ux designer\" OR \"senior ux/ui designer\" OR \"experience designer\" OR \"cx designer\" OR \"lead product designer\"": "2026-11-28T20:28:11Z",
     "Germany|\"principal product designer\" OR \"staff product designer\" OR \"design lead\" OR \"ux lead\" OR \"ux strategist\" OR \"ux consultant\" OR \"ux specialist\" OR \"senior design manager\" OR \"senior ux manager\" OR \"design strategist\"": "2026-11-28T20:29:40Z",
@@ -73147,65 +73411,47 @@
     {
       "s": 0,
       "loc": "Canada",
+      "g": 1,
+      "windowH": 12.0,
+      "status": 429,
+      "blocked": true,
+      "title": "",
+      "bytes": 24633
+    },
+    {
+      "s": 300,
+      "loc": "Canada",
+      "g": 1,
+      "windowH": 12.0,
+      "status": 429,
+      "blocked": true,
+      "title": "",
+      "bytes": 24633
+    },
+    {
+      "s": 688,
+      "loc": "Italy",
+      "g": 1,
+      "windowH": 52.4,
+      "status": 200,
+      "cards": 13,
+      "bytes": 153747
+    },
+    {
+      "s": 768,
+      "loc": "Singapore",
       "g": 0,
-      "windowH": 12.0,
-      "status": 200,
-      "cards": 60,
-      "bytes": 312270
-    },
-    {
-      "s": 78,
-      "loc": "Canada",
-      "g": 1,
-      "windowH": 12.0,
+      "windowH": 52.4,
       "status": 429,
       "blocked": true,
       "title": "",
       "bytes": 24633
     },
     {
-      "s": 378,
-      "loc": "Canada",
-      "g": 1,
-      "windowH": 12.0,
-      "status": 429,
-      "blocked": true,
-      "title": "",
-      "bytes": 24633
-    },
-    {
-      "s": 740,
-      "loc": "Canada",
-      "g": 2,
-      "windowH": 12.0,
-      "status": 200,
-      "cards": 45,
-      "bytes": 261696
-    },
-    {
-      "s": 822,
-      "loc": "Italy",
+      "s": 1068,
+      "loc": "Singapore",
       "g": 0,
-      "windowH": 49.1,
-      "status": 200,
-      "cards": 60,
-      "bytes": 310117
-    },
-    {
-      "s": 912,
-      "loc": "Italy",
-      "g": 1,
-      "windowH": 49.1,
-      "status": 429,
-      "blocked": true,
-      "title": "",
-      "bytes": 24633
-    },
-    {
-      "s": 1212,
-      "loc": "Italy",
-      "g": 1,
-      "windowH": 49.1,
+      "windowH": 52.4,
       "status": 429,
       "blocked": true,
       "title": "",
@@ -73213,21 +73459,6 @@
     }
   ],
   "liHistory": [
-    {
-      "at": "2026-10-28T15:14:34Z",
-      "variant": "chrome",
-      "searches": 33,
-      "done": 33,
-      "requests": 33,
-      "blocked": 0,
-      "stoppedEarly": false,
-      "rows": 737,
-      "capped": 5,
-      "stalestHours": 0.7,
-      "firstBlockRequest": null,
-      "firstBlockSecs": null,
-      "minutes": 40.8
-    },
     {
       "at": "2026-10-28T20:22:36Z",
       "variant": "chrome",
@@ -75012,10 +75243,25 @@
       "firstBlockRequest": 2,
       "firstBlockSecs": 78,
       "minutes": 25.2
+    },
+    {
+      "at": "2026-11-30T23:26:20Z",
+      "variant": "requests",
+      "searches": 30,
+      "done": 1,
+      "requests": 5,
+      "blocked": 4,
+      "stoppedEarly": true,
+      "rows": 13,
+      "capped": 0,
+      "stalestHours": null,
+      "firstBlockRequest": 1,
+      "firstBlockSecs": 0,
+      "minutes": 22.8
     }
   ],
   "indeedRotation": {
-    "chunk": 0,
-    "priority": true
+    "chunk": 1,
+    "priority": false
   }
 }
