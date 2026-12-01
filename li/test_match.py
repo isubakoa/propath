@@ -97,6 +97,14 @@ KNOWN_COLLISIONS = {
 }
 
 TITLE_CASES = [
+    ("Product Manager", False, "below"),
+    ("Digital Product Manager, Payments", False, "below"),
+    ("Senior Product Manager", True, "below"),
+    ("Sr. Product Manager", True, "below"),
+    ("Lead Product Manager, Payments", True, "below"),
+    ("Group Product Manager", True, "below"),
+    ("Product Owner", True, "below"),
+    ("Head of Product", True, "below"),
     ("Director, Product Design", True, "target"),
     ("Head of UX Research", True, "target"),
     ("Senior Product Designer", True, "below"),
@@ -353,13 +361,14 @@ def run():
 
     print("-- open-market: CANONICAL_MARKETS derivation (2026-09-23, sanity; "
           "LOCATIONS trimmed 25 -> 15 on 2026-09-24, 15 -> 11 on 2026-10-27; Japan 16-24 Nov; + Finland, not searched, 2026-11-24; "
-          "+ Estonia, Austria, Denmark, Sweden, not searched, 2026-11-26; New Zealand -> Canada, Ireland not searched, 2026-11-30) --")
+          "+ Estonia, Austria, Denmark, Sweden, not searched, 2026-11-26; New Zealand -> Canada, Ireland not searched, 2026-11-30; open market cut to the 5 priority markets, 2026-12-01) --")
     canonical_checks = [
-        ("22 canonical markets: 10 searched, 10 Talent Hubs-only, Ireland and New Zealand accepted but not searched",
+        ("22 canonical markets: 5 open market, 13 talent hubs only, 4 recognised only (2026-12-01)",
          len(CANONICAL_MARKETS) == 22),
-        ("Canada searched (2026-11-30)", "Canada" in SEARCHED_MARKETS),
-        ("Ireland and New Zealand accepted, not searched (2026-11-30)",
-         all(m in CANONICAL_MARKETS and m not in SEARCHED_MARKETS for m in ("Ireland", "New Zealand"))),
+        ("open market = the 5 priority markets (2026-12-01)",
+         SEARCHED_MARKETS == ["Singapore", "Netherlands", "Germany", "United Kingdom", "Malaysia"]),
+        ("Australia, Canada and Ireland are talent-hub markets, not open market (2026-12-01)",
+         all(m in CANONICAL_MARKETS and m not in SEARCHED_MARKETS for m in ("Australia", "Canada", "Ireland"))),
         ("a Toronto posting is Canada", market_for_location("Toronto, ON") == "Canada"),
         ("a Californian 'CA' posting isn't Canada", market_for_location("San Jose, CA") != "Canada"),
         ("Singapore present (bare LOCATIONS entry, unchanged)", "Singapore" in CANONICAL_MARKETS),

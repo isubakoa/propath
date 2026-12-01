@@ -81,9 +81,23 @@ def domain_tier(title):
     return "stretch"
 
 
+PLAIN_PRODUCT_MANAGER = re.compile(r"product manager", re.IGNORECASE)
+PM_SENIORITY = re.compile(
+    r"(senior|\bsr\b|\bsr\.|\blead\b|principal|staff|\bgroup\b|head of|director|\bvp\b|vice president|chief|\bavp\b)",
+    re.IGNORECASE,
+)
+
+
+def is_plain_product_manager(title):
+    t = title or ""
+    return bool(PLAIN_PRODUCT_MANAGER.search(t)) and not PM_SENIORITY.search(t)
+
+
 def is_role_relevant(title):
     t = title or ""
     if match_negative_filters(t):
+        return False
+    if is_plain_product_manager(t):
         return False
     if ALWAYS_ALLOW.search(t):
         return True

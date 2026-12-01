@@ -10,7 +10,7 @@ from common import Collector, clean, make_row, place, request
 SITE_URL = "https://www.jobbank.gc.ca"
 SEARCH_URL = SITE_URL + "/jobsearch/jobsearch"
 QUERIES = ("product manager", "product owner", "product designer", "ux designer", "ui designer",
-           "user experience designer", "service designer", "design manager")
+           "user experience designer", "service designer")
 MAX_PAGES_PER_QUERY = 2
 PAUSE_SECONDS = 1.0
 

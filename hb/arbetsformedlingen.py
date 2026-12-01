@@ -5,7 +5,7 @@ import requests
 from common import Collector, is_english, iso_date, make_row, place, request
 
 SEARCH_URL = "https://jobsearch.api.jobtechdev.se/search"
-QUERIES = ("product manager", "product owner", "product lead", "product designer", "ux", "service designer",
+QUERIES = ("product manager", "product owner", "product designer", "ux", "service designer",
            "design lead", "head of design", "designer")
 PAGE_SIZE = 100
 MAX_PAGES_PER_QUERY = 3

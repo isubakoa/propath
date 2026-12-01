@@ -2,9 +2,9 @@ from datetime import datetime, timedelta, timezone
 
 from match import normalize_employer_name, role_identity
 from roles import EXPIRY_DAYS, merge_and_prune
+from roles import SEARCHED_MARKETS
 from scrape import (
-    all_combos, rotating_combos, priority_combos, SEARCH_TERMS, LOCATIONS, PRIORITY_LOCATIONS,
-    ROTATING_LOCATIONS, COMBOS_PER_RUN, SCHEDULE_INTERVAL_HOURS, next_rotation, observed_run_gap_hours,
+    all_combos, SEARCH_TERMS, LOCATIONS, SCHEDULE_INTERVAL_HOURS, observed_run_gap_hours,
 )
 
 failures = 0
@@ -32,34 +32,8 @@ combos = all_combos()
 check("total combo count", len(combos), len(SEARCH_TERMS) * len(LOCATIONS))
 check("no duplicate combos", len(set(combos)), len(combos))
 
-rotating = rotating_combos()
-priority = priority_combos()
-check("rotating combo count", len(rotating), len(SEARCH_TERMS) * len(ROTATING_LOCATIONS))
-check("priority combo count", len(priority), len(SEARCH_TERMS) * len(PRIORITY_LOCATIONS))
-check("rotating + priority combos partition all_combos() exactly (same multiset, no gaps/overlap)",
-      sorted(rotating + priority), sorted(combos))
-check("rotating and priority combo sets are disjoint",
-      set(rotating) & set(priority), set())
-
-import math
-total_chunks = math.ceil(len(rotating) / COMBOS_PER_RUN)
-cycle_days = total_chunks * 8 / 24
-print(f"  (info) {total_chunks} chunks x 8h = {cycle_days:.2f}-day full rotation cycle "
-      f"for the {len(rotating)} rotating combos ({len(PRIORITY_LOCATIONS)} priority markets swept separately, "
-      f"every other run, on top of each chunk)")
-check("EXPIRY_DAYS comfortably exceeds 2x rotation cycle", EXPIRY_DAYS > 2 * cycle_days, True)
-
-print("-- next_rotation (stateful, 2026-11-16) --")
-state, seen, sweeps = None, [], []
-for _ in range(total_chunks * 2):
-    chunk, prio = next_rotation(state, total_chunks)
-    seen.append(chunk); sweeps.append(prio)
-    state = {"chunk": chunk, "priority": prio}
-check("every run takes the next chunk, wrapping", seen, list(range(total_chunks)) * 2)
-check("priority sweep alternates, starting with a sweep", sweeps, [True, False] * total_chunks)
-check("unreadable state starts over", next_rotation({"chunk": "x"}, total_chunks), (0, True))
-check("a chunk past the end (fewer chunks now) wraps", next_rotation({"chunk": total_chunks + 3, "priority": False}, total_chunks)[0], (total_chunks + 4) % total_chunks)
-check("--chunk / --no-priority override", next_rotation({"chunk": 0, "priority": False}, total_chunks, 2, False), (2 % total_chunks, False))
+check("open market searches exactly the 5 markets", [l.split(",")[-1].strip() for l in LOCATIONS], SEARCHED_MARKETS)
+check("open market markets", SEARCHED_MARKETS, ["Singapore", "Netherlands", "Germany", "United Kingdom", "Malaysia"])
 
 print("-- observed_run_gap_hours --")
 def hist(*hours_apart):
@@ -142,6 +116,18 @@ fresh_om = fresh_entry(normalize_employer_name("Example Fintech"), "Director of 
 snap = merge_and_prune(existing, {}, today, fresh_open_market_roles=fresh_om)
 check("Case 7: open-market role count unchanged (matched, not duplicated)", len(snap["openMarket"]["roles"]), 1)
 check("Case 7: open-market role's lastSeenAt refreshed", snap["openMarket"]["roles"][0]["lastSeenAt"], today)
+
+print("-- merge_and_prune: open market keeps only its markets (1 Dec 2026) --")
+existing = {"companies": {}, "openMarket": {"roles": [
+    {"employer": "Aussie Bank", "market": "Australia", "title": "Head of Design", "location": "Sydney, Australia",
+     "url": "https://li.com/jobs/AU1", "postedDate": days_ago(2), "source": "li", "sources": ["li"], "lastSeenAt": days_ago(2)},
+    {"employer": "Dutch Bank", "market": "Netherlands", "title": "Head of Design", "location": "Amsterdam, Netherlands",
+     "url": "https://li.com/jobs/NL1", "postedDate": days_ago(2), "source": "li", "sources": ["li"], "lastSeenAt": days_ago(2)},
+]}}
+snap = merge_and_prune(existing, {}, today, markets=SEARCHED_MARKETS)
+check("Case 8: roles outside the 5 markets dropped, the rest kept", [r["market"] for r in snap["openMarket"]["roles"]], ["Netherlands"])
+snap = merge_and_prune(existing, {}, today)
+check("Case 8: without a market list (talent hubs) both kept", len(snap["openMarket"]["roles"]), 2)
 
 print(f"\n{'ALL PASSED' if failures == 0 else f'{failures} FAILED'}")
 if failures:

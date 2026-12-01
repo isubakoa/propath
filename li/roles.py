@@ -13,14 +13,10 @@ from match import (
 )
 
 PRODUCT_TERMS = [
-    "Product Manager",
     "Product Owner",
-    "Product Lead",
-    "Product Strategist",
     "Senior Product Manager",
     "Lead Product Manager",
     "Principal Product Manager",
-    "Group Product Manager",
 ]
 
 DESIGN_TERMS = [
@@ -30,22 +26,14 @@ DESIGN_TERMS = [
     "Senior UX/UI Designer",
     "Experience Designer",
     "User Experience Designer",
-    "CX Designer",
     "Lead Product Designer",
     "Principal Product Designer",
     "Staff Product Designer",
     "Design Lead",
     "UX Lead",
-    "UX Strategist",
-    "UX Consultant",
     "UX Specialist",
-    "Senior Design Manager",
-    "Senior UX Manager",
-    "Design Strategist",
-    "Design Thinking Lead",
     "Design Technologist",
     "Creative Technologist",
-    "VP of Design",
     "Head of Product Design",
     "Head of Design",
     "Design Director",
@@ -117,12 +105,11 @@ def sponsorship_signal(description):
     return hits
 
 
-SEARCHED_MARKETS = ["Singapore", "Hong Kong", "Australia", "Netherlands", "Italy", "Germany",
-                    "United Kingdom", "Canada", "Malaysia", "United Arab Emirates"]
-EXTRA_MARKETS = ["Finland", "Estonia", "Austria", "Denmark", "Sweden", "Norway", "Belgium", "Luxembourg",
-                 "Lithuania", "Malta"]
-UNSEARCHED_MARKETS = ["Ireland", "New Zealand"]
-CANONICAL_MARKETS = SEARCHED_MARKETS + EXTRA_MARKETS + UNSEARCHED_MARKETS
+SEARCHED_MARKETS = ["Singapore", "Netherlands", "Germany", "United Kingdom", "Malaysia"]
+EXTRA_MARKETS = ["Australia", "Canada", "Ireland", "Finland", "Estonia", "Austria", "Denmark", "Sweden", "Norway",
+                 "Belgium", "Luxembourg", "Lithuania", "Malta"]
+OTHER_MARKETS = ["Hong Kong", "Italy", "United Arab Emirates", "New Zealand"]
+CANONICAL_MARKETS = SEARCHED_MARKETS + EXTRA_MARKETS + OTHER_MARKETS
 
 MARKET_ALIASES = {
     "United Arab Emirates": ["uae"],
@@ -234,7 +221,7 @@ def duplicate_key(key, title, location):
     return role_identity(key, title, market_for_location(location) or location)
 
 
-def build_fresh_roles(rows, index, today_iso, debug=False):
+def build_fresh_roles(rows, index, today_iso, debug=False, markets=None):
     fresh = {}
     fresh_open_market = {}
     seen_urls = set()
@@ -263,6 +250,11 @@ def build_fresh_roles(rows, index, today_iso, debug=False):
                     print(f"[open-market] off-market location: {title!r} @ {employer!r} ({location!r})", file=sys.stderr)
                 continue
             market = market_for_location(location)
+            if markets is not None and market not in markets:
+                dropped_off_market += 1
+                if debug:
+                    print(f"[open-market] outside the open-market markets: {title!r} @ {employer!r} ({market})", file=sys.stderr)
+                continue
             if employer and open_market_gate(title, employer):
                 kept_open_market_this_row = True
             else:
@@ -412,7 +404,7 @@ def result_urls(rows):
 
 
 def merge_and_prune(existing, fresh_roles, today_iso, fresh_open_market_roles=None, debug=False, keep_sources=None,
-                    seen_urls=None, stats_out=None):
+                    seen_urls=None, stats_out=None, markets=None):
     cutoff = (datetime.now(timezone.utc) - timedelta(days=EXPIRY_DAYS)).strftime("%Y-%m-%d")
     fresh_open_market_roles = fresh_open_market_roles or {}
     seen_urls = seen_urls or set()
@@ -437,6 +429,7 @@ def merge_and_prune(existing, fresh_roles, today_iso, fresh_open_market_roles=No
         (key, dict(role, market=market_for_location(role.get("location", ""))))
         for key, role in ((normalize_employer_name(r.get("employer", "")), r) for r in existing.get("openMarket", {}).get("roles", []))
         if is_known_market(role.get("location", "")) and _from_sources(role, keep_sources) and not _refiled(key, role)
+        and (markets is None or market_for_location(role.get("location", "")) in markets)
     )
     kept_open_market_items, om_stats = _merge_identity_roles(
         existing_open_market_items, fresh_open_market_roles, cutoff

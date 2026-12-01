@@ -12,7 +12,7 @@ from datetime import datetime, timezone
 
 from companies import COMPANIES, ALIASES
 from match import build_index
-from roles import SEARCH_TERMS, SEARCHED_MARKETS, UNSEARCHED_MARKETS, build_fresh_roles, load_snapshot, merge_and_prune, result_urls, write_snapshot
+from roles import SEARCH_TERMS, SEARCHED_MARKETS, build_fresh_roles, load_snapshot, merge_and_prune, result_urls, write_snapshot
 
 DATA_DIR = os.environ.get("PP_DATA_DIR") or os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "data")
 OUTPUT_PATH = os.path.normpath(os.path.join(DATA_DIR, "li-snapshot.json"))
@@ -20,28 +20,11 @@ TRICKLE_STATE_PATH = os.path.normpath(os.path.join(DATA_DIR, "li-trickle.json"))
 
 LOCATIONS = [
     "Singapore",
-    "Hong Kong",
-    "Australia",
-    "Netherlands",
-    "Italy",
-    "Germany",
-    "United Kingdom",
-    "Canada",
-    "Kuala Lumpur, Malaysia",
-    "Dubai, United Arab Emirates",
-]
-
-PRIORITY_LOCATIONS = [
-    "Singapore",
     "Netherlands",
     "Germany",
     "United Kingdom",
     "Kuala Lumpur, Malaysia",
 ]
-assert all(loc in LOCATIONS for loc in PRIORITY_LOCATIONS), \
-    "PRIORITY_LOCATIONS must be an exact subset of LOCATIONS"
-
-ROTATING_LOCATIONS = [loc for loc in LOCATIONS if loc not in PRIORITY_LOCATIONS]
 
 
 def _canonical_market_name(location_entry):
@@ -54,19 +37,13 @@ assert list(dict.fromkeys(_canonical_market_name(loc) for loc in LOCATIONS)) == 
 
 INDEED_COUNTRY = {
     "Singapore": "Singapore",
-    "Hong Kong": "Hong Kong",
-    "Australia": "Australia",
     "Netherlands": "Netherlands",
-    "Italy": "Italy",
     "Germany": "Germany",
     "United Kingdom": "UK",
-    "Canada": "Canada",
     "Kuala Lumpur, Malaysia": "Malaysia",
-    "Dubai, United Arab Emirates": "United Arab Emirates",
 }
 INDEED_LOCATION_OVERRIDE = {
     "Kuala Lumpur, Malaysia": "Kuala Lumpur",
-    "Dubai, United Arab Emirates": "Dubai",
 }
 
 RESULTS_WANTED_PER_SEARCH = 20
@@ -89,7 +66,6 @@ LI_HISTORY_RUNS = 120
 
 TRICKLE_PACE_MINUTES = (15, 25)
 TRICKLE_PAUSE_MINUTES = 60
-TRICKLE_NEW_ROUND_GAP_HOURS = 2
 TRICKLE_LOG_KEEP = 200
 
 
@@ -103,34 +79,12 @@ class ErrorLogCount(logging.Handler):
         self.count += 1
 
 
-COMBOS_PER_RUN = 68
 SCHEDULE_INTERVAL_HOURS = 2
 RUN_GAP_SAMPLE_RUNS = 20
 
 
 def all_combos():
-    return [(term, loc) for term in SEARCH_TERMS for loc in LOCATIONS]
-
-
-def rotating_combos():
-    return [(term, loc) for term in SEARCH_TERMS for loc in ROTATING_LOCATIONS]
-
-
-def priority_combos():
-    return [(term, loc) for term in SEARCH_TERMS for loc in PRIORITY_LOCATIONS]
-
-
-def next_rotation(previous, total_chunks, forced_chunk=None, forced_priority=None):
-    try:
-        chunk = (int(previous["chunk"]) + 1) % total_chunks
-        priority = not bool(previous["priority"])
-    except (TypeError, KeyError, ValueError):
-        chunk, priority = 0, True
-    if forced_chunk is not None:
-        chunk = forced_chunk % total_chunks
-    if forced_priority is not None:
-        priority = forced_priority
-    return chunk, priority
+    return [(term, loc) for loc in LOCATIONS for term in SEARCH_TERMS]
 
 
 def observed_run_gap_hours(history):
@@ -337,11 +291,11 @@ def snapshot_lock(path=OUTPUT_PATH):
 def merge_rows_into(existing, rows, debug=False, counts=None):
     index = build_index(COMPANIES, ALIASES)
     today_iso = datetime.now(timezone.utc).strftime("%Y-%m-%d")
-    fresh_roles, fresh_open_market_roles = build_fresh_roles(rows, index, today_iso, debug=debug)
+    fresh_roles, fresh_open_market_roles = build_fresh_roles(rows, index, today_iso, debug=debug, markets=SEARCHED_MARKETS)
     merge_stats = {}
     snapshot = merge_and_prune(existing, fresh_roles, today_iso, fresh_open_market_roles=fresh_open_market_roles,
                                debug=debug, keep_sources={"li", "indeed", "bayt"}, seen_urls=result_urls(rows),
-                               stats_out=merge_stats)
+                               stats_out=merge_stats, markets=SEARCHED_MARKETS)
     if counts is not None:
         counts.update(found=len(rows), relevant=len(fresh_roles) + len(fresh_open_market_roles), new=merge_stats.get("added", 0))
     for key, value in existing.items():
@@ -354,9 +308,7 @@ def merge_rows_into(existing, rows, debug=False, counts=None):
 def market_fields():
     return {
         "searchedMarkets": list(SEARCHED_MARKETS),
-        "unsearchedMarkets": list(UNSEARCHED_MARKETS),
         "searchTerms": list(SEARCH_TERMS),
-        "priorityMarkets": [_canonical_market_name(loc) for loc in PRIORITY_LOCATIONS],
     }
 
 
@@ -369,14 +321,10 @@ def trickle_settings():
             "searches": len(li_searches()), "roundHours": trickle_round_hours()}
 
 
-def priority_first(locations):
-    return [loc for loc in locations if loc in PRIORITY_LOCATIONS] + [loc for loc in locations if loc not in PRIORITY_LOCATIONS]
-
-
 def run_indeed_all(every_hours, debug=False, scrape=None):
-    combos = [(term, loc) for loc in priority_first(LOCATIONS) for term in SEARCH_TERMS]
-    print(f"[scrape] Indeed: all {len(LOCATIONS)} markets x {len(SEARCH_TERMS)} terms = {len(combos)} searches, "
-          f"priority markets first ({', '.join(PRIORITY_LOCATIONS)}). LinkedIn runs separately, one search at a time.")
+    combos = all_combos()
+    print(f"[scrape] Indeed: all {len(LOCATIONS)} markets ({', '.join(LOCATIONS)}) x {len(SEARCH_TERMS)} terms = "
+          f"{len(combos)} searches. LinkedIn runs separately, one search at a time.")
     checked_at = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
     indeed_rows, indeed_health = (scrape or run_indeed_searches)(combos, debug=debug)
     print(f"[scrape] {len(indeed_rows)} raw Indeed results this run")
@@ -386,8 +334,9 @@ def run_indeed_all(every_hours, debug=False, scrape=None):
         snapshot = merge_rows_into(existing, indeed_rows, debug=debug, counts=counts)
         indeed_health.update(relevant=counts["relevant"], new=counts["new"])
         om = snapshot["openMarket"]
-        for key in ("fullCycleHours", "prioritySweepHours"):
+        for key in ("fullCycleHours", "prioritySweepHours", "priorityMarkets", "unsearchedMarkets"):
             om.pop(key, None)
+        snapshot.pop("indeedRotation", None)
         om.update(market_fields())
         om.update({
             "runEveryHours": every_hours,
@@ -427,11 +376,10 @@ def pick_trickle_search(searches, coverage, state, now_epoch):
     keys = [li_key(*s) for s in searches]
     rnd = state.get("round") if isinstance(state.get("round"), dict) else {}
     done = [k for k in rnd.get("done", []) if k in keys]
-    last = _epoch(state.get("lastAt"))
-    if not rnd or last is None or now_epoch - last > TRICKLE_NEW_ROUND_GAP_HOURS * 3600 or len(done) >= len(keys):
+    if not rnd or len(done) >= len(keys):
         rnd, done = {"started": _iso_utc(now_epoch)}, []
     waiting = [s for s in searches if li_key(*s) not in done]
-    waiting.sort(key=lambda s: (s[0] not in PRIORITY_LOCATIONS, _epoch(coverage.get(li_key(*s))) or 0))
+    waiting.sort(key=lambda s: _epoch(coverage.get(li_key(*s))) or 0)
     rnd["done"] = done
     return waiting[0], rnd
 
@@ -548,34 +496,11 @@ def main():
         every = float(sys.argv[sys.argv.index("--every-hours") + 1]) if "--every-hours" in sys.argv else 3
         run_indeed_all(every + 0 if every % 1 else int(every), debug=debug)
         return
-    forced_chunk = None
-    if "--chunk" in sys.argv:
-        forced_chunk = int(sys.argv[sys.argv.index("--chunk") + 1])
-    forced_priority = None
-    if "--priority" in sys.argv:
-        forced_priority = True
-    elif "--no-priority" in sys.argv:
-        forced_priority = False
-
     existing = load_snapshot(OUTPUT_PATH)
-    rotating = rotating_combos()
-    total_chunks = math.ceil(len(rotating) / COMBOS_PER_RUN)
-    chunk_index, include_priority = next_rotation(
-        existing.get("indeedRotation"), total_chunks, forced_chunk, forced_priority)
-    this_chunk = rotating[chunk_index * COMBOS_PER_RUN: (chunk_index + 1) * COMBOS_PER_RUN]
-    priority = priority_combos() if include_priority else []
-    combos_this_run = this_chunk + priority
-
-    print(
-        f"[scrape] LI: {len(li_searches())} searches ({len(LOCATIONS)} markets x keyword groups), "
-        f"every run. Indeed: rotating pool of {len(rotating)} combos ({len(SEARCH_TERMS)} terms x "
-        f"{len(ROTATING_LOCATIONS)} rotating locations), {COMBOS_PER_RUN}/run -> {total_chunks} chunks, "
-        f"one per run; priority pool {len(PRIORITY_LOCATIONS)} markets ({', '.join(PRIORITY_LOCATIONS)}) "
-        f"x {len(SEARCH_TERMS)} terms, swept every other run."
-    )
-    print(f"[scrape] this run: Indeed chunk {chunk_index + 1}/{total_chunks} ({len(this_chunk)} combos)"
-          + (f" + priority sweep ({len(priority)} combos)" if include_priority else " (priority sweep not due)")
-          + f"; LI up to {LI_MAX_REQUESTS_PER_RUN} requests")
+    combos_this_run = all_combos()
+    print(f"[scrape] LI: {len(li_searches())} searches ({len(LOCATIONS)} markets x keyword groups), every run. "
+          f"Indeed: all {len(combos_this_run)} searches ({len(SEARCH_TERMS)} terms x {len(LOCATIONS)} markets: "
+          f"{', '.join(LOCATIONS)}), every run; LI up to {LI_MAX_REQUESTS_PER_RUN} requests")
 
     index = build_index(COMPANIES, ALIASES)
     checked_at = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
@@ -587,24 +512,20 @@ def main():
     print(f"[scrape] {len(rows)} raw results this run ({len(li_rows)} li, {len(indeed_rows)} indeed)")
 
     today_iso = datetime.now(timezone.utc).strftime("%Y-%m-%d")
-    fresh_roles, fresh_open_market_roles = build_fresh_roles(rows, index, today_iso, debug=debug)
+    fresh_roles, fresh_open_market_roles = build_fresh_roles(rows, index, today_iso, debug=debug, markets=SEARCHED_MARKETS)
     snapshot = merge_and_prune(existing, fresh_roles, today_iso, fresh_open_market_roles=fresh_open_market_roles,
-                               debug=debug, keep_sources={"li", "indeed", "bayt"}, seen_urls=result_urls(rows))
+                               debug=debug, keep_sources={"li", "indeed", "bayt"}, seen_urls=result_urls(rows),
+                               markets=SEARCHED_MARKETS)
     snapshot["liCoverage"] = coverage
     snapshot["liLastRun"] = li_log
     history = existing.get("liHistory") if isinstance(existing.get("liHistory"), list) else []
     snapshot["liHistory"] = (history + [{"at": checked_at, **li_health}])[-LI_HISTORY_RUNS:]
-    snapshot["indeedRotation"] = {"chunk": chunk_index, "priority": include_priority}
     run_gap = observed_run_gap_hours(snapshot["liHistory"])
 
     snapshot["openMarket"].update({
         "searchedMarkets": list(SEARCHED_MARKETS),
-        "unsearchedMarkets": list(UNSEARCHED_MARKETS),
         "searchTerms": list(SEARCH_TERMS),
-        "priorityMarkets": [_canonical_market_name(loc) for loc in PRIORITY_LOCATIONS],
         "runEveryHours": round(run_gap, 1),
-        "fullCycleHours": round(total_chunks * run_gap),
-        "prioritySweepHours": round(2 * run_gap),
         "liEveryHours": round(math.ceil(li_health["searches"] / LI_MAX_REQUESTS_PER_RUN) * run_gap),
         "sourceHealth": {
             "checkedAt": checked_at,

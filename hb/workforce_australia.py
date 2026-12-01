@@ -9,7 +9,7 @@ from common import Collector, iso_date, make_row, place, request, tidy_caps
 SITE_URL = "https://www.workforceaustralia.gov.au"
 SEARCH_PAGE = SITE_URL + "/individuals/jobs/search"
 API_URL = SITE_URL + "/api/v1/global/vacancies/"
-QUERIES = ("ux designer", "product designer", "product owner", "service designer", "digital product manager",
+QUERIES = ("ux designer", "product designer", "product owner", "service designer",
            "design lead", "head of product")
 PAGE_SIZE = 100
 MAX_PAGES_PER_QUERY = 2

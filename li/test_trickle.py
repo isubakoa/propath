@@ -10,7 +10,7 @@ os.environ["PP_DATA_DIR"] = TMP
 
 import li_guest
 import scrape
-from scrape import PRIORITY_LOCATIONS, LOCATIONS, SEARCH_TERMS, li_key, li_searches, run_indeed_all, run_li_trickle_step
+from scrape import LOCATIONS, SEARCH_TERMS, li_key, li_searches, run_indeed_all, run_li_trickle_step
 
 failures = 0
 
@@ -69,10 +69,9 @@ with open(SNAP, "w") as f:
                "liHistory": [{"at": "x"}]}, f)
 
 searches = li_searches()
-priority_keys = [li_key(*s) for s in searches if s[0] in PRIORITY_LOCATIONS]
 T0 = 1_800_000_000
 
-print("-- order: priority markets first, then the rest --")
+print("-- order: every search once per round --")
 picked = []
 t = T0
 for _ in range(len(searches)):
@@ -80,8 +79,7 @@ for _ in range(len(searches)):
     picked.append(calls[-1][0])
     t += 15 * 60
 check("every search ran once in the round", len(set(zip(picked, [c[1] for c in calls]))), len(searches))
-check("the first searches are all priority markets", set(picked[:len(priority_keys)]), set(PRIORITY_LOCATIONS))
-check("then the other markets", set(picked[len(priority_keys):]), set(LOCATIONS) - set(PRIORITY_LOCATIONS))
+check("only the open-market markets are searched", set(picked), set(LOCATIONS))
 check("coverage recorded for every search", len(snap()["liCoverage"]), len(searches))
 check("existing keys kept (liHistory)", snap().get("liHistory"), [{"at": "x"}])
 check("Indeed health kept", snap()["openMarket"]["sourceHealth"]["indeed"], {"searches": 340})
@@ -109,10 +107,12 @@ check("no search made while paused", len(calls), n)
 check("refusal counted in health", snap()["openMarket"]["sourceHealth"]["li"]["refusedToday"] >= 1, True)
 check("searches again after the pause", step(t2 + 3600 + 1), "ok")
 
-print("-- after the Mac has been off, priority markets go first again --")
+print("-- the longest-waiting search goes next --")
+cov = json.load(open(SNAP))["liCoverage"]
+oldest = min(cov, key=lambda k: cov[k])
 t3 = t2 + 3600 + 1 + 10 * 3600
 step(t3)
-check("first search after a long gap is a priority market", calls[-1][0] in PRIORITY_LOCATIONS, True)
+check("next search is the one waiting longest", li_key(*calls[-1]), oldest)
 
 print("-- errors don't pause --")
 replies.append("error")
@@ -134,14 +134,14 @@ before = snap()
 run_indeed_all(3, scrape=fake_indeed)
 after = snap()
 check("all markets x all terms", len(seen), len(LOCATIONS) * len(SEARCH_TERMS))
-check("priority markets searched first", {loc for _, loc in seen[:len(PRIORITY_LOCATIONS) * len(SEARCH_TERMS)]}, set(PRIORITY_LOCATIONS))
+check("only the open-market markets", {loc for _, loc in seen}, set(LOCATIONS))
 check("LinkedIn coverage kept", after["liCoverage"], before["liCoverage"])
 check("LinkedIn health kept", after["openMarket"]["sourceHealth"]["li"], before["openMarket"]["sourceHealth"]["li"])
 check("Indeed health replaced", after["openMarket"]["sourceHealth"]["indeed"]["searches"], len(seen))
 check("Indeed health counts relevant and new", "new" in after["openMarket"]["sourceHealth"]["indeed"], True)
 check("full-sweep flag set", after["openMarket"]["indeedFullSweep"], True)
 check("run gap recorded", after["openMarket"]["runEveryHours"], 3)
-check("rotation fields dropped", "fullCycleHours" in after["openMarket"], False)
+check("rotation fields dropped", "fullCycleHours" in after["openMarket"] or "priorityMarkets" in after["openMarket"], False)
 
 shutil.rmtree(TMP, ignore_errors=True)
 print(f"\n{'ALL OK' if not failures else f'{failures} FAILURE(S)'}")
