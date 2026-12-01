@@ -289,7 +289,7 @@ combos = [("Design Lead", "Netherlands"), ("Blocked", "Netherlands"), ("Crash", 
 pauses = []
 rows, health = scrape.run_indeed_searches(combos, scrape_jobs=fake_jobspy, sleep=pauses.append)
 check("rows from the good searches, tagged indeed", rows == [("indeed", {"title": "Design Lead"}), ("indeed", {"title": "UX Lead"})])
-check("health counts the logged block and the exception as failed", health == {"searches": 4, "failed": 2, "rows": 2, "resultsCap": scrape.RESULTS_WANTED_PER_SEARCH, "capped": 0, "cappedByMarket": {}})
+check("health counts the logged block and the exception as failed", health == {"searches": 4, "failed": 2, "rows": 2, "resultsCap": scrape.RESULTS_WANTED_PER_SEARCH, "hoursOld": scrape.HOURS_OLD, "capped": 0, "cappedByMarket": {}})
 full = type("Full", (), {"__len__": lambda self: scrape.RESULTS_WANTED_PER_SEARCH, "to_dict": lambda self, orient=None: [{"title": "x"}] * scrape.RESULTS_WANTED_PER_SEARCH})
 _, capped_health = scrape.run_indeed_searches([("Design Lead", "Kuala Lumpur, Malaysia"), ("UX Lead", "Germany")],
                                               scrape_jobs=lambda search_term, **kw: full() if search_term == "Design Lead" else Frame([{"title": "y"}]),

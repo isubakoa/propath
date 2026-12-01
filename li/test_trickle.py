@@ -107,12 +107,23 @@ check("no search made while paused", len(calls), n)
 check("refusal counted in health", snap()["openMarket"]["sourceHealth"]["li"]["refusedToday"] >= 1, True)
 check("searches again after the pause", step(t2 + 3600 + 1), "ok")
 
-print("-- the longest-waiting search goes next --")
-cov = json.load(open(SNAP))["liCoverage"]
-oldest = min(cov, key=lambda k: cov[k])
+print("-- the fullest search goes next --")
+from scrape import trickle_backlog, pick_trickle_search
+busy, quiet = li_key(*searches[0]), li_key(*searches[1])
+log = [{"key": busy, "status": "ok", "cards": 60, "windowH": 12}, {"key": quiet, "status": "ok", "cards": 6, "windowH": 12}]
+cov = {li_key(*s): scrape._iso_utc(T0 - 3 * 3600) for s in searches}
+cov[quiet] = scrape._iso_utc(T0 - 20 * 3600)
+check("a full page counts extra (60 in 12 h -> 7.5 an hour)", round(trickle_backlog(busy, cov, log, T0), 1), 22.5)
+check("a quiet search 20 h old has less waiting", round(trickle_backlog(quiet, cov, log, T0), 1), 10.0)
+others = [s for s in searches if li_key(*s) not in (busy, quiet)]
+cov_known = {k: v for k, v in cov.items()}
+log_all = log + [{"key": li_key(*s), "status": "ok", "cards": 1, "windowH": 12} for s in others]
+check("busy search picked over an older quiet one", li_key(*pick_trickle_search(searches, cov_known, {"log": log_all}, T0)), busy)
+check("a search with no history yet goes first", li_key(*pick_trickle_search(searches, cov_known, {"log": log}, T0)) not in (busy, quiet), True)
 t3 = t2 + 3600 + 1 + 10 * 3600
 step(t3)
-check("next search is the one waiting longest", li_key(*calls[-1]), oldest)
+check("each search records its key", "key" in state()["log"][-1], True)
+check("full pages today counted", "fullPagesToday" in snap()["openMarket"]["sourceHealth"]["li"], True)
 
 print("-- errors don't pause --")
 replies.append("error")
@@ -139,6 +150,7 @@ check("LinkedIn coverage kept", after["liCoverage"], before["liCoverage"])
 check("LinkedIn health kept", after["openMarket"]["sourceHealth"]["li"], before["openMarket"]["sourceHealth"]["li"])
 check("Indeed health replaced", after["openMarket"]["sourceHealth"]["indeed"]["searches"], len(seen))
 check("Indeed health counts relevant and new", "new" in after["openMarket"]["sourceHealth"]["indeed"], True)
+check("IN sweep summary written for Runs", json.load(open(os.path.join(TMP, "li-sweep.json")))["searches"], len(seen))
 check("full-sweep flag set", after["openMarket"]["indeedFullSweep"], True)
 check("run gap recorded", after["openMarket"]["runEveryHours"], 3)
 check("rotation fields dropped", "fullCycleHours" in after["openMarket"] or "priorityMarkets" in after["openMarket"], False)
