@@ -2,7 +2,7 @@ import json
 import time
 from urllib.parse import quote
 
-from browser import PAGE_TIMEOUT_MS, run_in_browser
+from browser import page_timeout, run_in_browser
 from common import Collector, epoch_date, make_row, place
 
 PORTAL_URL = "https://careersingothenburg.com/"
@@ -23,7 +23,7 @@ def page_url(query, offset):
 def browser_search(browser):
     def search(query, offset):
         bodies = browser.answers(
-            lambda page: page.goto(page_url(query, offset), wait_until="domcontentloaded", timeout=PAGE_TIMEOUT_MS),
+            lambda page: page.goto(page_url(query, offset), wait_until="domcontentloaded", timeout=page_timeout()),
             SEARCH_URL_PART,
             accept=lambda r: r.request.method == "POST" and f'"q":{json.dumps(query)}' in (r.request.post_data or ""))
         answers = [a for a in (search_answer(b) for b in bodies) if a is not None]

@@ -3,7 +3,7 @@ import time
 
 import requests
 
-from browser import PAGE_TIMEOUT_MS, run_in_browser
+from browser import page_timeout, run_in_browser
 from common import Collector, iso_date, make_row, place, request, tidy_caps
 
 SITE_URL = "https://www.workforceaustralia.gov.au"
@@ -29,7 +29,7 @@ def http_search(http):
 
 
 def browser_search(browser):
-    browser.page.goto(SEARCH_PAGE, wait_until="domcontentloaded", timeout=PAGE_TIMEOUT_MS)
+    browser.page.goto(SEARCH_PAGE, wait_until="domcontentloaded", timeout=page_timeout())
 
     def search(query, page):
         url = requests.Request("GET", API_URL, params=_params(query, page)).prepare().url

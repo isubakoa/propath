@@ -1,6 +1,8 @@
 import sys
+import time
 
 import arbetsformedlingen
+import browser
 import brainport
 import gothenburg
 import hire_helsinki
@@ -73,18 +75,50 @@ HUB_IDS = [h["id"] for h in HUBS]
 assert len(set(HUB_IDS)) == len(HUB_IDS), "hub ids must be unique"
 
 
-def run_talent_hubs(terms, debug=False, hubs=None):
-    rows, report = [], []
-    for hub in (hubs if hubs is not None else HUBS):
-        entry = {k: hub[k] for k in ("id", "name", "country", "url")}
+RETRY_PAUSE_SECONDS = 60
+RETRY_LIMIT_SHARE = 0.5
+
+
+def _read_hub(hub, terms):
+    try:
+        return hub["read"](terms=terms)
+    except Exception as e:
+        return [], {"rows": 0, "pages": 0, "total": None, "error": f"{type(e).__name__}: {e}"}
+
+
+def _failed(health):
+    return bool(health.get("error")) and not health.get("rows")
+
+
+def run_talent_hubs(terms, debug=False, hubs=None, sleep=time.sleep):
+    hubs = list(hubs if hubs is not None else HUBS)
+    results = {hub["id"]: _read_hub(hub, terms) for hub in hubs}
+    failed = [hub for hub in hubs if _failed(results[hub["id"]][1])]
+    if failed and len(failed) <= len(hubs) * RETRY_LIMIT_SHARE:
+        print(f"[talent-hubs] trying again, slower: {', '.join(h['id'] for h in failed)}", file=sys.stderr)
+        sleep(RETRY_PAUSE_SECONDS)
+        browser.slow_mode(True)
         try:
-            hub_rows, health = hub["read"](terms=terms)
-        except Exception as e:
-            hub_rows, health = [], {"rows": 0, "pages": 0, "total": None, "error": f"{type(e).__name__}: {e}"}
+            for hub in failed:
+                first_error = results[hub["id"]][1]["error"]
+                hub_rows, health = _read_hub(hub, terms)
+                if not _failed(health):
+                    health = dict(health, retried=first_error)
+                results[hub["id"]] = (hub_rows, health)
+        finally:
+            browser.slow_mode(False)
+    elif failed:
+        print(f"[talent-hubs] {len(failed)} of {len(hubs)} hubs failed (network down?); not trying again", file=sys.stderr)
+
+    rows, report = [], []
+    for hub in hubs:
+        hub_rows, health = results[hub["id"]]
+        entry = {k: hub[k] for k in ("id", "name", "country", "url")}
         rows.extend((hub["id"], row) for row in hub_rows)
         entry.update(**health)
-        if debug or entry.get("error"):
-            print(f"[talent-hubs] {hub['id']}: {entry['rows']} rows, {entry['pages']} pages"
-                  + (f", error: {entry['error']}" if entry["error"] else ""), file=sys.stderr)
+        if debug or entry.get("error") or entry.get("retried"):
+            note = (f", error: {entry['error']}" if entry.get("error") else "") + \
+                   (f", worked on the second try (first: {entry['retried']})" if entry.get("retried") else "")
+            print(f"[talent-hubs] {hub['id']}: {entry['rows']} rows, {entry['pages']} pages{note}", file=sys.stderr)
         report.append(entry)
     return rows, report

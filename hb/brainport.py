@@ -1,7 +1,7 @@
 import time
 from urllib.parse import unquote_plus
 
-from browser import PAGE_TIMEOUT_MS, run_in_browser
+from browser import page_timeout, run_in_browser
 from common import Collector, iso_date, make_row, place
 
 PORTAL_URL = "https://brainporteindhoven.com/int/work/jobs"
@@ -25,8 +25,8 @@ def browser_pages(browser):
 
     def pages(query, page):
         if not state["opened"]:
-            browser.page.goto(PORTAL_URL, wait_until="domcontentloaded", timeout=PAGE_TIMEOUT_MS)
-            browser.page.wait_for_selector(SEARCH_BOX, timeout=PAGE_TIMEOUT_MS)
+            browser.page.goto(PORTAL_URL, wait_until="domcontentloaded", timeout=page_timeout())
+            browser.page.wait_for_selector(SEARCH_BOX, timeout=page_timeout())
             state["opened"] = True
 
         def is_answer(resp):

@@ -1,7 +1,7 @@
 import time
 from urllib.parse import quote
 
-from browser import PAGE_TIMEOUT_MS, run_in_browser
+from browser import page_timeout, run_in_browser
 from common import Collector, iso_date, make_row, place, tidy_caps
 
 SITE_URL = "https://www.vdab.be"
@@ -26,7 +26,7 @@ def _result_to_row(r):
 def browser_search(browser):
     def search(query, page):
         bodies = browser.answers(
-            lambda p: p.goto(page_url(query, page), wait_until="domcontentloaded", timeout=PAGE_TIMEOUT_MS),
+            lambda p: p.goto(page_url(query, page), wait_until="domcontentloaded", timeout=page_timeout()),
             ANSWER_URL, accept=lambda r: r.request.method == "POST")
         results = [b for b in bodies if isinstance(b, dict) and isinstance(b.get("resultaten"), list)]
         if not results:

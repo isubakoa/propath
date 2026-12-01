@@ -1,7 +1,17 @@
 import json
 
 PAGE_TIMEOUT_MS = 30000
+SLOW_PAGE_TIMEOUT_MS = 60000
 SETTLE_MS = 1500
+_MODE = {"slow": False}
+
+
+def slow_mode(on):
+    _MODE["slow"] = bool(on)
+
+
+def page_timeout():
+    return SLOW_PAGE_TIMEOUT_MS if _MODE["slow"] else PAGE_TIMEOUT_MS
 
 
 class Browser:
@@ -30,7 +40,7 @@ class Browser:
         self.page.on("response", on_response)
         try:
             with self.page.expect_response(lambda r: url_part in r.url and (accept is None or accept(r)),
-                                           timeout=PAGE_TIMEOUT_MS):
+                                           timeout=page_timeout()):
                 action(self.page)
             self.page.wait_for_timeout(SETTLE_MS)
         finally:

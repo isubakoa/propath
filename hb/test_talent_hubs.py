@@ -8,6 +8,7 @@ sys.path.insert(0, os.path.join(HERE, "..", "li"))
 
 import arbetsformedlingen
 import brainport
+import browser
 import common
 import gothenburg
 import hire_helsinki
@@ -29,6 +30,7 @@ import work_in_lithuania
 import work_in_luxembourg
 import workforce_australia
 import workindenmark
+import registry
 from registry import HUB_IDS, HUBS, run_talent_hubs
 from roles import (CANONICAL_MARKETS, SEARCHED_MARKETS, SOURCE_PRECEDENCE, build_fresh_roles,
                    market_for_location, merge_and_prune, set_hub_order)
@@ -39,6 +41,27 @@ set_hub_order(HUB_IDS)
 
 failures = 0
 NO_SLEEP = lambda s: None
+
+
+class HideReaderNotes:
+    def __init__(self, real):
+        self.real, self.skipping = real, False
+
+    def write(self, text):
+        if text.startswith("["):
+            self.skipping = True
+            return len(text)
+        if self.skipping and text == "\n":
+            self.skipping = False
+            return len(text)
+        self.skipping = False
+        return self.real.write(text)
+
+    def flush(self):
+        self.real.flush()
+
+
+sys.stderr = HideReaderNotes(sys.stderr)
 
 
 def check(name, got, want):
@@ -278,14 +301,14 @@ def skane_card(n):
 
 
 def skane_answer(method, url, kw):
-    page = kw["params"]["pej_page"]
+    page = kw["params"].get("pej_page", 1)
     cards = "".join(skane_card(page * 100 + i) for i in range(10 if page < 3 else 3))
     return Resp(200, text=f"<p>23 job ads are listed</p>{cards}")
 
 
 http = FakeHttp(skane_answer)
 rows, health = skane.read(http=http, sleep=NO_SLEEP)
-check("3 pages for 23", [c[2]["params"]["pej_page"] for c in http.calls], [1, 2, 3])
+check("3 pages for 23, first page without options", [c[2]["params"] for c in http.calls], [{}, {"pej_page": 2}, {"pej_page": 3}])
 check("row", (rows[0]["title"], rows[0]["company"], rows[0]["location"], rows[0]["date_posted"], rows[0]["job_url"]),
       ("UI/UX Designer 100", "Axis AB", "Lund, Sweden", "2026-11-23", "https://arbetsformedlingen.se/platsbanken/annonser/100"))
 check("health", (health["rows"], health["total"]), (23, 23))
@@ -352,13 +375,40 @@ fake_hubs = [
         lambda terms: (calls.append("b") or [], {"rows": 0, "pages": 1, "total": 0, "error": None})},
     {"id": "c", "name": "C", "country": "Denmark", "url": "https://c.test", "read": lambda terms: 1 / 0},
 ]
-rows, report = run_talent_hubs(["UX"], hubs=fake_hubs)
+pauses = []
+rows, report = run_talent_hubs(["UX"], hubs=fake_hubs, sleep=pauses.append)
 check("every hub read", calls, ["a", "b"])
+check("a failed hub is tried again after a pause", pauses, [registry.RETRY_PAUSE_SECONDS])
 check("rows tagged with hub id", [s for s, _ in rows], ["a"])
 check("report", [(r["id"], r["rows"]) for r in report], [("a", 1), ("b", 0), ("c", 0)])
 check("a reader bug is reported, not raised", report[2]["error"], "ZeroDivisionError: division by zero")
 check("report carries name/country/url, not the reader", sorted(report[0]),
       ["country", "error", "id", "name", "pages", "rows", "total", "url"])
+
+tries = []
+
+
+def flaky_read(terms):
+    tries.append(browser.page_timeout())
+    if len(tries) == 1:
+        return [], {"rows": 0, "pages": 0, "total": None, "error": "page 1: Page.goto: Timeout 30000ms exceeded."}
+    return [common.make_row("https://f.test/1", "X", "UX Designer", "Malta")], {"rows": 1, "pages": 1, "total": 1, "error": None}
+
+
+ok_hub = {"id": "ok", "name": "OK", "country": "Malta", "url": "https://ok.test",
+          "read": lambda terms: ([], {"rows": 0, "pages": 1, "total": 0, "error": None})}
+flaky = {"id": "f", "name": "F", "country": "Malta", "url": "https://f.test", "read": flaky_read}
+rows, report = run_talent_hubs(["UX"], hubs=[ok_hub, flaky], sleep=NO_SLEEP)
+check("second try uses the slower page timeout", tries, [browser.PAGE_TIMEOUT_MS, browser.SLOW_PAGE_TIMEOUT_MS])
+check("second try's rows kept, no error", ([s for s, _ in rows], report[1]["error"]), (["f"], None))
+check("first error noted", report[1]["retried"], "page 1: Page.goto: Timeout 30000ms exceeded.")
+check("slow mode off again", browser.page_timeout(), browser.PAGE_TIMEOUT_MS)
+
+down = []
+offline = [{"id": f"d{i}", "name": "D", "country": "Malta", "url": "https://d.test",
+            "read": lambda terms: (down.append(1) or [], {"rows": 0, "pages": 0, "total": None, "error": "DNS"})} for i in range(3)]
+run_talent_hubs(["UX"], hubs=[ok_hub] + offline, sleep=NO_SLEEP)
+check("most hubs down (network) -> no second try", len(down), 3)
 
 print("-- Arbetsförmedlingen --")
 EN = "We are looking for a designer to join our team and you will work with the product"

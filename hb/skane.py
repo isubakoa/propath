@@ -28,8 +28,7 @@ def read(http=requests, sleep=time.sleep, terms=()):
     c = Collector("skane")
 
     def fetch(page):
-        page_html = request(http, "get", PORTAL_URL, expect="text",
-                            params={"q": "", "sortOrder": "relevance", "location": "", "pej_page": page})
+        page_html = request(http, "get", PORTAL_URL, expect="text", params={"pej_page": page} if page > 1 else {})
         soup = BeautifulSoup(page_html, "html.parser")
         cards = soup.select(".pej-job-card")
         listed = re.search(r"(\d+)\s+job ads are listed", soup.get_text(" ", strip=True))

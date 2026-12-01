@@ -4,7 +4,7 @@ from urllib.parse import quote, unquote_plus
 
 from bs4 import BeautifulSoup
 
-from browser import PAGE_TIMEOUT_MS, run_in_browser
+from browser import page_timeout, run_in_browser
 from common import Collector, make_row, place, tidy_caps
 
 SITE_URL = "https://jobsplus.gov.mt"
@@ -36,7 +36,7 @@ def browser_fragments(browser):
 
         def open_or_next(p):
             if page == 1:
-                p.goto(f"{SITE_URL}/vacancy?SearchText={quote(query)}", wait_until="domcontentloaded", timeout=PAGE_TIMEOUT_MS)
+                p.goto(f"{SITE_URL}/vacancy?SearchText={quote(query)}", wait_until="domcontentloaded", timeout=page_timeout())
             else:
                 p.locator("a.pagination__numbers.next").first.dispatch_event("click")
 
