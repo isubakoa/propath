@@ -203,6 +203,30 @@ const COMPANIES = [
     reloadIfBlocked: true,
   },
   {
+    slug: "hexagon",
+    urls: ["https://hexagon.com/company/careers/job-listings"],
+    inPage: async () => {
+      const base = "/sxa/search/results/?l=en&s={CB10B2B7-68A5-473C-9C28-820D15BACDC5}&itemid={27C19817-2DA7-4B72-B2DB-3609DF0D608B}"
+        + "&sig=jl&p=100&o=JobTitle%2CAscending&v=%7BDD98776A-F7C6-4FF2-802D-3610706AE44C%7D";
+      const out = [];
+      for (let e = 0; e < 2000; e += 100) {
+        const res = await fetch(`${base}&e=${e}`);
+        if (!res.ok) throw new Error(`job search answered HTTP ${res.status}`);
+        const data = await res.json();
+        const items = data.Results || [];
+        for (const item of items) {
+          const doc = new DOMParser().parseFromString(item.Html || "", "text/html");
+          const a = doc.querySelector(".job-url a");
+          if (!a) continue;
+          const location = [...doc.body.childNodes].filter((n) => n.nodeType === 3).map((n) => n.textContent.trim()).filter(Boolean).join(", ");
+          out.push({ title: a.textContent.replace(/\s+/g, " ").trim(), url: a.href, location });
+        }
+        if (!items.length || e + 100 >= (data.Count || 0)) break;
+      }
+      return out;
+    },
+  },
+  {
     slug: "goldman-sachs",
     urls: [1, 2, 3].map((n) => `https://higher.gs.com/results?page=${n}&search=design&sort=RELEVANCE`),
     linkPattern: /\/roles\/\d+$/,
@@ -544,6 +568,19 @@ async function scrapeOneUrl(browser, url, company, index = 0) {
       return BLOCK_TITLE.test(f.title) || (status && status >= 400) ? f : null;
     };
     const describe = (f) => `HTTP ${f.status || "?"}, page "${f.title}"`;
+    if (company.inPage) {
+      const found = await page.evaluate(company.inPage);
+      if (!found.length) {
+        const f = await blocked();
+        await saveDebug(page, company, index, f || (await facts({ note: "in-page search returned no jobs" })));
+        if (f) {
+          await page.close();
+          throw new Error(`page blocked or unavailable (${describe(f)})`);
+        }
+      }
+      await page.close();
+      return found;
+    }
     if (company.pageData) {
       const data = await page.evaluate(() => {
         const el = document.getElementById("__NEXT_DATA__");

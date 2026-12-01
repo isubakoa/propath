@@ -33,6 +33,7 @@ ATS_REQUIRED = {
     "bt": set(), "fujitsu": set(), "capgemini": set(), "klm": set(),
     "lufthansa": set(), "tiktok": set(), "antgroup": {"bgCode", "nameMatch"},
     "dynatrace": set(), "ibm": set(), "mercedes": set(), "personio": set(),
+    "workatsea": {"entity", "jobUrl"},
 }
 ROLE_REQUIRED = {"id", "title", "url"}
 MATCH_KEYS = {"name", "aliases", "exclude"}

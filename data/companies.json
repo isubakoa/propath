@@ -3482,11 +3482,10 @@
       "url": "https://hexagon.com/company/careers/job-listings",
       "openStatus": "uncertain",
       "openRoles": [],
-      "openNote": "RE-INVESTIGATED (2026-09-17, real browser): much closer than any earlier pass got, but still not convertible, for a precise reason rather than a vague one. The corporate careers page's widget turns out to call a real Sitecore XA search API (hexagon.com/sxa/search/results/) that aggregates all ~240 open roles across every division's own ATS in one response — Leica Geosystems on 'onlyfy', Hexagon Robotics also on onlyfy, Manufacturing Intelligence on its own SmartRecruiters-family board, Mining on JobScore, Autonomy & Positioning on iCIMS, and some Geosystems roles still on BrassRing — each result's embedded HTML snippet carries a real `<a href>` straight to that division's own job posting. Its `&q=` param does genuinely filter server-side (confirmed: q=design cut 240 results down to 3, including a real, currently open 'Senior User Experience Designer' role at Leica Geosystems — genuinely promising). The problem is access, not the data: this endpoint sits behind a Cloudflare bot challenge that a stateless, cookie-less request (exactly what check.php's curl fetch is) gets a 403 'Just a moment...' challenge page from every time, confirmed by testing the identical request with and without the browser's own Cloudflare clearance cookie — with it, real JSON; without it, blocked. This is the same class of problem as UBS/Maybank's session-gating, not a missing-adapter gap. It's also not a fit for the browser scraper as that tool exists today: the browser scraper loads a page and extracts already-rendered links by pattern, but this widget's own page doesn't read a `?q=` URL param on load (confirmed: navigating straight to the page with one added had no filtering effect) — actually getting the filtered result needs driving the widget's own search box interactively, which the browser scraper isn't built to do. Worth flagging as a good candidate if the browser scraper ever grows an interactive-search mode (a real headless browser naturally clears Cloudflare's challenge the way curl can't), but that's a real infrastructure change, not something to fake here. Stays unknown.",
+      "openNote": "RE-INVESTIGATED (2026-09-17, real browser): much closer than any earlier pass got, but still not convertible, for a precise reason rather than a vague one. The corporate careers page's widget turns out to call a real Sitecore XA search API (hexagon.com/sxa/search/results/) that aggregates all ~240 open roles across every division's own ATS in one response — Leica Geosystems on 'onlyfy', Hexagon Robotics also on onlyfy, Manufacturing Intelligence on its own SmartRecruiters-family board, Mining on JobScore, Autonomy & Positioning on iCIMS, and some Geosystems roles still on BrassRing — each result's embedded HTML snippet carries a real `<a href>` straight to that division's own job posting. Its `&q=` param does genuinely filter server-side (confirmed: q=design cut 240 results down to 3, including a real, currently open 'Senior User Experience Designer' role at Leica Geosystems — genuinely promising). The problem is access, not the data: this endpoint sits behind a Cloudflare bot challenge that a stateless, cookie-less request (exactly what check.php's curl fetch is) gets a 403 'Just a moment...' challenge page from every time, confirmed by testing the identical request with and without the browser's own Cloudflare clearance cookie — with it, real JSON; without it, blocked. This is the same class of problem as UBS/Maybank's session-gating, not a missing-adapter gap. It's also not a fit for the browser scraper as that tool exists today: the browser scraper loads a page and extracts already-rendered links by pattern, but this widget's own page doesn't read a `?q=` URL param on load (confirmed: navigating straight to the page with one added had no filtering effect) — actually getting the filtered result needs driving the widget's own search box interactively, which the browser scraper isn't built to do. Worth flagging as a good candidate if the browser scraper ever grows an interactive-search mode (a real headless browser naturally clears Cloudflare's challenge the way curl can't), but that's a real infrastructure change, not something to fake here. Stays unknown. 2026-12-01: now read by the browser scraper. On the job-listings page it calls the same Sitecore search the page uses (/sxa/search/results/, 100 per page) and reads each result's title, link (the division's own ATS) and location -- 101 roles on 1 Dec. Works in real Chrome on the Mac.",
       "ats": {
-        "type": "other",
-        "slug": null,
-        "vendor": "onlyfy / iCIMS / JobScore / BrassRing / SmartRecruiters-family (varies by division; aggregated by a Cloudflare-gated Sitecore search widget)"
+        "type": "snapshot",
+        "slug": "hexagon"
       }
     },
     {
@@ -7766,12 +7765,15 @@
       "sponsorship": "likely",
       "sponsorshipNote": "Established employer — Singapore's Employment Pass (or the home country's work-permit route) is the standard path for specialist design hires at firms this size. Not individually checked.",
       "note": "Sea Group's digital bank.",
-      "url": "https://careers.sea.com/",
+      "url": "https://careers.monee.com/jobs",
       "openStatus": "uncertain",
       "openRoles": [],
-      "openNote": "careers.sea.com refused the browser outright on 2026-10-30, as before; no other board found. Covered through job-site matches.",
+      "openNote": "careers.sea.com refused the browser outright on 2026-10-30, as before; no other board found. Covered through job-site matches. 2026-12-01: MariBank's roles are on Monee's careers site (Sea's fintech arm; careers.monee.com, linked from career.sea.com), served by Sea's public job API (ats.workatsea.com, entity 2, ~500 Monee roles). check.php keeps the ones whose title or description mentions MariBank (76 on 1 Dec: Singapore and Manila).",
       "ats": {
-        "type": "unknown"
+        "type": "workatsea",
+        "entity": 2,
+        "mention": "MariBank",
+        "jobUrl": "https://careers.monee.com/job-detail?id="
       },
       "match": {
         "aliases": [
@@ -8660,12 +8662,15 @@
       "sponsorship": "uncertain",
       "sponsorshipNote": "Smaller or younger employer — no clear signal on visa sponsorship; not individually checked.",
       "note": "Mobile virtual network operator for international callers.",
-      "url": "https://www.lycamobile.co.uk/",
+      "url": "https://www.lycamobile.nl/en/careers/",
       "openStatus": "uncertain",
       "openRoles": [],
-      "openNote": "Lyca Mobile Netherlands has a careers page (lycamobile.nl/en/careers, found by Isu, 2026-10-30): a short hand-written list (2 roles on 2026-10-30, Amsterdam, apply by email). Not tracked: the list is page text rendered in the browser and its links don't follow one pattern (/en/careers/<role>/ and /en/<role>/), so they can't be told apart from the site's menu links. No board found on lycamobile.co.uk / lycamobile.com. Covered through job-site matches.",
+      "openNote": "Lyca Mobile Netherlands has a careers page (lycamobile.nl/en/careers, found by Isu, 2026-10-30): a short hand-written list (2 roles on 2026-10-30, Amsterdam, apply by email). Not tracked: the list is page text rendered in the browser and its links don't follow one pattern (/en/careers/<role>/ and /en/<role>/), so they can't be told apart from the site's menu links. No board found on lycamobile.co.uk / lycamobile.com. Covered through job-site matches. 2026-12-01: tracked via the Netherlands careers page, now server-rendered with role links in one pattern (/en/careers/<role>/); check.php reads it as HTML, location fixed to Amsterdam.",
       "ats": {
-        "type": "unknown"
+        "type": "html",
+        "url": "https://www.lycamobile.nl/en/careers/",
+        "linkPattern": "#^https://www\\.lycamobile\\.nl/en/careers/[a-z0-9-]+/$#",
+        "location": "Amsterdam, Netherlands"
       },
       "match": {
         "aliases": [
