@@ -200,6 +200,7 @@ const COMPANIES = [
     waitForSelector: 'a[href*="/careers/vacancies/"]',
     titleAncestorSelector: "li",
     titleAncestorTitleSelector: ".molecule--teaser-card-row--title",
+    reloadIfBlocked: true,
   },
   {
     slug: "goldman-sachs",
@@ -365,8 +366,28 @@ const COMPANIES = [
 ];
 
 const TIMEOUT_MS = 30000;
+const RELOAD_WAIT_MS = 4000;
 const USER_AGENT =
   "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36";
+let userAgent = USER_AGENT;
+
+function launchOptions() {
+  const channel = process.env.PP_BROWSER_CHANNEL;
+  if (!channel) return {};
+  return {
+    channel,
+    headless: !process.env.PP_HEADED,
+    args: ["--disable-blink-features=AutomationControlled"],
+    ignoreDefaultArgs: ["--enable-automation"],
+  };
+}
+
+function matchingUserAgent(version) {
+  const major = String(version).split(".")[0];
+  const os = process.platform === "darwin" ? "Macintosh; Intel Mac OS X 10_15_7"
+    : process.platform === "win32" ? "Windows NT 10.0; Win64; x64" : "X11; Linux x86_64";
+  return `Mozilla/5.0 (${os}) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/${major}.0.0.0 Safari/537.36`;
+}
 
 const MAX_POSTING_LOOKUPS = 80;
 const POSTING_MISSES_BEFORE_GIVING_UP = 3;
@@ -488,7 +509,7 @@ async function saveDebug(page, company, index, info) {
 }
 
 async function scrapeOneUrl(browser, url, company, index = 0) {
-  const page = await browser.newPage({ userAgent: USER_AGENT });
+  const page = await browser.newPage({ userAgent });
   let status = null;
   page.on("response", (r) => {
     if (r.request().isNavigationRequest() && r.frame() === page.mainFrame()) status = r.status();
@@ -499,6 +520,10 @@ async function scrapeOneUrl(browser, url, company, index = 0) {
       await page.goto(url, { waitUntil: "networkidle", timeout: TIMEOUT_MS });
     } catch (gotoErr) {
       if (!/Timeout .*exceeded/i.test(String((gotoErr && gotoErr.message) || gotoErr))) throw gotoErr;
+    }
+    if (company.reloadIfBlocked && status >= 400) {
+      await page.waitForTimeout(RELOAD_WAIT_MS);
+      await page.reload({ waitUntil: "networkidle", timeout: TIMEOUT_MS }).catch(() => {});
     }
     if (company.clickSelector) {
       await page.waitForSelector(company.clickSelector, { timeout: TIMEOUT_MS });
@@ -566,7 +591,7 @@ async function scrapeOneUrl(browser, url, company, index = 0) {
 }
 
 async function postingLocation(browser, url) {
-  const page = await browser.newPage({ userAgent: USER_AGENT });
+  const page = await browser.newPage({ userAgent });
   try {
     await page.goto(url, { waitUntil: "domcontentloaded", timeout: TIMEOUT_MS });
     await page
@@ -623,6 +648,16 @@ async function postingLocation(browser, url) {
   }
 }
 
+function summarizeErrors(errors) {
+  const messages = [...new Set(errors.map((e) => e.message))];
+  if (errors.length > 1 && messages.length === 1) {
+    let host = "";
+    try { host = ` on ${new URL(errors[0].url).host}`; } catch {}
+    return `all ${errors.length} pages${host}: ${messages[0]}`;
+  }
+  return errors.map((e) => `${e.url}: ${e.message}`).join("; ");
+}
+
 async function scrapeCompany(browser, company, { debug = false } = {}) {
   const urls = company.urls || (company.url ? [company.url] : []);
   const seen = new Set();
@@ -639,18 +674,18 @@ async function scrapeCompany(browser, company, { debug = false } = {}) {
         roles.push(r);
       });
     } catch (err) {
-      errors.push(`${url}: ${String((err && err.message) || err)}`);
+      errors.push({ url, message: String((err && err.message) || err) });
     }
   }
 
   if (debug) {
     console.log(`[${company.slug}] ${roles.length} matching link(s) found across ${urls.length} URL(s):`);
     roles.forEach((r) => console.log(`  - ${r.title}  [${r.location || "no location on the listing"}]  ->  ${r.url}`));
-    if (errors.length) errors.forEach((e) => console.log(`  ! ${e}`));
+    if (errors.length) errors.forEach((e) => console.log(`  ! ${e.url}: ${e.message}`));
   }
 
   if (roles.length === 0 && errors.length === urls.length && urls.length > 0) {
-    return { ok: false, error: errors.join("; ") };
+    return { ok: false, error: summarizeErrors(errors) };
   }
 
   const relevant = roles.filter((r) => isRoleRelevant(r.title));
@@ -693,7 +728,8 @@ async function main() {
     process.exit(1);
   }
 
-  const browser = await chromium.launch(process.env.PP_BROWSER_CHANNEL ? { channel: process.env.PP_BROWSER_CHANNEL } : {});
+  const browser = await chromium.launch(launchOptions());
+  if (process.env.PP_BROWSER_CHANNEL) userAgent = matchingUserAgent(browser.version());
   const companies = {};
   for (const company of targets) {
     console.log(`Scraping ${company.slug}...`);

@@ -6585,7 +6585,7 @@
       "sponsorship": "likely",
       "sponsorshipNote": "Established employer — the UK Skilled Worker visa or an EU Blue Card / national work-permit route is the standard path for specialist design hires at firms this size. Not individually checked against an official sponsor registry (bulk verification wasn't feasible in this environment).",
       "note": "Spun off from Philips Semiconductors in 2006; semiconductor company, separate tracked entry from Philips itself.",
-      "url": "https://nxp.wd3.myworkdayjobs.com/careers",
+      "url": "https://nxp.myworkdayjobs.com/careers",
       "openStatus": "below-target",
       "openRoles": [
         {
@@ -6599,11 +6599,11 @@
           "status": "not-started"
         }
       ],
-      "openNote": "2026-10-22, real browser: ATS confirmed as Workday (nxp.wd3.myworkdayjobs.com, tenant \"nxp\", site \"careers\") — wired directly into check.php's existing adapter, no browser scraper needed. As a semiconductor company, a bare \"design\" keyword search is almost entirely noise (533 hits, nearly all chip/silicon design engineering roles like \"Senior Digital Design Engineer\" — isRoleRelevant()'s NEGATIVE filter correctly drops these via \"engineer\"). Broadening to \"user experience\" surfaced the one listed Director-tier Product role above, plus a non-Director \"Product Manager, Digital Platforms\" (Guadalajara) — genuinely worth having live-checked even though NXP's core business is hardware, not design-led software.",
+      "openNote": "2026-10-22, real browser: ATS confirmed as Workday (nxp.wd3.myworkdayjobs.com, tenant \"nxp\", site \"careers\") — wired directly into check.php's existing adapter, no browser scraper needed. As a semiconductor company, a bare \"design\" keyword search is almost entirely noise (533 hits, nearly all chip/silicon design engineering roles like \"Senior Digital Design Engineer\" — isRoleRelevant()'s NEGATIVE filter correctly drops these via \"engineer\"). Broadening to \"user experience\" surfaced the one listed Director-tier Product role above, plus a non-Director \"Product Manager, Digital Platforms\" (Guadalajara) — genuinely worth having live-checked even though NXP's core business is hardware, not design-led software. 2026-12-01: NXP moved to Workday's shared domain (nxp.myworkdayjobs.com, same tenant and site; nxp.wd3 answers HTTP 500/422) -- ats.host set, linked from nxp.com/company/careers.",
       "ats": {
         "type": "workday",
         "slug": "nxp",
-        "wdNum": "3",
+        "host": "nxp.myworkdayjobs.com",
         "site": "careers"
       },
       "match": {

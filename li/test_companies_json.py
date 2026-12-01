@@ -22,7 +22,7 @@ ENUMS = {
 ATS_REQUIRED = {
     "greenhouse": {"slug"}, "lever": {"slug"}, "ashby": {"slug"},
     "smartrecruiters": {"slug"}, "workable": {"slug"}, "pinpoint": {"slug"},
-    "bamboohr": {"slug"}, "workday": {"slug", "wdNum"},
+    "bamboohr": {"slug"}, "workday": {"slug"},
     "oraclecloud": {"host", "site"}, "html": {"url", "linkPattern"},
     "hibob": {"host"}, "eightfold": {"host", "domain"}, "revolutpeople": {"slug"}, "phenom": {"url"},
     "taleo": {"host", "section", "portal"}, "mokahr": {"orgId", "siteId"}, "jibe": {"host", "locations"}, "brassring": {"host", "partnerId", "siteId"},
@@ -73,6 +73,8 @@ def check():
             missing = {k for k in ATS_REQUIRED[t] if not ats.get(k)}
             if missing:
                 err(f"{where}: ats.type {t!r} needs {sorted(missing)}")
+        if t == "workday" and not (ats.get("wdNum") or ats.get("host")):
+            err(f"{where}: ats.type 'workday' needs wdNum (slug.wdN.myworkdayjobs.com) or host (e.g. slug.myworkdayjobs.com)")
         if t == "oraclecloud" and "queries" in ats:
             q = ats["queries"]
             if not (isinstance(q, list) and q and all(isinstance(x, dict) and (x.get("facet") or x.get("keyword")) for x in q)):
