@@ -6,7 +6,7 @@ from bs4 import BeautifulSoup
 
 from common import Collector, iso_date, make_row, place, request
 
-PORTAL_URL = "https://skane.com/live-work/international-house/stem-jobportal/"
+PORTAL_URL = "https://skane.com/live-work/international-house-skane/stem-jobportal/"
 PAGE_SIZE = 10
 MAX_PAGES = 60
 PAUSE_SECONDS = 1.0

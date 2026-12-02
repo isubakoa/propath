@@ -49,7 +49,7 @@ HUBS = [
     {"id": "arbetsformedlingen", "name": "Arbetsförmedlingen", "country": "Sweden",
      "url": "https://arbetsformedlingen.se/platsbanken", "read": arbetsformedlingen.read},
     {"id": "skane", "name": "Skåne STEM jobs", "country": "Sweden",
-     "url": "https://skane.com/live-work/international-house/stem-jobportal/", "read": skane.read},
+     "url": "https://skane.com/live-work/international-house-skane/stem-jobportal/", "read": skane.read},
     {"id": "gothenburg", "name": "Careers in Gothenburg", "country": "Sweden",
      "url": "https://careersingothenburg.com/", "read": gothenburg.read},
     {"id": "nav", "name": "NAV arbeidsplassen", "country": "Norway",
