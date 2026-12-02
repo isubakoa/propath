@@ -12,23 +12,17 @@ from match import (
     role_identity,
 )
 
-PRODUCT_TERMS = [
-    "Product Owner",
-    "Senior Product Manager",
-    "Lead Product Manager",
-    "Principal Product Manager",
-]
-
 DESIGN_TERMS = [
-    "Product Design Lead",
     "Senior Product Designer",
+    "Lead Product Designer",
+    "Principal Product Designer",
+    "Staff Product Designer",
+    "Design Director",
+    "Product Design Lead",
     "Senior UX Designer",
     "Senior UX/UI Designer",
     "Experience Designer",
     "User Experience Designer",
-    "Lead Product Designer",
-    "Principal Product Designer",
-    "Staff Product Designer",
     "Design Lead",
     "UX Lead",
     "UX Specialist",
@@ -36,11 +30,15 @@ DESIGN_TERMS = [
     "Creative Technologist",
     "Head of Product Design",
     "Head of Design",
-    "Design Director",
     "Associate Design Director",
 ]
-
-SEARCH_TERMS = PRODUCT_TERMS + DESIGN_TERMS
+PRODUCT_TERMS = [
+    "Product Owner",
+    "Senior Product Manager",
+    "Lead Product Manager",
+    "Principal Product Manager",
+]
+SEARCH_TERMS = DESIGN_TERMS + PRODUCT_TERMS
 
 
 GENERAL_SOURCES = ["ats", "li", "indeed", "bayt"]
@@ -105,7 +103,7 @@ def sponsorship_signal(description):
     return hits
 
 
-SEARCHED_MARKETS = ["Singapore", "Netherlands", "Germany", "United Kingdom", "Malaysia"]
+SEARCHED_MARKETS = ["Singapore", "Netherlands", "United Kingdom", "Germany", "Malaysia"]
 EXTRA_MARKETS = ["Australia", "Canada", "Ireland", "Finland", "Estonia", "Austria", "Denmark", "Sweden", "Norway",
                  "Belgium", "Luxembourg", "Lithuania", "Malta"]
 OTHER_MARKETS = ["Hong Kong", "Italy", "United Arab Emirates", "New Zealand"]

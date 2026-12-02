@@ -21,8 +21,8 @@ TRICKLE_STATE_PATH = os.path.normpath(os.path.join(DATA_DIR, "li-trickle.json"))
 LOCATIONS = [
     "Singapore",
     "Netherlands",
-    "Germany",
     "United Kingdom",
+    "Germany",
     "Kuala Lumpur, Malaysia",
 ]
 
@@ -67,8 +67,8 @@ LI_HISTORY_RUNS = 120
 TRICKLE_PACE_MINUTES = (15, 25)
 TRICKLE_PAUSE_MINUTES = 60
 TRICKLE_LOG_KEEP = 200
-TRICKLE_RATE_SAMPLES = 3
-TRICKLE_FULL_PAGE_BOOST = 1.5
+TRICKLE_RESET_HOURS = 3
+TRICKLE_CARRY_OVER_HOURS = 24
 SWEEP_SUMMARY_PATH = os.path.normpath(os.path.join(DATA_DIR, "li-sweep.json"))
 
 
@@ -108,7 +108,7 @@ def li_searches():
     from li_guest import keyword_groups
 
     groups = keyword_groups(SEARCH_TERMS)
-    return [(loc, kw) for loc in LOCATIONS for kw in groups]
+    return [(loc, kw) for kw in groups for loc in LOCATIONS]
 
 
 def li_key(location, keywords):
@@ -320,8 +320,11 @@ def trickle_round_hours():
 
 
 def trickle_settings():
+    from li_guest import keyword_groups
+
     return {"paceMinutes": list(TRICKLE_PACE_MINUTES), "pauseMinutes": TRICKLE_PAUSE_MINUTES,
-            "searches": len(li_searches()), "roundHours": trickle_round_hours()}
+            "searches": len(li_searches()), "roundHours": trickle_round_hours(), "resetHours": TRICKLE_RESET_HOURS,
+            "order": list(LOCATIONS), "groups": [[p.strip('"') for p in g.split(" OR ")] for g in keyword_groups(SEARCH_TERMS)]}
 
 
 def run_indeed_all(every_hours, debug=False, scrape=None):
@@ -376,33 +379,21 @@ def save_trickle_state(path, state):
     os.replace(tmp, path)
 
 
-def trickle_rate(key, log):
-    from li_guest import PAGE_MAX_CARDS
-
-    rates = []
-    for e in reversed(log):
-        if e.get("key") != key or e.get("status") != "ok" or not e.get("windowH"):
-            continue
-        rate = (e.get("cards") or 0) / e["windowH"]
-        rates.append(rate * TRICKLE_FULL_PAGE_BOOST if (e.get("cards") or 0) >= PAGE_MAX_CARDS else rate)
-        if len(rates) >= TRICKLE_RATE_SAMPLES:
-            break
-    return sum(rates) / len(rates) if rates else None
-
-
-def trickle_backlog(key, coverage, log, now_epoch):
-    rate = trickle_rate(key, log)
-    last = _epoch(coverage.get(key))
-    if rate is None or last is None:
-        return float("inf")
-    return rate * (now_epoch - last) / 3600
-
-
-def pick_trickle_search(searches, coverage, state, now_epoch):
+def pick_trickle_search(searches, state, now_epoch):
+    keys = [li_key(*s) for s in searches]
     log = state.get("log") or []
-    ranked = sorted(searches, key=lambda s: (-trickle_backlog(li_key(*s), coverage, log, now_epoch),
-                                             _epoch(coverage.get(li_key(*s))) or 0))
-    return ranked[0]
+    last = log[-1] if log else {}
+    last_at = _epoch(last.get("at"))
+    if not last_at or now_epoch - last_at >= TRICKLE_RESET_HOURS * 3600 or last.get("key") not in keys:
+        return searches[0], True
+    i = keys.index(last["key"])
+    return searches[(i + 1) % len(searches) if last.get("status") == "ok" else i], False
+
+
+def carried_over_since(location, coverage, now_epoch):
+    recent = [e for k, v in coverage.items() if k.startswith(f"{location}|")
+              for e in [_epoch(v)] if e and now_epoch - e <= TRICKLE_CARRY_OVER_HOURS * 3600]
+    return min(recent) if recent else None
 
 
 def trickle_health(state, coverage, searches, now_epoch):
@@ -423,7 +414,6 @@ def trickle_health(state, coverage, searches, now_epoch):
         "lastRelevant": last.get("relevant"), "lastNew": last.get("new"),
         "pausedUntil": state.get("pausedUntil"), "nextAt": state.get("nextAt"),
         "fullPagesToday": full_today,
-        "waiting": {li_key(*s): round(min(trickle_backlog(li_key(*s), coverage, log, now_epoch), 999)) for s in searches},
         "stalestHours": round(stalest, 1) if stalest is not None else None,
         "stoppedEarly": False,
     }
@@ -446,9 +436,10 @@ def run_li_trickle_step(force=False, state_path=TRICKLE_STATE_PATH, get=None, no
     searches = li_searches()
     groups = sorted({kw for _, kw in searches}, key=[kw for _, kw in searches].index)
     existing = load_snapshot(OUTPUT_PATH)
-    coverage = {k: v for k, v in (existing.get("liCoverage") or {}).items() if k in {li_key(*s) for s in searches}}
-    location, keywords = pick_trickle_search(searches, coverage, state, t)
-    last = _epoch(coverage.get(li_key(location, keywords)))
+    all_coverage = existing.get("liCoverage") or {}
+    coverage = {k: v for k, v in all_coverage.items() if k in {li_key(*s) for s in searches}}
+    (location, keywords), restarted = pick_trickle_search(searches, state, t)
+    last = _epoch(coverage.get(li_key(location, keywords))) or carried_over_since(location, all_coverage, t)
     window = (LI_FIRST_WINDOW_SECONDS if last is None
               else min(max(t - last + LI_WINDOW_MARGIN_SECONDS, LI_MIN_WINDOW_SECONDS), LI_MAX_WINDOW_SECONDS))
     variant = None
@@ -457,6 +448,8 @@ def run_li_trickle_step(force=False, state_path=TRICKLE_STATE_PATH, get=None, no
         get = open_session(variant)
     entry = {"at": _iso_utc(t), "key": li_key(location, keywords), "loc": location, "g": groups.index(keywords),
              "windowH": round(window / 3600, 1), "variant": variant}
+    if restarted:
+        entry["restart"] = True
     rows = []
     try:
         found, _ = search(get, keywords, location, window)
@@ -501,6 +494,9 @@ def run_li_trickle_step(force=False, state_path=TRICKLE_STATE_PATH, get=None, no
         write_snapshot(OUTPUT_PATH, snapshot)
     save_trickle_state(state_path, state)
 
+    if restarted:
+        print(f"[li-trickle] no search for {TRICKLE_RESET_HOURS} h or more (or the searches changed): "
+              f"starting again from the top of the order")
     where = f"{location} (keyword group {entry['g'] + 1} of {len(groups)})"
     if entry["status"] == "ok":
         print(f"[li-trickle] {where}: {entry['cards']} found, {entry['relevant']} relevant, {entry['new']} new to the list "

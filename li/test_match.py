@@ -365,8 +365,8 @@ def run():
     canonical_checks = [
         ("22 canonical markets: 5 open market, 13 talent hubs only, 4 recognised only (2026-12-01)",
          len(CANONICAL_MARKETS) == 22),
-        ("open market = the 5 priority markets (2026-12-01)",
-         SEARCHED_MARKETS == ["Singapore", "Netherlands", "Germany", "United Kingdom", "Malaysia"]),
+        ("open market = the 5 priority markets in search order (2026-12-01; order SG, NL, UK, DE, MY 2026-12-02)",
+         SEARCHED_MARKETS == ["Singapore", "Netherlands", "United Kingdom", "Germany", "Malaysia"]),
         ("Australia, Canada and Ireland are talent-hub markets, not open market (2026-12-01)",
          all(m in CANONICAL_MARKETS and m not in SEARCHED_MARKETS for m in ("Australia", "Canada", "Ireland"))),
         ("a Toronto posting is Canada", market_for_location("Toronto, ON") == "Canada"),

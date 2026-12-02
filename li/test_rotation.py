@@ -33,7 +33,7 @@ check("total combo count", len(combos), len(SEARCH_TERMS) * len(LOCATIONS))
 check("no duplicate combos", len(set(combos)), len(combos))
 
 check("open market searches exactly the 5 markets", [l.split(",")[-1].strip() for l in LOCATIONS], SEARCHED_MARKETS)
-check("open market markets", SEARCHED_MARKETS, ["Singapore", "Netherlands", "Germany", "United Kingdom", "Malaysia"])
+check("open market markets, in search order", SEARCHED_MARKETS, ["Singapore", "Netherlands", "United Kingdom", "Germany", "Malaysia"])
 
 print("-- observed_run_gap_hours --")
 def hist(*hours_apart):

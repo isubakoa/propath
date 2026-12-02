@@ -85,6 +85,9 @@ check("existing keys kept (liHistory)", snap().get("liHistory"), [{"at": "x"}])
 check("Indeed health kept", snap()["openMarket"]["sourceHealth"]["indeed"], {"searches": 340})
 check("trickle health written", snap()["openMarket"]["sourceHealth"]["li"]["mode"], "trickle")
 check("trickle settings written", snap()["openMarket"]["liTrickle"]["searches"], len(searches))
+check("settings carry the order and the title groups", (snap()["openMarket"]["liTrickle"]["order"], snap()["openMarket"]["liTrickle"]["groups"][0][0],
+      snap()["openMarket"]["liTrickle"]["groups"][-1][-1], snap()["openMarket"]["liTrickle"]["resetHours"]),
+      (LOCATIONS, "senior product designer", "principal product manager", 3))
 check("roles merged into the open market", len(snap()["openMarket"]["roles"]) > 0, True)
 first = state()["log"][0]
 check("each search records found / relevant / new", (first["cards"], first["relevant"] <= first["cards"], "new" in first), (1, True, True))
@@ -107,22 +110,32 @@ check("no search made while paused", len(calls), n)
 check("refusal counted in health", snap()["openMarket"]["sourceHealth"]["li"]["refusedToday"] >= 1, True)
 check("searches again after the pause", step(t2 + 3600 + 1), "ok")
 
-print("-- the fullest search goes next --")
-from scrape import trickle_backlog, pick_trickle_search
-busy, quiet = li_key(*searches[0]), li_key(*searches[1])
-log = [{"key": busy, "status": "ok", "cards": 60, "windowH": 12}, {"key": quiet, "status": "ok", "cards": 6, "windowH": 12}]
-cov = {li_key(*s): scrape._iso_utc(T0 - 3 * 3600) for s in searches}
-cov[quiet] = scrape._iso_utc(T0 - 20 * 3600)
-check("a full page counts extra (60 in 12 h -> 7.5 an hour)", round(trickle_backlog(busy, cov, log, T0), 1), 22.5)
-check("a quiet search 20 h old has less waiting", round(trickle_backlog(quiet, cov, log, T0), 1), 10.0)
-others = [s for s in searches if li_key(*s) not in (busy, quiet)]
-cov_known = {k: v for k, v in cov.items()}
-log_all = log + [{"key": li_key(*s), "status": "ok", "cards": 1, "windowH": 12} for s in others]
-check("busy search picked over an older quiet one", li_key(*pick_trickle_search(searches, cov_known, {"log": log_all}, T0)), busy)
-check("a search with no history yet goes first", li_key(*pick_trickle_search(searches, cov_known, {"log": log}, T0)) not in (busy, quiet), True)
+print("-- fixed order: design groups for every market first, then the next group --")
+from scrape import pick_trickle_search, carried_over_since
+check("order is group by group, markets in order", [(loc, kw == searches[0][1]) for loc, kw in searches],
+      [(loc, True) for loc in LOCATIONS] + [(loc, False) for loc in LOCATIONS] * (len(searches) // len(LOCATIONS) - 1))
+check("round order follows the list", [c[0] for c in calls[:len(searches)]], [s[0] for s in searches])
+k = [li_key(*s) for s in searches]
+iso = scrape._iso_utc
+check("after a success: the next one", pick_trickle_search(searches, {"log": [{"key": k[2], "status": "ok", "at": iso(T0 - 600)}]}, T0),
+      (searches[3], False))
+check("after a refusal: the same one again", pick_trickle_search(searches, {"log": [{"key": k[2], "status": "refused", "at": iso(T0 - 3600)}]}, T0),
+      (searches[2], False))
+check("after the last one: back to the first", pick_trickle_search(searches, {"log": [{"key": k[-1], "status": "ok", "at": iso(T0 - 600)}]}, T0),
+      (searches[0], False))
+check("3 h or more without a search: start again from the top",
+      pick_trickle_search(searches, {"log": [{"key": k[4], "status": "ok", "at": iso(T0 - 3 * 3600)}]}, T0), (searches[0], True))
+check("searches changed (unknown key): start from the top",
+      pick_trickle_search(searches, {"log": [{"key": "Singapore|old", "status": "ok", "at": iso(T0 - 600)}]}, T0), (searches[0], True))
+check("no history: start from the top", pick_trickle_search(searches, {}, T0), (searches[0], True))
+cov = {"Germany|old group 1": iso(T0 - 20 * 3600), "Germany|old group 2": iso(T0 - 5 * 3600),
+       "Germany|ancient": iso(T0 - 50 * 3600), "Singapore|x": iso(T0 - 2 * 3600)}
+check("a new search looks back to the market's oldest search in the last day", carried_over_since("Germany", cov, T0), T0 - 20 * 3600)
+check("nothing recent for the market: none", carried_over_since("Netherlands", cov, T0), None)
 t3 = t2 + 3600 + 1 + 10 * 3600
 step(t3)
 check("each search records its key", "key" in state()["log"][-1], True)
+check("a long gap is marked as a restart from the top", (state()["log"][-1].get("restart"), state()["log"][-1]["key"]), (True, k[0]))
 check("full pages today counted", "fullPagesToday" in snap()["openMarket"]["sourceHealth"]["li"], True)
 
 print("-- errors don't pause --")
