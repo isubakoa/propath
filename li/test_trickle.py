@@ -88,6 +88,7 @@ check("trickle settings written", snap()["openMarket"]["liTrickle"]["searches"],
 check("settings carry the order and the title groups", (snap()["openMarket"]["liTrickle"]["order"], snap()["openMarket"]["liTrickle"]["groups"][0][0],
       snap()["openMarket"]["liTrickle"]["groups"][-1][-1], snap()["openMarket"]["liTrickle"]["resetHours"]),
       (LOCATIONS, "senior product designer", "principal product manager", 3))
+check("settings say the order restarts at midnight", snap()["openMarket"]["liTrickle"]["resetAtMidnight"], True)
 check("roles merged into the open market", len(snap()["openMarket"]["roles"]) > 0, True)
 first = state()["log"][0]
 check("each search records found / relevant / new", (first["cards"], first["relevant"] <= first["cards"], "new" in first), (1, True, True))
@@ -128,6 +129,13 @@ check("3 h or more without a search: start again from the top",
 check("searches changed (unknown key): start from the top",
       pick_trickle_search(searches, {"log": [{"key": "Singapore|old", "status": "ok", "at": iso(T0 - 600)}]}, T0), (searches[0], True))
 check("no history: start from the top", pick_trickle_search(searches, {}, T0), (searches[0], True))
+from datetime import datetime, timedelta
+midnight = datetime.fromtimestamp(T0).replace(hour=0, minute=0, second=0, microsecond=0) + timedelta(days=1)
+before, after = (midnight - timedelta(minutes=10)).timestamp(), (midnight + timedelta(minutes=10)).timestamp()
+check("first search after midnight: start from the top",
+      pick_trickle_search(searches, {"log": [{"key": k[4], "status": "ok", "at": iso(before)}]}, after), (searches[0], True))
+check("same day, 20 min later: carry on",
+      pick_trickle_search(searches, {"log": [{"key": k[4], "status": "ok", "at": iso(before - 1200)}]}, before), (searches[5], False))
 cov = {"Germany|old group 1": iso(T0 - 20 * 3600), "Germany|old group 2": iso(T0 - 5 * 3600),
        "Germany|ancient": iso(T0 - 50 * 3600), "Singapore|x": iso(T0 - 2 * 3600)}
 check("a new search looks back to the market's oldest search in the last day", carried_over_since("Germany", cov, T0), T0 - 20 * 3600)

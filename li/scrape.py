@@ -323,7 +323,7 @@ def trickle_settings():
     from li_guest import keyword_groups
 
     return {"paceMinutes": list(TRICKLE_PACE_MINUTES), "pauseMinutes": TRICKLE_PAUSE_MINUTES,
-            "searches": len(li_searches()), "roundHours": trickle_round_hours(), "resetHours": TRICKLE_RESET_HOURS,
+            "searches": len(li_searches()), "roundHours": trickle_round_hours(), "resetHours": TRICKLE_RESET_HOURS, "resetAtMidnight": True,
             "order": list(LOCATIONS), "groups": [[p.strip('"') for p in g.split(" OR ")] for g in keyword_groups(SEARCH_TERMS)]}
 
 
@@ -384,7 +384,8 @@ def pick_trickle_search(searches, state, now_epoch):
     log = state.get("log") or []
     last = log[-1] if log else {}
     last_at = _epoch(last.get("at"))
-    if not last_at or now_epoch - last_at >= TRICKLE_RESET_HOURS * 3600 or last.get("key") not in keys:
+    new_day = bool(last_at) and datetime.fromtimestamp(last_at).date() != datetime.fromtimestamp(now_epoch).date()
+    if not last_at or new_day or now_epoch - last_at >= TRICKLE_RESET_HOURS * 3600 or last.get("key") not in keys:
         return searches[0], True
     i = keys.index(last["key"])
     return searches[(i + 1) % len(searches) if last.get("status") == "ok" else i], False
@@ -495,7 +496,7 @@ def run_li_trickle_step(force=False, state_path=TRICKLE_STATE_PATH, get=None, no
     save_trickle_state(state_path, state)
 
     if restarted:
-        print(f"[li-trickle] no search for {TRICKLE_RESET_HOURS} h or more (or the searches changed): "
+        print(f"[li-trickle] new day, or no search for {TRICKLE_RESET_HOURS} h or more, or the searches changed: "
               f"starting again from the top of the order")
     where = f"{location} (keyword group {entry['g'] + 1} of {len(groups)})"
     if entry["status"] == "ok":
