@@ -69,7 +69,6 @@ TRICKLE_PAUSE_MINUTES = 60
 TRICKLE_LOG_KEEP = 200
 TRICKLE_RESET_HOURS = 3
 TRICKLE_CARRY_OVER_HOURS = 24
-SWEEP_SUMMARY_PATH = os.path.normpath(os.path.join(DATA_DIR, "li-sweep.json"))
 
 
 class ErrorLogCount(logging.Handler):
@@ -357,7 +356,6 @@ def run_indeed_all(every_hours, debug=False, scrape=None):
             print(f"[debug] {len(om['roles'])} open-market roles — not written (--debug mode)", file=sys.stderr)
             return snapshot
         write_snapshot(OUTPUT_PATH, snapshot)
-    save_trickle_state(SWEEP_SUMMARY_PATH, dict(indeed_health, at=checked_at))
     print(f"[scrape] Indeed this run: {counts['found']} found, {counts['relevant']} relevant, {counts['new']} new to the list")
     print(f"[scrape] wrote {OUTPUT_PATH}: {len(snapshot['openMarket']['roles'])} open-market roles")
     return snapshot
