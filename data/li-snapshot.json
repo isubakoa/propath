@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T01:39:47Z",
+  "generatedAt": "2026-12-07T10:10:59Z",
   "companies": {
     "google": {
       "roles": [
@@ -1000,6 +1000,18 @@
           ],
           "sponsorshipSignal": [],
           "lastSeenAt": "2026-12-06"
+        },
+        {
+          "title": "Senior Manager, Operations Strategy (AI Chatbot/CS System)",
+          "location": "Singapore",
+          "url": "https://sg.indeed.com/viewjob?jk=1ddd9f11801122ed",
+          "postedDate": "2026-12-07",
+          "source": "indeed",
+          "sources": [
+            "indeed"
+          ],
+          "sponsorshipSignal": [],
+          "lastSeenAt": "2026-12-07"
         }
       ]
     },
@@ -1432,6 +1444,18 @@
           ],
           "sponsorshipSignal": [],
           "lastSeenAt": "2026-12-05"
+        },
+        {
+          "title": "Principal Product Manager - Treasury",
+          "location": "London Area, United Kingdom",
+          "url": "https://www.linkedin.com/jobs/view/4464894412",
+          "postedDate": "2026-12-06",
+          "source": "li",
+          "sources": [
+            "li"
+          ],
+          "sponsorshipSignal": [],
+          "lastSeenAt": "2026-12-07"
         }
       ]
     },
@@ -4236,13 +4260,13 @@
           "title": "End User Device Product Owner",
           "location": "Knutsford, England, United Kingdom",
           "url": "https://www.linkedin.com/jobs/view/4495782261",
-          "postedDate": "2026-12-05",
+          "postedDate": "2026-12-06",
           "source": "li",
           "sources": [
             "li"
           ],
           "sponsorshipSignal": [],
-          "lastSeenAt": "2026-12-05"
+          "lastSeenAt": "2026-12-07"
         }
       ]
     },
@@ -4576,6 +4600,18 @@
           ],
           "sponsorshipSignal": [],
           "lastSeenAt": "2026-12-01"
+        },
+        {
+          "title": "Assistant Product Marketing Manager, MX Wearables",
+          "location": "Pasir Panjang, S00, Singapore",
+          "url": "https://sg.indeed.com/viewjob?jk=b6f8014cb8f708c5",
+          "postedDate": "2026-12-07",
+          "source": "indeed",
+          "sources": [
+            "indeed"
+          ],
+          "sponsorshipSignal": [],
+          "lastSeenAt": "2026-12-07"
         }
       ]
     },
@@ -7822,6 +7858,30 @@
           ],
           "sponsorshipSignal": [],
           "lastSeenAt": "2026-12-04"
+        },
+        {
+          "title": "Senior Product Director, Business Banking",
+          "location": "London, England, United Kingdom",
+          "url": "https://www.linkedin.com/jobs/view/4387132815",
+          "postedDate": "2026-12-06",
+          "source": "li",
+          "sources": [
+            "li"
+          ],
+          "sponsorshipSignal": [],
+          "lastSeenAt": "2026-12-07"
+        },
+        {
+          "title": "Product Director, Flex (Borrowing)",
+          "location": "London, England, United Kingdom",
+          "url": "https://www.linkedin.com/jobs/view/4472816706",
+          "postedDate": "2026-12-06",
+          "source": "li",
+          "sources": [
+            "li"
+          ],
+          "sponsorshipSignal": [],
+          "lastSeenAt": "2026-12-07"
         }
       ]
     },
@@ -8825,6 +8885,22 @@
           "lastSeenAt": "2026-12-07"
         }
       ]
+    },
+    "virgin-media-o2": {
+      "roles": [
+        {
+          "title": "Designer",
+          "location": "London, ENG, UK",
+          "url": "https://uk.indeed.com/viewjob?jk=b5b88a748ac1c192",
+          "postedDate": "2026-12-07",
+          "source": "indeed",
+          "sources": [
+            "indeed"
+          ],
+          "sponsorshipSignal": [],
+          "lastSeenAt": "2026-12-07"
+        }
+      ]
     }
   },
   "openMarket": {
@@ -8835,6 +8911,231 @@
         "title": "IT Product Owner Opsporing",
         "location": "Utrecht, UT, Netherlands",
         "url": "https://nl.indeed.com/viewjob?jk=3a1deebe38cc8ddf",
+        "postedDate": "2026-12-07",
+        "source": "indeed",
+        "sources": [
+          "indeed"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-12-07"
+      },
+      {
+        "employer": "Digital Asset",
+        "market": "United Kingdom",
+        "title": "Senior CX Solution Design Lead",
+        "location": "London, England, United Kingdom",
+        "url": "https://www.linkedin.com/jobs/view/4473380873",
+        "postedDate": "2026-12-07",
+        "source": "li",
+        "sources": [
+          "li",
+          "indeed"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-12-07"
+      },
+      {
+        "employer": "Softwire",
+        "market": "United Kingdom",
+        "title": "Lead User Researcher",
+        "location": "London Area, United Kingdom",
+        "url": "https://www.linkedin.com/jobs/view/4482056528",
+        "postedDate": "2026-12-07",
+        "source": "li",
+        "sources": [
+          "li"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-12-07"
+      },
+      {
+        "employer": "Niantic Spatial, Inc.",
+        "market": "United Kingdom",
+        "title": "Senior Director of Product Management, Models and Data",
+        "location": "London Area, United Kingdom",
+        "url": "https://www.linkedin.com/jobs/view/4487739249",
+        "postedDate": "2026-12-07",
+        "source": "li",
+        "sources": [
+          "li"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-12-07"
+      },
+      {
+        "employer": "Empiric",
+        "market": "United Kingdom",
+        "title": "Workday Product Owner",
+        "location": "London Area, United Kingdom",
+        "url": "https://www.linkedin.com/jobs/view/4499229752",
+        "postedDate": "2026-12-07",
+        "source": "li",
+        "sources": [
+          "li"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-12-07"
+      },
+      {
+        "employer": "Crewlia",
+        "market": "United Kingdom",
+        "title": "Product Owner (Remote)",
+        "location": "United Kingdom",
+        "url": "https://www.linkedin.com/jobs/view/4499210814",
+        "postedDate": "2026-12-07",
+        "source": "li",
+        "sources": [
+          "li"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-12-07"
+      },
+      {
+        "employer": "Xe.com",
+        "market": "United Kingdom",
+        "title": "Director of Product Management",
+        "location": "London Area, United Kingdom",
+        "url": "https://www.linkedin.com/jobs/view/4487678936",
+        "postedDate": "2026-12-07",
+        "source": "li",
+        "sources": [
+          "li"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-12-07"
+      },
+      {
+        "employer": "Tesco",
+        "market": "United Kingdom",
+        "title": "Lead Product Manager - Tagetik",
+        "location": "Welwyn Garden City, England, United Kingdom",
+        "url": "https://www.linkedin.com/jobs/view/4498404469",
+        "postedDate": "2026-12-07",
+        "source": "li",
+        "sources": [
+          "li"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-12-07"
+      },
+      {
+        "employer": "AIKIT PTE. LTD.",
+        "market": "Singapore",
+        "title": "Head of Food (Product Development & Supply)",
+        "location": "Clementi, S00, Singapore",
+        "url": "https://sg.indeed.com/viewjob?jk=56ee377cebaa5497",
+        "postedDate": "2026-12-07",
+        "source": "indeed",
+        "sources": [
+          "indeed"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-12-07"
+      },
+      {
+        "employer": "HOL Content Curators LLP",
+        "market": "Singapore",
+        "title": "Content Strategist",
+        "location": "Kallang, S00, Singapore",
+        "url": "https://sg.indeed.com/viewjob?jk=daa42681e30cffd8",
+        "postedDate": "2026-12-07",
+        "source": "indeed",
+        "sources": [
+          "indeed"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-12-07"
+      },
+      {
+        "employer": "Dell Technologies",
+        "market": "Singapore",
+        "title": "Advisor, Product Management",
+        "location": "Bedok, S00, Singapore",
+        "url": "https://sg.indeed.com/viewjob?jk=2f8ca85aef2347fe",
+        "postedDate": "2026-12-07",
+        "source": "indeed",
+        "sources": [
+          "indeed"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-12-07"
+      },
+      {
+        "employer": "Belastingdienst",
+        "market": "Netherlands",
+        "title": "Product owner",
+        "location": "Apeldoorn, GE, Netherlands",
+        "url": "https://nl.indeed.com/viewjob?jk=6b69dfbb25ed22d4",
+        "postedDate": "2026-12-07",
+        "source": "indeed",
+        "sources": [
+          "indeed"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-12-07"
+      },
+      {
+        "employer": "TKH Security",
+        "market": "Netherlands",
+        "title": "Product Owner",
+        "location": "Zoetermeer, ZH, Netherlands",
+        "url": "https://nl.indeed.com/viewjob?jk=9fef66429dc02754",
+        "postedDate": "2026-12-07",
+        "source": "indeed",
+        "sources": [
+          "indeed"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-12-07"
+      },
+      {
+        "employer": "Journey Digital",
+        "market": "United Kingdom",
+        "title": "Content & Social Strategist",
+        "location": "London, ENG, UK",
+        "url": "https://uk.indeed.com/viewjob?jk=37a5ed667b1ab76d",
+        "postedDate": "2026-12-07",
+        "source": "indeed",
+        "sources": [
+          "indeed"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-12-07"
+      },
+      {
+        "employer": "Max-Planck-Gesellschaft",
+        "market": "Germany",
+        "title": "Student Research Assistant (HiWi) (m/f/d) UI/UX Design and Web Development for a Maths Learning Platform",
+        "location": "T\u00fcbingen, BW, Germany",
+        "url": "https://de.indeed.com/viewjob?jk=f780e4c467398e3e",
+        "postedDate": "2026-12-07",
+        "source": "indeed",
+        "sources": [
+          "indeed"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-12-07"
+      },
+      {
+        "employer": "Heilbronner Versorgungs GmbH",
+        "market": "Germany",
+        "title": "Product Owner SAP \"Schwerpunkt: Modul IS-U\" (m/w/d)",
+        "location": "Heilbronn, BW, Germany",
+        "url": "https://de.indeed.com/viewjob?jk=08af4b52e9ad1c6d",
+        "postedDate": "2026-12-07",
+        "source": "indeed",
+        "sources": [
+          "indeed"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-12-07"
+      },
+      {
+        "employer": "TechStreet",
+        "market": "Malaysia",
+        "title": "UI/UX & Multimedia Growth Designer|Minimum 3 years experience in UI/UX design",
+        "location": "Kuala Lumpur, M14, Malaysia",
+        "url": "https://malaysia.indeed.com/viewjob?jk=dda609687a477c0f",
         "postedDate": "2026-12-07",
         "source": "indeed",
         "sources": [
@@ -8878,20 +9179,6 @@
         "title": "Interior Design Director (Hospitality/ Residential/ Luxury/ branded)",
         "location": "Singapore, S00, Singapore",
         "url": "https://sg.indeed.com/viewjob?jk=9dac1e31ee2c7575",
-        "postedDate": "2026-12-06",
-        "source": "indeed",
-        "sources": [
-          "indeed"
-        ],
-        "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-07"
-      },
-      {
-        "employer": "Bupa",
-        "market": "United Kingdom",
-        "title": "Lead Product Designer",
-        "location": "Salford, ENG, UK",
-        "url": "https://uk.indeed.com/viewjob?jk=4112a02eb0715458",
         "postedDate": "2026-12-06",
         "source": "indeed",
         "sources": [
@@ -8985,6 +9272,329 @@
         "lastSeenAt": "2026-12-07"
       },
       {
+        "employer": "Swap",
+        "market": "United Kingdom",
+        "title": "Senior Product Manager",
+        "location": "London, England, United Kingdom",
+        "url": "https://www.linkedin.com/jobs/view/4437047508",
+        "postedDate": "2026-12-06",
+        "source": "li",
+        "sources": [
+          "li"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-12-07"
+      },
+      {
+        "employer": "easyJet",
+        "market": "United Kingdom",
+        "title": "Platform UX Specialist \u2013 Automation",
+        "location": "Luton, England, United Kingdom",
+        "url": "https://www.linkedin.com/jobs/view/4498973054",
+        "postedDate": "2026-12-06",
+        "source": "li",
+        "sources": [
+          "li",
+          "indeed"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-12-07"
+      },
+      {
+        "employer": "Nourish Care",
+        "market": "United Kingdom",
+        "title": "Product Lead",
+        "location": "Bournemouth, England, United Kingdom",
+        "url": "https://www.linkedin.com/jobs/view/4493831805",
+        "postedDate": "2026-12-06",
+        "source": "li",
+        "sources": [
+          "li"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-12-07"
+      },
+      {
+        "employer": "Eucalyptus",
+        "market": "United Kingdom",
+        "title": "Lead Product Designer, London, UK",
+        "location": "London, England, United Kingdom",
+        "url": "https://www.linkedin.com/jobs/view/4455693970",
+        "postedDate": "2026-12-06",
+        "source": "li",
+        "sources": [
+          "li"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-12-07"
+      },
+      {
+        "employer": "Voodoo",
+        "market": "United Kingdom",
+        "title": "Product Lead - Portfolio Midcore Games",
+        "location": "London, England, United Kingdom",
+        "url": "https://www.linkedin.com/jobs/view/4430900881",
+        "postedDate": "2026-12-06",
+        "source": "li",
+        "sources": [
+          "li"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-12-07"
+      },
+      {
+        "employer": "Scopely",
+        "market": "United Kingdom",
+        "title": "Lead UX Designer - Star Trek Fleet Command",
+        "location": "London, England, United Kingdom",
+        "url": "https://www.linkedin.com/jobs/view/4483100339",
+        "postedDate": "2026-12-06",
+        "source": "li",
+        "sources": [
+          "li"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-12-07"
+      },
+      {
+        "employer": "Scopely",
+        "market": "United Kingdom",
+        "title": "Director of Product (Features) - Star Trek Fleet Command",
+        "location": "London, England, United Kingdom",
+        "url": "https://www.linkedin.com/jobs/view/4457504529",
+        "postedDate": "2026-12-06",
+        "source": "li",
+        "sources": [
+          "li"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-12-07"
+      },
+      {
+        "employer": "Moniepoint Group",
+        "market": "United Kingdom",
+        "title": "Senior Product Manager",
+        "location": "London, England, United Kingdom",
+        "url": "https://www.linkedin.com/jobs/view/4463993099",
+        "postedDate": "2026-12-06",
+        "source": "li",
+        "sources": [
+          "li"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-12-07"
+      },
+      {
+        "employer": "the LEGO Group",
+        "market": "United Kingdom",
+        "title": "Senior Play Product Manager - Connected Products",
+        "location": "London, England, United Kingdom",
+        "url": "https://www.linkedin.com/jobs/view/4454638614",
+        "postedDate": "2026-12-06",
+        "source": "li",
+        "sources": [
+          "li"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-12-07"
+      },
+      {
+        "employer": "RegWise",
+        "market": "United Kingdom",
+        "title": "Senior Product Designer",
+        "location": "London Area, United Kingdom",
+        "url": "https://www.linkedin.com/jobs/view/4496122301",
+        "postedDate": "2026-12-06",
+        "source": "li",
+        "sources": [
+          "li"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-12-07"
+      },
+      {
+        "employer": "Capital One",
+        "market": "United Kingdom",
+        "title": "Senior Digital Product Manager",
+        "location": "London, England, United Kingdom",
+        "url": "https://www.linkedin.com/jobs/view/4447518349",
+        "postedDate": "2026-12-06",
+        "source": "li",
+        "sources": [
+          "li"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-12-07"
+      },
+      {
+        "employer": "Thales",
+        "market": "United Kingdom",
+        "title": "Technical Product Owner",
+        "location": "Crawley, England, United Kingdom",
+        "url": "https://www.linkedin.com/jobs/view/4491091504",
+        "postedDate": "2026-12-06",
+        "source": "li",
+        "sources": [
+          "li"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-12-07"
+      },
+      {
+        "employer": "Finastra",
+        "market": "United Kingdom",
+        "title": "Product Director - Innovation & AI",
+        "location": "London Area, United Kingdom",
+        "url": "https://www.linkedin.com/jobs/view/4456753170",
+        "postedDate": "2026-12-06",
+        "source": "li",
+        "sources": [
+          "li"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-12-07"
+      },
+      {
+        "employer": "Gamma",
+        "market": "United Kingdom",
+        "title": "Product Owner and Manager (Channel)",
+        "location": "Manchester, England, United Kingdom",
+        "url": "https://www.linkedin.com/jobs/view/4472941481",
+        "postedDate": "2026-12-06",
+        "source": "li",
+        "sources": [
+          "li"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-12-07"
+      },
+      {
+        "employer": "Nscale",
+        "market": "United Kingdom",
+        "title": "Senior Product Manager, Platform",
+        "location": "London, England, United Kingdom",
+        "url": "https://www.linkedin.com/jobs/view/4457398238",
+        "postedDate": "2026-12-06",
+        "source": "li",
+        "sources": [
+          "li"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-12-07"
+      },
+      {
+        "employer": "GlobalLogic",
+        "market": "United Kingdom",
+        "title": "Product Owner \u2013 Adobe IRC307477",
+        "location": "London, England, United Kingdom",
+        "url": "https://www.linkedin.com/jobs/view/4481947783",
+        "postedDate": "2026-12-06",
+        "source": "li",
+        "sources": [
+          "li"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-12-07"
+      },
+      {
+        "employer": "HarbourVest Partners",
+        "market": "United Kingdom",
+        "title": "Vice President, Product Launch",
+        "location": "London Area, United Kingdom",
+        "url": "https://www.linkedin.com/jobs/view/4457302620",
+        "postedDate": "2026-12-06",
+        "source": "li",
+        "sources": [
+          "li"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-12-07"
+      },
+      {
+        "employer": "Boston Consulting Group (BCG)",
+        "market": "United Kingdom",
+        "title": "BCG X Global PA AI Strategy & Portfolio Senior Manager",
+        "location": "London, England, United Kingdom",
+        "url": "https://www.linkedin.com/jobs/view/4473399564",
+        "postedDate": "2026-12-06",
+        "source": "li",
+        "sources": [
+          "li"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-12-07"
+      },
+      {
+        "employer": "RedRock Resourcing",
+        "market": "United Kingdom",
+        "title": "UX/UI Design Contractor (Initial 3-Month Engagement)",
+        "location": "Sheffield, England, United Kingdom",
+        "url": "https://www.linkedin.com/jobs/view/4498009280",
+        "postedDate": "2026-12-06",
+        "source": "li",
+        "sources": [
+          "li"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-12-07"
+      },
+      {
+        "employer": "Capital One",
+        "market": "United Kingdom",
+        "title": "Senior Manager, Strategy and Analytics",
+        "location": "London, England, United Kingdom",
+        "url": "https://www.linkedin.com/jobs/view/4475017197",
+        "postedDate": "2026-12-06",
+        "source": "li",
+        "sources": [
+          "li"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-12-07"
+      },
+      {
+        "employer": "Boston Consulting Group (BCG)",
+        "market": "United Kingdom",
+        "title": "BCG X Global PA AI Strategy & Portfolio Manager",
+        "location": "London, England, United Kingdom",
+        "url": "https://www.linkedin.com/jobs/view/4473803411",
+        "postedDate": "2026-12-06",
+        "source": "li",
+        "sources": [
+          "li"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-12-07"
+      },
+      {
+        "employer": "SS&C Technologies",
+        "market": "United Kingdom",
+        "title": "Commercial & Market Strategy Director - Digital Assets",
+        "location": "London, England, United Kingdom",
+        "url": "https://www.linkedin.com/jobs/view/4465813153",
+        "postedDate": "2026-12-06",
+        "source": "li",
+        "sources": [
+          "li"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-12-07"
+      },
+      {
+        "employer": "Bupa",
+        "market": "United Kingdom",
+        "title": "Lead Product Designer",
+        "location": "Staines-upon-Thames, ENG, UK",
+        "url": "https://uk.indeed.com/viewjob?jk=cefcf65233ff6215",
+        "postedDate": "2026-12-06",
+        "source": "indeed",
+        "sources": [
+          "indeed"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-12-07"
+      },
+      {
         "employer": "Hunt Talent Partners",
         "market": "Singapore",
         "title": "Regional Product Executive (Building Materials)",
@@ -9061,20 +9671,6 @@
         "title": "Associate Director of Product Management \u2013 OpenBlue Workplace Experience",
         "location": "London, England, United Kingdom",
         "url": "https://www.linkedin.com/jobs/view/4473161500",
-        "postedDate": "2026-12-06",
-        "source": "li",
-        "sources": [
-          "li"
-        ],
-        "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-06"
-      },
-      {
-        "employer": "Swap",
-        "market": "United Kingdom",
-        "title": "Senior Product Manager",
-        "location": "London, England, United Kingdom",
-        "url": "https://www.linkedin.com/jobs/view/4437047508",
         "postedDate": "2026-12-06",
         "source": "li",
         "sources": [
@@ -9180,21 +9776,6 @@
         ],
         "sponsorshipSignal": [],
         "lastSeenAt": "2026-12-06"
-      },
-      {
-        "employer": "easyJet",
-        "market": "United Kingdom",
-        "title": "Platform UX Specialist \u2013 Automation",
-        "location": "Luton, England, United Kingdom",
-        "url": "https://www.linkedin.com/jobs/view/4498917541",
-        "postedDate": "2026-12-05",
-        "source": "li",
-        "sources": [
-          "li",
-          "indeed"
-        ],
-        "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-07"
       },
       {
         "employer": "Geotab",
@@ -9981,20 +10562,6 @@
         "title": "Senior UX Design Engineer",
         "location": "London Area, United Kingdom",
         "url": "https://www.linkedin.com/jobs/view/4473170100",
-        "postedDate": "2026-12-05",
-        "source": "li",
-        "sources": [
-          "li"
-        ],
-        "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-05"
-      },
-      {
-        "employer": "Digital Asset",
-        "market": "United Kingdom",
-        "title": "Senior CX Solution Design Lead",
-        "location": "London, England, United Kingdom",
-        "url": "https://www.linkedin.com/jobs/view/4473380873",
         "postedDate": "2026-12-05",
         "source": "li",
         "sources": [
@@ -22288,20 +22855,6 @@
         "lastSeenAt": "2026-12-01"
       },
       {
-        "employer": "Softwire",
-        "market": "United Kingdom",
-        "title": "Lead User Researcher",
-        "location": "London Area, United Kingdom",
-        "url": "https://www.linkedin.com/jobs/view/4482056528",
-        "postedDate": "2026-11-30",
-        "source": "li",
-        "sources": [
-          "li"
-        ],
-        "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-01"
-      },
-      {
         "employer": "CLERA",
         "market": "Germany",
         "title": "Performance Creative Strategist",
@@ -27350,20 +27903,6 @@
         "title": "Senior Product Designer",
         "location": "London, England, United Kingdom",
         "url": "https://www.linkedin.com/jobs/view/4491710931",
-        "postedDate": "2026-11-27",
-        "source": "li",
-        "sources": [
-          "li"
-        ],
-        "sponsorshipSignal": [],
-        "lastSeenAt": "2026-11-28"
-      },
-      {
-        "employer": "Nourish Care",
-        "market": "United Kingdom",
-        "title": "Product Lead",
-        "location": "Bournemouth, England, United Kingdom",
-        "url": "https://www.linkedin.com/jobs/view/4493831805",
         "postedDate": "2026-11-27",
         "source": "li",
         "sources": [
@@ -44842,32 +45381,35 @@
       "Lead Product Manager",
       "Principal Product Manager"
     ],
-    "runEveryHours": 7.6,
+    "runEveryHours": 8.0,
     "liEveryHours": 8,
     "sourceHealth": {
-      "checkedAt": "2026-12-07T01:15:50Z",
+      "checkedAt": "2026-12-07T09:56:09Z",
       "li": {
         "variant": "requests",
         "searches": 10,
-        "done": 2,
-        "requests": 6,
-        "blocked": 4,
+        "done": 1,
+        "requests": 4,
+        "blocked": 3,
         "stoppedEarly": true,
-        "rows": 18,
-        "capped": 0,
-        "stalestHours": 14.7,
-        "firstBlockRequest": 1,
-        "firstBlockSecs": 0,
-        "minutes": 24.0
+        "rows": 60,
+        "capped": 1,
+        "stalestHours": 22.9,
+        "firstBlockRequest": 2,
+        "firstBlockSecs": 64,
+        "minutes": 12.2
       },
       "indeed": {
         "searches": 110,
         "failed": 0,
-        "rows": 250,
+        "rows": 549,
         "resultsCap": 50,
         "hoursOld": 36,
-        "capped": 0,
-        "cappedByMarket": {}
+        "capped": 2,
+        "cappedByMarket": {
+          "Singapore": 1,
+          "United Kingdom": 1
+        }
       }
     }
   },
@@ -44879,7 +45421,7 @@
     "Kuala Lumpur, Malaysia|\"senior product designer\" OR \"lead product designer\" OR \"principal product designer\" OR \"staff product designer\" OR \"design director\" OR \"senior ux designer\" OR \"senior ux/ui designer\" OR \"experience designer\" OR \"design lead\" OR \"ux lead\"": "2026-12-06T11:18:37Z",
     "Singapore|\"ux specialist\" OR \"design technologist\" OR \"creative technologist\" OR \"head of product design\" OR \"head of design\" OR \"product owner\" OR \"senior product manager\" OR \"lead product manager\" OR \"principal product manager\"": "2026-12-06T11:19:37Z",
     "Netherlands|\"ux specialist\" OR \"design technologist\" OR \"creative technologist\" OR \"head of product design\" OR \"head of design\" OR \"product owner\" OR \"senior product manager\" OR \"lead product manager\" OR \"principal product manager\"": "2026-12-06T19:11:02Z",
-    "United Kingdom|\"ux specialist\" OR \"design technologist\" OR \"creative technologist\" OR \"head of product design\" OR \"head of design\" OR \"product owner\" OR \"senior product manager\" OR \"lead product manager\" OR \"principal product manager\"": "2026-12-06T11:00:13Z",
+    "United Kingdom|\"ux specialist\" OR \"design technologist\" OR \"creative technologist\" OR \"head of product design\" OR \"head of design\" OR \"product owner\" OR \"senior product manager\" OR \"lead product manager\" OR \"principal product manager\"": "2026-12-07T09:56:09Z",
     "Germany|\"ux specialist\" OR \"design technologist\" OR \"creative technologist\" OR \"head of product design\" OR \"head of design\" OR \"product owner\" OR \"senior product manager\" OR \"lead product manager\" OR \"principal product manager\"": "2026-12-06T11:17:25Z",
     "Kuala Lumpur, Malaysia|\"ux specialist\" OR \"design technologist\" OR \"creative technologist\" OR \"head of product design\" OR \"head of design\" OR \"product owner\" OR \"senior product manager\" OR \"lead product manager\" OR \"principal product manager\"": "2026-12-07T01:28:46Z"
   },
@@ -44888,55 +45430,36 @@
       "s": 0,
       "loc": "United Kingdom",
       "g": 1,
-      "windowH": 15.3,
-      "status": 429,
-      "blocked": true,
-      "title": "",
-      "bytes": 24633
-    },
-    {
-      "s": 300,
-      "loc": "United Kingdom",
-      "g": 1,
-      "windowH": 15.3,
-      "status": 429,
-      "blocked": true,
-      "title": "",
-      "bytes": 24633
-    },
-    {
-      "s": 688,
-      "loc": "Germany",
-      "g": 0,
-      "windowH": 15.3,
+      "windowH": 23.9,
       "status": 200,
-      "cards": 5,
-      "bytes": 129785
+      "cards": 60,
+      "bytes": 311076
     },
     {
-      "s": 776,
-      "loc": "Kuala Lumpur, Malaysia",
-      "g": 1,
-      "windowH": 15.3,
-      "status": 200,
-      "cards": 13,
-      "bytes": 157838
-    },
-    {
-      "s": 837,
+      "s": 64,
       "loc": "Singapore",
       "g": 0,
-      "windowH": 15.3,
+      "windowH": 23.7,
       "status": 429,
       "blocked": true,
       "title": "",
       "bytes": 24633
     },
     {
-      "s": 1137,
+      "s": 364,
       "loc": "Singapore",
       "g": 0,
-      "windowH": 15.3,
+      "windowH": 23.7,
+      "status": 429,
+      "blocked": true,
+      "title": "",
+      "bytes": 24633
+    },
+    {
+      "s": 732,
+      "loc": "Netherlands",
+      "g": 0,
+      "windowH": 23.9,
       "status": 429,
       "blocked": true,
       "title": "",
@@ -44944,21 +45467,6 @@
     }
   ],
   "liHistory": [
-    {
-      "at": "2026-11-01T13:51:54Z",
-      "variant": "chrome",
-      "searches": 33,
-      "done": 4,
-      "requests": 7,
-      "blocked": 3,
-      "stoppedEarly": true,
-      "rows": 28,
-      "capped": 0,
-      "stalestHours": 7.4,
-      "firstBlockRequest": 2,
-      "firstBlockSecs": 87,
-      "minutes": 20.1
-    },
     {
       "at": "2026-11-01T18:51:44Z",
       "variant": "chrome",
@@ -46743,6 +47251,21 @@
       "firstBlockRequest": 1,
       "firstBlockSecs": 0,
       "minutes": 24.0
+    },
+    {
+      "at": "2026-12-07T09:56:09Z",
+      "variant": "requests",
+      "searches": 10,
+      "done": 1,
+      "requests": 4,
+      "blocked": 3,
+      "stoppedEarly": true,
+      "rows": 60,
+      "capped": 1,
+      "stalestHours": 22.9,
+      "firstBlockRequest": 2,
+      "firstBlockSecs": 64,
+      "minutes": 12.2
     }
   ]
 }
