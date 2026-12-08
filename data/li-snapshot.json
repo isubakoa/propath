@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T00:01:17Z",
+  "generatedAt": "2026-12-08T08:54:19Z",
   "companies": {
     "google": {
       "roles": [
@@ -1027,15 +1027,15 @@
         },
         {
           "title": "Senior Manager, Operations Strategy (AI Chatbot/CS System)",
-          "location": "Singapore",
-          "url": "https://sg.indeed.com/viewjob?jk=1ddd9f11801122ed",
+          "location": "Singapore, S00, Singapore",
+          "url": "https://sg.indeed.com/viewjob?jk=bfc8681356f15947",
           "postedDate": "2026-12-07",
           "source": "indeed",
           "sources": [
             "indeed"
           ],
           "sponsorshipSignal": [],
-          "lastSeenAt": "2026-12-07"
+          "lastSeenAt": "2026-12-08"
         }
       ]
     },
@@ -3970,6 +3970,18 @@
           ],
           "sponsorshipSignal": [],
           "lastSeenAt": "2026-12-01"
+        },
+        {
+          "title": "Principal Forward Deployed Product Manager",
+          "location": "London, ENG, UK",
+          "url": "https://uk.indeed.com/viewjob?jk=72fa3f73edbb314b",
+          "postedDate": "2026-12-08",
+          "source": "indeed",
+          "sources": [
+            "indeed"
+          ],
+          "sponsorshipSignal": [],
+          "lastSeenAt": "2026-12-08"
         }
       ]
     },
@@ -7048,6 +7060,18 @@
           ],
           "sponsorshipSignal": [],
           "lastSeenAt": "2026-11-26"
+        },
+        {
+          "title": "PSS | Technical Product Owner",
+          "location": "Singapore, S00, Singapore",
+          "url": "https://sg.indeed.com/viewjob?jk=d4ce55027c1e411d",
+          "postedDate": "2026-12-08",
+          "source": "indeed",
+          "sources": [
+            "indeed"
+          ],
+          "sponsorshipSignal": [],
+          "lastSeenAt": "2026-12-08"
         }
       ]
     },
@@ -8672,10 +8696,82 @@
           "lastSeenAt": "2026-12-08"
         }
       ]
+    },
+    "apple": {
+      "roles": [
+        {
+          "title": "Head of International Strategy and Planning Manager - Apple Services, Business Development",
+          "location": "London, ENG, UK",
+          "url": "https://uk.indeed.com/viewjob?jk=eaa1426ea42cf7d1",
+          "postedDate": "2026-12-08",
+          "source": "indeed",
+          "sources": [
+            "indeed"
+          ],
+          "sponsorshipSignal": [],
+          "lastSeenAt": "2026-12-08"
+        }
+      ]
     }
   },
   "openMarket": {
     "roles": [
+      {
+        "employer": "Tech Aalto",
+        "market": "Singapore",
+        "title": "Senior Experience & Interface Designer (Design Systems & AI Tooling)",
+        "location": "Singapore",
+        "url": "https://sg.indeed.com/viewjob?jk=ed482317a1fdcaff",
+        "postedDate": "2026-12-08",
+        "source": "indeed",
+        "sources": [
+          "indeed"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-12-08"
+      },
+      {
+        "employer": "OTT CREATION MARKETING",
+        "market": "Malaysia",
+        "title": "R - UI/UX Designer (iGaming Project)",
+        "location": "Kuala Lumpur, M14, Malaysia",
+        "url": "https://malaysia.indeed.com/viewjob?jk=bb1c2a9c738517e2",
+        "postedDate": "2026-12-08",
+        "source": "indeed",
+        "sources": [
+          "indeed"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-12-08"
+      },
+      {
+        "employer": "CAA Civil Aviation Authority of Singapore",
+        "market": "Singapore",
+        "title": "Manager / Senior Manager / Assistant Director (Data Strategy)",
+        "location": "Changi Airport, S00, Singapore",
+        "url": "https://sg.indeed.com/viewjob?jk=75ac17c65fd073c7",
+        "postedDate": "2026-12-08",
+        "source": "indeed",
+        "sources": [
+          "indeed"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-12-08"
+      },
+      {
+        "employer": "Alliance Healthcare Deutschland GmbH",
+        "market": "Germany",
+        "title": "IT Product Owner (m/w/d) Cloud Backend Service",
+        "location": "Frankfurt am Main, HE, Germany",
+        "url": "https://de.indeed.com/viewjob?jk=ecdda9c359ff5338",
+        "postedDate": "2026-12-08",
+        "source": "indeed",
+        "sources": [
+          "indeed"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-12-08"
+      },
       {
         "employer": "Nederlandse Voedsel- en Warenautoriteit (NVWA)",
         "market": "Netherlands",
@@ -9734,20 +9830,6 @@
         "lastSeenAt": "2026-12-08"
       },
       {
-        "employer": "JUPUS",
-        "market": "Germany",
-        "title": "Head of Product",
-        "location": "Hamburg, HH, Germany",
-        "url": "https://de.indeed.com/viewjob?jk=29b7dca0d03a47c7",
-        "postedDate": "2026-12-07",
-        "source": "indeed",
-        "sources": [
-          "indeed"
-        ],
-        "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-08"
-      },
-      {
         "employer": "Tesla",
         "market": "Germany",
         "title": "Civil Design Lead (m/f/d) - Gigafactory Berlin-Brandenburg",
@@ -9846,6 +9928,62 @@
         "lastSeenAt": "2026-12-08"
       },
       {
+        "employer": "HOL Content Curators LLP",
+        "market": "Singapore",
+        "title": "Content Strategist",
+        "location": "Kallang, S00, Singapore",
+        "url": "https://sg.indeed.com/viewjob?jk=daa42681e30cffd8",
+        "postedDate": "2026-12-07",
+        "source": "indeed",
+        "sources": [
+          "indeed"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-12-08"
+      },
+      {
+        "employer": "TEAM",
+        "market": "United Kingdom",
+        "title": "Prototype & Product Builder",
+        "location": "London, ENG, UK",
+        "url": "https://uk.indeed.com/viewjob?jk=7a1ee3af818d40fb",
+        "postedDate": "2026-12-07",
+        "source": "indeed",
+        "sources": [
+          "indeed"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-12-08"
+      },
+      {
+        "employer": "JUPUS",
+        "market": "Germany",
+        "title": "Head of Product",
+        "location": "Germany",
+        "url": "https://de.indeed.com/viewjob?jk=b6431f000ee54f6a",
+        "postedDate": "2026-12-07",
+        "source": "indeed",
+        "sources": [
+          "indeed"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-12-08"
+      },
+      {
+        "employer": "Esync software services Sdn Bhd",
+        "market": "Malaysia",
+        "title": "Product Owner",
+        "location": "Bangsar, M14, Malaysia",
+        "url": "https://malaysia.indeed.com/viewjob?jk=311d79b08a939616",
+        "postedDate": "2026-12-07",
+        "source": "indeed",
+        "sources": [
+          "indeed"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-12-08"
+      },
+      {
         "employer": "Niantic Spatial, Inc.",
         "market": "United Kingdom",
         "title": "Senior Director of Product Management, Models and Data",
@@ -9911,20 +10049,6 @@
         "source": "li",
         "sources": [
           "li"
-        ],
-        "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-07"
-      },
-      {
-        "employer": "HOL Content Curators LLP",
-        "market": "Singapore",
-        "title": "Content Strategist",
-        "location": "Kallang, S00, Singapore",
-        "url": "https://sg.indeed.com/viewjob?jk=daa42681e30cffd8",
-        "postedDate": "2026-12-07",
-        "source": "indeed",
-        "sources": [
-          "indeed"
         ],
         "sponsorshipSignal": [],
         "lastSeenAt": "2026-12-07"
@@ -12899,20 +13023,6 @@
         "source": "li",
         "sources": [
           "li",
-          "indeed"
-        ],
-        "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-05"
-      },
-      {
-        "employer": "Tech Aalto Pte ltd",
-        "market": "Singapore",
-        "title": "Senior Experience & Interface Designer (Design Systems & AI Tooling)",
-        "location": "Singapore",
-        "url": "https://sg.indeed.com/viewjob?jk=a11cce89f3dfc8a5",
-        "postedDate": "2026-12-04",
-        "source": "indeed",
-        "sources": [
           "indeed"
         ],
         "sponsorshipSignal": [],
@@ -18004,20 +18114,6 @@
         "title": "Strategy Consultant \u2013 Collections & Recovery (Financial Services)",
         "location": "Bangsar South, M14, Malaysia",
         "url": "https://malaysia.indeed.com/viewjob?jk=bda94d1e4e5b6330",
-        "postedDate": "2026-12-02",
-        "source": "indeed",
-        "sources": [
-          "indeed"
-        ],
-        "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-03"
-      },
-      {
-        "employer": "OTT CREATION MARKETING",
-        "market": "Malaysia",
-        "title": "R - UI/UX Designer (iGaming Project)",
-        "location": "Kuala Lumpur, M14, Malaysia",
-        "url": "https://malaysia.indeed.com/viewjob?jk=5d9a030d4dc7049a",
         "postedDate": "2026-12-02",
         "source": "indeed",
         "sources": [
@@ -45223,35 +45319,36 @@
       "Lead Product Manager",
       "Principal Product Manager"
     ],
-    "runEveryHours": 8.0,
+    "runEveryHours": 8.2,
     "liEveryHours": 8,
     "sourceHealth": {
-      "checkedAt": "2026-12-07T23:43:55Z",
+      "checkedAt": "2026-12-08T08:39:09Z",
       "li": {
         "variant": "chrome",
         "searches": 10,
-        "done": 2,
-        "requests": 5,
+        "done": 0,
+        "requests": 3,
         "blocked": 3,
         "stoppedEarly": true,
-        "rows": 79,
-        "capped": 1,
-        "stalestHours": 36.8,
+        "rows": 0,
+        "capped": 0,
+        "stalestHours": 45.6,
         "firstBlockRequest": 1,
         "firstBlockSecs": 0,
-        "minutes": 17.4
+        "minutes": 11.0
       },
       "indeed": {
         "searches": 110,
         "failed": 0,
-        "rows": 1128,
+        "rows": 1279,
         "resultsCap": 50,
         "hoursOld": 36,
-        "capped": 11,
+        "capped": 13,
         "cappedByMarket": {
           "Singapore": 4,
           "United Kingdom": 6,
-          "Germany": 1
+          "Germany": 2,
+          "Malaysia": 1
         }
       }
     }
@@ -45273,7 +45370,7 @@
       "s": 0,
       "loc": "Singapore",
       "g": 0,
-      "windowH": 37.5,
+      "windowH": 46.4,
       "status": 429,
       "blocked": true,
       "title": "",
@@ -45283,57 +45380,24 @@
       "s": 300,
       "loc": "Singapore",
       "g": 0,
-      "windowH": 37.5,
+      "windowH": 46.4,
       "status": 429,
       "blocked": true,
       "title": "",
       "bytes": 24633
     },
     {
-      "s": 671,
-      "loc": "Netherlands",
-      "g": 0,
-      "windowH": 37.7,
-      "status": 200,
-      "cards": 19,
-      "bytes": 164958
-    },
-    {
-      "s": 741,
-      "loc": "United Kingdom",
-      "g": 0,
-      "windowH": 37.7,
+      "s": 661,
+      "loc": "Germany",
+      "g": 1,
+      "windowH": 46.5,
       "status": 429,
       "blocked": true,
       "title": "",
       "bytes": 24633
-    },
-    {
-      "s": 1041,
-      "loc": "United Kingdom",
-      "g": 0,
-      "windowH": 37.7,
-      "status": 200,
-      "cards": 60,
-      "bytes": 300885
     }
   ],
   "liHistory": [
-    {
-      "at": "2026-11-01T22:42:41Z",
-      "variant": "chrome",
-      "searches": 33,
-      "done": 4,
-      "requests": 7,
-      "blocked": 3,
-      "stoppedEarly": true,
-      "rows": 30,
-      "capped": 0,
-      "stalestHours": 16.2,
-      "firstBlockRequest": 2,
-      "firstBlockSecs": 71,
-      "minutes": 19.6
-    },
     {
       "at": "2026-11-02T01:54:06Z",
       "variant": "chrome",
@@ -47118,6 +47182,21 @@
       "firstBlockRequest": 1,
       "firstBlockSecs": 0,
       "minutes": 17.4
+    },
+    {
+      "at": "2026-12-08T08:39:09Z",
+      "variant": "chrome",
+      "searches": 10,
+      "done": 0,
+      "requests": 3,
+      "blocked": 3,
+      "stoppedEarly": true,
+      "rows": 0,
+      "capped": 0,
+      "stalestHours": 45.6,
+      "firstBlockRequest": 1,
+      "firstBlockSecs": 0,
+      "minutes": 11.0
     }
   ]
 }
