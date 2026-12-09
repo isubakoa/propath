@@ -400,10 +400,10 @@ def run():
 
     print("-- open-market: CANONICAL_MARKETS derivation (2026-09-23, sanity; "
           "LOCATIONS trimmed 25 -> 15 on 2026-09-24, 15 -> 11 on 2026-10-27; Japan 16-24 Nov; + Finland, not searched, 2026-11-24; "
-          "+ Estonia, Austria, Denmark, Sweden, not searched, 2026-11-26; New Zealand -> Canada, Ireland not searched, 2026-11-30; open market cut to the 5 priority markets, 2026-12-01) --")
+          "+ Estonia, Austria, Denmark, Sweden, not searched, 2026-11-26; New Zealand -> Canada, Ireland not searched, 2026-11-30; open market cut to the 5 priority markets, 2026-12-01; + France, Spain, Portugal, Switzerland, Cyprus, Latvia, Hungary, Bulgaria, not searched, 2026-12-10) --")
     canonical_checks = [
-        ("22 canonical markets: 5 open market, 13 talent hubs only, 4 recognised only (2026-12-01)",
-         len(CANONICAL_MARKETS) == 22),
+        ("30 canonical markets: 5 open market, 21 accepted but not searched, 4 recognised only (2026-12-10)",
+         len(CANONICAL_MARKETS) == 30),
         ("open market = the 5 priority markets in search order (2026-12-01; order SG, NL, UK, DE, MY 2026-12-02)",
          SEARCHED_MARKETS == ["Singapore", "Netherlands", "United Kingdom", "Germany", "Malaysia"]),
         ("Australia, Canada and Ireland are talent-hub markets, not open market (2026-12-01)",
@@ -418,8 +418,8 @@ def run():
          CANONICAL_MARKETS.count("United Arab Emirates") == 1),
         ("Taiwan absent — cut in the 2026-09-24 location trim",
          "Taiwan" not in CANONICAL_MARKETS),
-        ("France absent — cut in the 2026-09-24 location trim",
-         "France" not in CANONICAL_MARKETS),
+        ("France back as accepted, not searched (2026-12-10, fintech list)",
+         "France" in CANONICAL_MARKETS and "France" not in SEARCHED_MARKETS),
     ]
     for label, ok in canonical_checks:
         failures += 0 if ok else 1

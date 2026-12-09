@@ -359,14 +359,18 @@ check("missing search answer reported", health["error"], "'product manager' page
 print("-- registry, switches, markets --")
 check("22 hubs", len(HUB_IDS), 22)
 check("every hub's country is a market", all(h["country"] in CANONICAL_MARKETS for h in HUBS), True)
-HUB_ONLY = ("Finland", "Estonia", "Austria", "Denmark", "Sweden", "Norway", "Belgium", "Luxembourg", "Lithuania", "Malta")
+HUB_ONLY = ("Finland", "Estonia", "Austria", "Denmark", "Sweden", "Norway", "Belgium", "Luxembourg", "Lithuania", "Malta",
+            "France", "Spain", "Portugal", "Switzerland", "Cyprus", "Latvia", "Hungary", "Bulgaria")
 check("hub-only countries aren't searched", [c for c in HUB_ONLY if c in SEARCHED_MARKETS], [])
 check("hub-only countries are accepted", [c for c in HUB_ONLY if c not in CANONICAL_MARKETS], [])
 check("hubs rank after LI/Indeed", all(SOURCE_PRECEDENCE[h] > SOURCE_PRECEDENCE["indeed"] for h in HUB_IDS), True)
 for raw, want in [("Tallinn, Estonia", "Estonia"), ("Linz, Austria", "Austria"), ("Gentofte, Denmark", "Denmark"),
                   ("Lund, Sweden", "Sweden"), ("Melbourne, Australia", "Australia"), ("Oslo", "Norway"),
                   ("Antwerpen, Belgium", "Belgium"), ("Kaunas, Lithuania", "Lithuania"), ("Tas-Sliema, Malta", "Malta"),
-                  ("Luxembourg", "Luxembourg"), ("Buenos Aires, Argentina", None), ("Bergen op Zoom", None)]:
+                  ("Luxembourg", "Luxembourg"), ("Paris, Île-de-France, France", "France"), ("Madrid", "Spain"),
+                  ("Lisboa, PT", "Portugal"), ("Zürich, Schweiz", "Switzerland"), ("Limassol", "Cyprus"),
+                  ("Riga, Latvia", "Latvia"), ("Budapest", "Hungary"), ("Sofia, BG", "Bulgaria"),
+                  ("San Francisco, CA", None), ("Buenos Aires, Argentina", None), ("Bergen op Zoom", None)]:
     check(f"market {raw}", market_for_location(raw), want)
 
 calls = []

@@ -82,12 +82,16 @@ def sponsorship_signal(description):
 
 SEARCHED_MARKETS = ["Singapore", "Netherlands", "United Kingdom", "Germany", "Malaysia"]
 EXTRA_MARKETS = ["Australia", "Canada", "Ireland", "Finland", "Estonia", "Austria", "Denmark", "Sweden", "Norway",
-                 "Belgium", "Luxembourg", "Lithuania", "Malta"]
+                 "Belgium", "Luxembourg", "Lithuania", "Malta", "France", "Spain", "Portugal", "Switzerland",
+                 "Cyprus", "Latvia", "Hungary", "Bulgaria"]
 OTHER_MARKETS = ["Hong Kong", "Italy", "United Arab Emirates", "New Zealand"]
 CANONICAL_MARKETS = SEARCHED_MARKETS + EXTRA_MARKETS + OTHER_MARKETS
 
 MARKET_ALIASES = {
     "United Arab Emirates": ["uae"],
+    "Spain": ["españa"],
+    "Switzerland": ["schweiz", "suisse", "svizzera"],
+    "Hungary": ["magyarország"],
 }
 
 ISO_CODE_TO_MARKET = {
@@ -97,7 +101,8 @@ ISO_CODE_TO_MARKET = {
     "uk": "United Kingdom", "ie": "Ireland", "my": "Malaysia",
     "ae": "United Arab Emirates", "ee": "Estonia", "at": "Austria", "dk": "Denmark",
     "se": "Sweden", "no": "Norway", "be": "Belgium", "lu": "Luxembourg", "lt": "Lithuania",
-    "mt": "Malta",
+    "mt": "Malta", "fr": "France", "es": "Spain", "pt": "Portugal", "ch": "Switzerland", "cy": "Cyprus",
+    "lv": "Latvia", "hu": "Hungary", "bg": "Bulgaria",
 }
 
 CITY_ALIASES = {
@@ -137,6 +142,15 @@ CITY_ALIASES = {
     "vilnius": "Lithuania", "kaunas": "Lithuania", "klaipėda": "Lithuania", "klaipeda": "Lithuania",
     "valletta": "Malta", "sliema": "Malta", "st julian": "Malta", "san giljan": "Malta", "gzira": "Malta",
     "birkirkara": "Malta",
+    "paris": "France", "lyon": "France", "toulouse": "France", "nantes": "France", "lille": "France",
+    "bordeaux": "France", "marseille": "France",
+    "madrid": "Spain", "barcelona": "Spain", "málaga": "Spain", "malaga": "Spain", "sevilla": "Spain",
+    "seville": "Spain", "bilbao": "Spain",
+    "lisbon": "Portugal", "lisboa": "Portugal", "braga": "Portugal", "coimbra": "Portugal",
+    "zurich": "Switzerland", "zürich": "Switzerland", "geneva": "Switzerland", "genève": "Switzerland",
+    "basel": "Switzerland", "lausanne": "Switzerland",
+    "limassol": "Cyprus", "nicosia": "Cyprus", "larnaca": "Cyprus", "paphos": "Cyprus",
+    "riga": "Latvia", "budapest": "Hungary", "sofia": "Bulgaria", "plovdiv": "Bulgaria",
     "munich": "Germany", "hamburg": "Germany", "stuttgart": "Germany",
     "nuremberg": "Germany",
     "milan": "Italy", "padova": "Italy", "padua": "Italy", "vicenza": "Italy",
