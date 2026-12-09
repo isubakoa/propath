@@ -1,22 +1,122 @@
+import json
+import os
 import re
+import sys
 
-ALWAYS_ALLOW = re.compile(
-    r"(ux engineer|ui engineer|design engineer|design technologist|"
-    r"creative technologist|product marketing)",
-    re.IGNORECASE,
-)
-POSITIVE = re.compile(
-    r"(design|\bux\b|\bui\b|user experience|\bproduct\b|strategist|strategy|"
-    r"(user|customer|product) research|research (lead|manager|strategist))",
-    re.IGNORECASE,
-)
-NEGATIVE = re.compile(
-    r"(engineer|developer|dev\b|qa\b|quality assurance|sales|marketing|legal|"
-    r"counsel|finance|accounting|account manager|recruit|talent acquisition|"
-    r"\bhr\b|human resources|data scientist|analyst|logistics|warehouse|"
-    r"driver|technician)",
-    re.IGNORECASE,
-)
+ROLE_DEFAULTS_PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "data", "roles.json")
+ROLE_STOP_WORDS = {"senior", "sr", "lead", "principal", "staff", "head", "of", "associate", "director", "chief", "vp",
+                   "global", "group", "junior", "mid", "the", "and", "for", "i", "ii", "iii", "iv"}
+GUARD_WORDS = [re.compile(p) for p in (
+    r"engineer", r"developer", r"\bdev\b", r"\bqa\b", r"quality assurance", r"sales", r"marketing", r"legal",
+    r"counsel", r"finance", r"accounting", r"account manager", r"recruit", r"talent acquisition", r"\bhr\b",
+    r"human resources", r"data scientist", r"analyst", r"logistics", r"warehouse", r"driver", r"technician",
+)]
+_WORD_SPLIT_RE = re.compile(r"[^a-z0-9à-ÿ]+")
+
+
+def _stem(word):
+    if len(word) > 4:
+        for suffix in ("ers", "er", "ing", "s"):
+            if word.endswith(suffix) and len(word) - len(suffix) >= 3:
+                return word[:-len(suffix)]
+    return word
+
+
+_UX_RE = re.compile(r"user[\s-]+experience")
+
+
+def _words(text):
+    return [w for w in _WORD_SPLIT_RE.split(_UX_RE.sub("ux", (text or "").lower())) if w]
+
+
+def role_chip(title):
+    words = _words(title)
+    core = [_stem(w) for w in words if w not in ROLE_STOP_WORDS] or [_stem(w) for w in words]
+    return {"title": title, "text": (title or "").lower(), "core": core,
+            "plain": len(core) == len(words)}
+
+
+def _valid_settings(data):
+    groups = data.get("groups") if isinstance(data, dict) else None
+    if not isinstance(groups, list) or not groups:
+        return None
+    out = []
+    for g in groups:
+        if not isinstance(g, dict) or not isinstance(g.get("titles"), list):
+            return None
+        out.append({"id": str(g.get("id") or ""), "name": str(g.get("name") or ""), "on": bool(g.get("on")),
+                    "titles": [str(t).strip() for t in g["titles"] if str(t).strip()]})
+    return {"groups": out}
+
+
+def _read_settings(path):
+    try:
+        with open(path, encoding="utf-8") as f:
+            return _valid_settings(json.load(f))
+    except (OSError, ValueError):
+        return None
+
+
+def role_settings_path():
+    explicit = os.environ.get("PP_ROLES_FILE")
+    if explicit:
+        return explicit
+    data_dir = os.environ.get("PP_DATA_DIR")
+    if data_dir and os.path.exists(os.path.join(data_dir, "role-settings.json")):
+        return os.path.join(data_dir, "role-settings.json")
+    return ROLE_DEFAULTS_PATH
+
+
+def load_role_settings():
+    path = role_settings_path()
+    settings = _read_settings(path)
+    if settings is None and path != ROLE_DEFAULTS_PATH:
+        print(f"[roles] {path} unreadable; using the defaults in data/roles.json", file=sys.stderr)
+        settings = _read_settings(ROLE_DEFAULTS_PATH)
+    if settings is None:
+        raise SystemExit("[roles] data/roles.json is missing or malformed")
+    return settings
+
+
+ROLE_SETTINGS = load_role_settings()
+ACTIVE_CHIPS = []
+
+
+def use_role_settings(settings):
+    global ROLE_SETTINGS, ACTIVE_CHIPS
+    ROLE_SETTINGS = settings
+    ACTIVE_CHIPS = [role_chip(t) for g in settings["groups"] if g["on"] for t in g["titles"]]
+
+
+use_role_settings(ROLE_SETTINGS)
+
+
+def use_default_role_settings():
+    use_role_settings(_read_settings(ROLE_DEFAULTS_PATH))
+
+
+def active_role_groups():
+    return [g["titles"] for g in ROLE_SETTINGS["groups"] if g["on"] and g["titles"]]
+
+
+def active_search_terms():
+    return [t for titles in active_role_groups() for t in titles]
+
+
+def _chip_matches(chip, title_stems, title_text):
+    if not all(stem in title_stems for stem in chip["core"]):
+        return False
+    return not any(g.search(title_text) and not g.search(chip["text"]) for g in GUARD_WORDS)
+
+
+def matching_chip(title):
+    text = (title or "").lower()
+    stems = {_stem(w) for w in _words(text)}
+    for chip in ACTIVE_CHIPS:
+        if _chip_matches(chip, stems, text):
+            return chip
+    return None
+
 
 NEGATIVE_TITLE_TERMS = [
     (re.compile(r"\bjunior\b", re.IGNORECASE), "junior"),
@@ -97,11 +197,12 @@ def is_role_relevant(title):
     t = title or ""
     if match_negative_filters(t):
         return False
-    if is_plain_product_manager(t):
+    chip = matching_chip(t)
+    if chip is None:
         return False
-    if ALWAYS_ALLOW.search(t):
-        return True
-    return bool(POSITIVE.search(t)) and not NEGATIVE.search(t)
+    if is_plain_product_manager(t) and not any(c["plain"] and c["core"] == ["product", "manag"] for c in ACTIVE_CHIPS):
+        return False
+    return True
 
 
 def fit_tier(title):

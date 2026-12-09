@@ -1,5 +1,5 @@
 import { chromium } from "playwright";
-import { mkdirSync, readFileSync, renameSync, writeFileSync } from "fs";
+import { existsSync, mkdirSync, readFileSync, renameSync, writeFileSync } from "fs";
 import { fileURLToPath } from "url";
 import { dirname, join } from "path";
 
@@ -9,13 +9,60 @@ const DATA_DIR = process.env.PP_DATA_DIR || join(__dirname, "..", "data");
 const SNAPSHOT_PATH = join(DATA_DIR, "js-snapshot.json");
 const DEBUG_DIR = join(__dirname, "debug");
 
-const ALWAYS_ALLOW = /(ux engineer|ui engineer|design engineer|design technologist|creative technologist|product marketing|marketing manager)/i;
-const POSITIVE = /(design|\bux\b|\bui\b|user experience|\bproduct\b|strategist|strategy|(user|customer|product) research|research (lead|manager|strategist))/i;
-const NEGATIVE = /(engineer|developer|dev\b|qa\b|quality assurance|sales|marketing|legal|counsel|finance|accounting|account manager|recruit|talent acquisition|\bhr\b|human resources|data scientist|analyst|logistics|warehouse|driver|technician)/i;
+const ROLE_DEFAULTS_PATH = join(__dirname, "..", "data", "roles.json");
+const ROLE_STOP_WORDS = new Set(["senior", "sr", "lead", "principal", "staff", "head", "of", "associate", "director", "chief", "vp",
+  "global", "group", "junior", "mid", "the", "and", "for", "i", "ii", "iii", "iv"]);
+const GUARD_WORDS = [/engineer/, /developer/, /\bdev\b/, /\bqa\b/, /quality assurance/, /sales/, /marketing/, /legal/, /counsel/,
+  /finance/, /accounting/, /account manager/, /recruit/, /talent acquisition/, /\bhr\b/, /human resources/, /data scientist/,
+  /analyst/, /logistics/, /warehouse/, /driver/, /technician/];
+const NEGATIVE_TITLE_TERMS = [/\bjunior\b/i, /\bintern(ship)?\b/i, /\bgraduate\b/i, /\btrainee\b/i, /\bapprentice\b/i, /\bcatering\b/i,
+  /\b(legal|counsel)\b/i, /\bcompliance\b/i, /temp(orary)?\s*contract/i, /\bprocurement\b/i, /\blogistics\b/i, /\bwarehouse\b/i,
+  /\bfacilities\b/i, /cabin\s*crew/i, /\bonboard\b/i];
+
+function stem(word) {
+  if (word.length > 4) {
+    for (const suffix of ["ers", "er", "ing", "s"]) {
+      if (word.endsWith(suffix) && word.length - suffix.length >= 3) return word.slice(0, -suffix.length);
+    }
+  }
+  return word;
+}
+function words(text) {
+  return (text || "").toLowerCase().replace(/user[\s-]+experience/g, "ux").split(/[^a-z0-9à-ÿ]+/).filter(Boolean);
+}
+function roleChip(title) {
+  const w = words(title);
+  const kept = w.filter((x) => !ROLE_STOP_WORDS.has(x)).map(stem);
+  const core = kept.length ? kept : w.map(stem);
+  return { text: (title || "").toLowerCase(), core, plain: core.length === w.length };
+}
+function readRoleSettings(path) {
+  try {
+    const data = JSON.parse(readFileSync(path, "utf8"));
+    if (!data || !Array.isArray(data.groups) || !data.groups.length || !data.groups.every((g) => g && Array.isArray(g.titles))) return null;
+    return data;
+  } catch {
+    return null;
+  }
+}
+function loadRoleChips() {
+  const userFile = join(DATA_DIR, "role-settings.json");
+  const path = process.env.PP_ROLES_FILE || (process.env.PP_DATA_DIR && existsSync(userFile) ? userFile : ROLE_DEFAULTS_PATH);
+  const settings = readRoleSettings(path) || readRoleSettings(ROLE_DEFAULTS_PATH);
+  if (!settings) throw new Error("data/roles.json is missing or malformed");
+  return settings.groups.filter((g) => g.on).flatMap((g) => g.titles.map((t) => String(t).trim()).filter(Boolean)).map(roleChip);
+}
+const ROLE_CHIPS = loadRoleChips();
+
 function isRoleRelevant(title) {
-  const t = title || "";
-  if (ALWAYS_ALLOW.test(t)) return true;
-  return POSITIVE.test(t) && !NEGATIVE.test(t);
+  const t = (title || "").toLowerCase();
+  if (NEGATIVE_TITLE_TERMS.some((re) => re.test(t))) return false;
+  if (/\bassociate\b/.test(t) && !/\b(avp|vp|vice[\s-]?president|director)\b/.test(t)) return false;
+  const stems = new Set(words(t).map(stem));
+  const chip = ROLE_CHIPS.find((c) => c.core.every((x) => stems.has(x)) && !GUARD_WORDS.some((g) => g.test(t) && !g.test(c.text)));
+  if (!chip) return false;
+  const plainPm = /product manager/.test(t) && !/(senior|\bsr\b|\bsr\.|\blead\b|principal|staff|\bgroup\b|head of|director|\bvp\b|vice president|chief|\bavp\b)/.test(t);
+  return !plainPm || ROLE_CHIPS.some((c) => c.plain && c.core.join(" ") === "product manag");
 }
 
 const COMPANIES = [

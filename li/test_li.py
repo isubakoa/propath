@@ -1,6 +1,9 @@
 import logging
 import sys
 
+import match
+
+match.use_default_role_settings()
 import li_guest as lg
 import scrape
 

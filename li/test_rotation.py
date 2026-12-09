@@ -1,5 +1,8 @@
 from datetime import datetime, timedelta, timezone
 
+import match
+
+match.use_default_role_settings()
 from match import normalize_employer_name, role_identity
 from roles import EXPIRY_DAYS, merge_and_prune
 from roles import SEARCHED_MARKETS

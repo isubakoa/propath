@@ -12,7 +12,7 @@ from datetime import datetime, timezone
 
 from companies import COMPANIES, ALIASES
 from match import build_index
-from roles import SEARCH_TERMS, SEARCHED_MARKETS, build_fresh_roles, load_snapshot, merge_and_prune, result_urls, write_snapshot
+from roles import ROLE_GROUPS, SEARCH_TERMS, SEARCHED_MARKETS, build_fresh_roles, load_snapshot, merge_and_prune, result_urls, write_snapshot
 
 DATA_DIR = os.environ.get("PP_DATA_DIR") or os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "data")
 OUTPUT_PATH = os.path.normpath(os.path.join(DATA_DIR, "li-snapshot.json"))
@@ -103,11 +103,14 @@ def observed_run_gap_hours(history):
     return gaps[mid] if len(gaps) % 2 else (gaps[mid - 1] + gaps[mid]) / 2
 
 
-def li_searches():
+def li_keyword_groups():
     from li_guest import keyword_groups
 
-    groups = keyword_groups(SEARCH_TERMS)
-    return [(loc, kw) for kw in groups for loc in LOCATIONS]
+    return [kw for titles in ROLE_GROUPS for kw in keyword_groups(titles)]
+
+
+def li_searches():
+    return [(loc, kw) for kw in li_keyword_groups() for loc in LOCATIONS]
 
 
 def li_key(location, keywords):
@@ -319,11 +322,9 @@ def trickle_round_hours():
 
 
 def trickle_settings():
-    from li_guest import keyword_groups
-
     return {"paceMinutes": list(TRICKLE_PACE_MINUTES), "pauseMinutes": TRICKLE_PAUSE_MINUTES,
             "searches": len(li_searches()), "roundHours": trickle_round_hours(), "resetHours": TRICKLE_RESET_HOURS, "resetAtMidnight": True,
-            "order": list(LOCATIONS), "groups": [[p.strip('"') for p in g.split(" OR ")] for g in keyword_groups(SEARCH_TERMS)]}
+            "order": list(LOCATIONS), "groups": [[p.strip('"') for p in g.split(" OR ")] for g in li_keyword_groups()]}
 
 
 def run_indeed_all(every_hours, debug=False, scrape=None):

@@ -2,9 +2,12 @@ from datetime import datetime, timedelta, timezone
 
 from companies import COMPANIES, ALIASES
 from match import (
+    use_role_settings,
     build_index,
     match_company,
     is_role_relevant,
+    ROLE_DEFAULTS_PATH,
+    _read_settings,
     fit_tier,
     find_collisions,
     match_negative_filters,
@@ -24,6 +27,7 @@ from roles import (
     SPONSORSHIP_KEYWORDS,
 )
 
+use_role_settings(_read_settings(ROLE_DEFAULTS_PATH))
 INDEX = build_index(COMPANIES, ALIASES)
 
 FRESH_ROLES_CASES = [
@@ -97,29 +101,49 @@ KNOWN_COLLISIONS = {
 }
 
 TITLE_CASES = [
+    ("Head of User Experience", True, "target"),
+    ("User Experience Lead", True, "target"),
+    ("Senior UX Engineer", False, "below"),
     ("Product Manager", False, "below"),
     ("Digital Product Manager, Payments", False, "below"),
-    ("Senior Product Manager", True, "below"),
-    ("Sr. Product Manager", True, "below"),
-    ("Lead Product Manager, Payments", True, "below"),
-    ("Group Product Manager", True, "below"),
-    ("Product Owner", True, "below"),
-    ("Head of Product", True, "below"),
+    ("Senior Product Manager", False, "below"),
+    ("Product Owner", False, "below"),
     ("Director, Product Design", True, "target"),
     ("Head of UX Research", True, "target"),
     ("Senior Product Designer", True, "below"),
+    ("Product Designer III", True, "below"),
+    ("Lead Designer, Product", True, "below"),
     ("Software Engineer", False, "stretch"),
-    ("Design Engineer", True, "stretch"),
+    ("Design Engineer", False, "stretch"),
+    ("UX Engineer", False, "below"),
     ("VP, Design Strategy", True, "below"),
-    ("Product Marketing Manager", True, "below"),
+    ("Product Marketing Manager", False, "below"),
     ("Sales Manager", False, "stretch"),
     ("Data Scientist, Product Analytics", False, "below"),
     ("Growth Marketing Manager, Credit Products", False, "below"),
     ("Junior Product Designer", False, "excluded"),
     ("Associate Product Designer", False, "excluded"),
     ("Associate Director, Product Design", True, "target"),
-    ("Associate/AVP, Product Experience", True, "below"),
+    ("Creative Technologist", True, "below"),
     ("BA Cityflyer Catering & Onboard Product Lead", False, "excluded"),
+]
+
+PRODUCT_ON_CASES = [
+    ("Product Manager", False),
+    ("Senior Product Manager", True),
+    ("Sr. Product Manager", True),
+    ("Lead Product Manager, Payments", True),
+    ("Group Product Manager", True),
+    ("Product Owner", True),
+    ("Senior Product Designer", True),
+    ("Product Marketing Manager", False),
+]
+
+CHIP_CASES = [
+    ({"groups": [{"id": "x", "name": "X", "on": True, "titles": ["Design Engineer"]}]}, "Design Engineer", True),
+    ({"groups": [{"id": "x", "name": "X", "on": True, "titles": ["Design Engineer"]}]}, "Software Engineer", False),
+    ({"groups": [{"id": "x", "name": "X", "on": True, "titles": ["Product Manager"]}]}, "Product Manager", True),
+    ({"groups": [{"id": "x", "name": "X", "on": False, "titles": ["Senior Product Designer"]}]}, "Senior Product Designer", False),
 ]
 
 
@@ -140,6 +164,21 @@ def run():
         failures += 0 if ok else 1
         print(f"  {'OK ' if ok else 'FAIL'}  {title!r:35s} relevant={relevant!s:5s} tier={tier:6s} "
               f"(expected relevant={expected_relevant!s:5s} tier={expected_tier})")
+
+    defaults = _read_settings(ROLE_DEFAULTS_PATH)
+    print("-- product group switched on --")
+    use_role_settings({"groups": [dict(g, on=True) for g in defaults["groups"]]})
+    for title, expected in PRODUCT_ON_CASES:
+        got = is_role_relevant(title)
+        failures += 0 if got == expected else 1
+        print(f"  {'OK ' if got == expected else 'FAIL'}  {title!r:35s} relevant={got} (expected {expected})")
+    print("-- custom chips --")
+    for settings, title, expected in CHIP_CASES:
+        use_role_settings(settings)
+        got = is_role_relevant(title)
+        failures += 0 if got == expected else 1
+        print(f"  {'OK ' if got == expected else 'FAIL'}  {title!r:35s} relevant={got} (expected {expected})")
+    use_role_settings(defaults)
 
     print("-- match_negative_filters (1.2/1.3 hard exclusion, direct) --")
     NEGATIVE_FILTER_CASES = [

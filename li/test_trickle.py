@@ -8,6 +8,9 @@ TMP = tempfile.mkdtemp()
 shutil.copy(Path(__file__).resolve().parent.parent / "data" / "companies.json", TMP)
 os.environ["PP_DATA_DIR"] = TMP
 
+import match
+
+match.use_default_role_settings()
 import li_guest
 import scrape
 from scrape import LOCATIONS, SEARCH_TERMS, li_key, li_searches, run_indeed_all, run_li_trickle_step
@@ -87,7 +90,7 @@ check("trickle health written", snap()["openMarket"]["sourceHealth"]["li"]["mode
 check("trickle settings written", snap()["openMarket"]["liTrickle"]["searches"], len(searches))
 check("settings carry the order and the title groups", (snap()["openMarket"]["liTrickle"]["order"], snap()["openMarket"]["liTrickle"]["groups"][0][0],
       snap()["openMarket"]["liTrickle"]["groups"][-1][-1], snap()["openMarket"]["liTrickle"]["resetHours"]),
-      (LOCATIONS, "senior product designer", "principal product manager", 3))
+      (LOCATIONS, "senior product designer", scrape.li_keyword_groups()[-1].split(" OR ")[-1].strip('"'), 3))
 check("settings say the order restarts at midnight", snap()["openMarket"]["liTrickle"]["resetAtMidnight"], True)
 check("roles merged into the open market", len(snap()["openMarket"]["roles"]) > 0, True)
 first = state()["log"][0]

@@ -7,6 +7,7 @@ on:
     paths:
       - "hb/**"
       - "li/roles.py"
+      - "data/roles.json"
       - "li/match.py"
       - "li/companies.py"
       - "data/companies.json"
@@ -80,6 +81,20 @@ jobs:
       - name: Run offline Talent Hubs tests
         if: steps.gate.outputs.should_run == 'true'
         run: python test_talent_hubs.py
+
+      - name: Use the role titles saved in ProPath
+        if: steps.gate.outputs.should_run == 'true'
+        working-directory: .
+        run: |
+          set -uo pipefail
+          OUT="$RUNNER_TEMP/role-settings.json"
+          if curl -sS -m 10 -A "ProPath-Scraper/1.0 (+GitHub Actions)" "https://isubakoa.com/propath/roles.php" \
+            | jq -e '.roles | select((.groups | type) == "array" and (.groups | length) > 0)' > "$OUT" 2>/dev/null; then
+            echo "PP_ROLES_FILE=$OUT" >> "$GITHUB_ENV"
+            echo "Using the role titles saved in ProPath Settings."
+          else
+            echo "ProPath not reachable — using data/roles.json."
+          fi
 
       - name: Run scraper
         if: steps.gate.outputs.should_run == 'true'

@@ -6,6 +6,9 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 sys.path.insert(0, os.path.join(HERE, "..", "li"))
 
+import match
+
+match.use_default_role_settings()
 import arbetsformedlingen
 import brainport
 import browser
@@ -730,10 +733,10 @@ dup_rows = [
     ("welcometonl", row("https://emp.test/a", "Mendix", "Product Designer (m/f/d)", "Rotterdam")),
     ("southholland", row("https://careers.mendix.test/a", "Mendix B.V.", "Product Designer", "Rotterdam, Netherlands")),
     ("brainport", row("https://careers.mendix.test/b", "Mendix", "Product Designer - all genders", "Eindhoven, Netherlands")),
-    ("arbetsformedlingen", row("https://af.test/1", "Spotify AB", "Senior Product Manager", "Stockholm, Sweden")),
-    ("indeed", row("https://indeed.test/1", "Spotify", "Senior Product Manager", "Stockholm")),
-    ("talentberlin", row("https://tb.test/1", "SATO Europe GmbH", "Senior Product Manager (m/w/d)", "Berlin, Germany")),
-    ("makeitinmunich", row("https://mm.test/1", "SATO Europe", "Senior Product Manager", "Munich, Germany")),
+    ("arbetsformedlingen", row("https://af.test/1", "Spotify AB", "Senior Design Lead", "Stockholm, Sweden")),
+    ("indeed", row("https://indeed.test/1", "Spotify", "Senior Design Lead", "Stockholm")),
+    ("talentberlin", row("https://tb.test/1", "SATO Europe GmbH", "Senior UX Lead (m/w/d)", "Berlin, Germany")),
+    ("makeitinmunich", row("https://mm.test/1", "SATO Europe", "Senior UX Lead", "Munich, Germany")),
     ("hirehelsinki", row("https://fi.test/1", "Nomentia", "Senior UX Designer", "Espoo, Finland")),
     ("workinfinland", row("https://fi.test/1", "Nomentia", "Senior UX Designer", "Espoo, Finland")),
     ("jobsplus", row("https://jp.test/1", jobsplus.COMPANY_HIDDEN, "Senior Product Designer", "Sliema, Malta")),
@@ -754,7 +757,7 @@ check("Bolt: LI + Work in Estonia -> one role, LI's link", (len(bolt), bolt[0]["
 mendix = [r for _, r in everything if r["title"].startswith("Product Designer")]
 check("Mendix on 3 Dutch hubs, 3 spellings, 2 cities -> one role", (len(mendix), sorted(mendix[0]["sources"]) if mendix else None),
       (1, ["brainport", "southholland", "welcometonl"]))
-spotify = [r for _, r in everything if r["title"] == "Senior Product Manager" and "Sweden" in (r.get("market") or "Sweden")
+spotify = [r for _, r in everything if r["title"] == "Senior Design Lead" and "Sweden" in (r.get("market") or "Sweden")
            and "Stockholm" in r["location"]]
 check("Spotify: Indeed + Arbetsförmedlingen -> one role, Indeed's link", (len(spotify), spotify[0]["url"] if spotify else None),
       (1, "https://indeed.test/1"))

@@ -1,0 +1,40 @@
+{
+  "groups": [
+    {
+      "id": "design",
+      "name": "Design",
+      "on": true,
+      "titles": [
+        "Senior Product Designer",
+        "Lead Product Designer",
+        "Principal Product Designer",
+        "Staff Product Designer",
+        "Design Director",
+        "Product Design Lead",
+        "Senior UX Designer",
+        "Senior UX/UI Designer",
+        "Experience Designer",
+        "User Experience Designer",
+        "Design Lead",
+        "UX Lead",
+        "UX Specialist",
+        "Design Technologist",
+        "Creative Technologist",
+        "Head of Product Design",
+        "Head of Design",
+        "Associate Design Director"
+      ]
+    },
+    {
+      "id": "product",
+      "name": "Product",
+      "on": false,
+      "titles": [
+        "Product Owner",
+        "Senior Product Manager",
+        "Lead Product Manager",
+        "Principal Product Manager"
+      ]
+    }
+  ]
+}

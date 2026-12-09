@@ -4,6 +4,8 @@ import sys
 from datetime import datetime, timedelta, timezone
 
 from match import (
+    active_role_groups,
+    active_search_terms,
     is_role_relevant,
     match_company,
     normalize_employer_name,
@@ -12,33 +14,8 @@ from match import (
     role_identity,
 )
 
-DESIGN_TERMS = [
-    "Senior Product Designer",
-    "Lead Product Designer",
-    "Principal Product Designer",
-    "Staff Product Designer",
-    "Design Director",
-    "Product Design Lead",
-    "Senior UX Designer",
-    "Senior UX/UI Designer",
-    "Experience Designer",
-    "User Experience Designer",
-    "Design Lead",
-    "UX Lead",
-    "UX Specialist",
-    "Design Technologist",
-    "Creative Technologist",
-    "Head of Product Design",
-    "Head of Design",
-    "Associate Design Director",
-]
-PRODUCT_TERMS = [
-    "Product Owner",
-    "Senior Product Manager",
-    "Lead Product Manager",
-    "Principal Product Manager",
-]
-SEARCH_TERMS = DESIGN_TERMS + PRODUCT_TERMS
+ROLE_GROUPS = active_role_groups()
+SEARCH_TERMS = active_search_terms()
 
 
 GENERAL_SOURCES = ["ats", "li", "indeed", "bayt"]

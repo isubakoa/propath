@@ -4,6 +4,7 @@ on:
   push:
     paths:
       - "data/companies.json"
+      - "data/roles.json"
       - "js/scrape.js"
       - "li/*.py"
       - ".github/workflows/validate.yml"
