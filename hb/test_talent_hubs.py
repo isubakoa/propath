@@ -13,6 +13,7 @@ import arbetsformedlingen
 import brainport
 import browser
 import common
+import find_a_job
 import gothenburg
 import hire_helsinki
 import job_bank
@@ -24,6 +25,7 @@ import nav
 import skane
 import south_holland
 import talent_berlin
+import twente
 import vdab
 import welcome_to_nl
 import work_in_austria
@@ -357,7 +359,7 @@ rows, health = gothenburg.read(sleep=NO_SLEEP, search=no_answer)
 check("missing search answer reported", health["error"], "'product manager' page 1: Timeout 30000ms exceeded")
 
 print("-- registry, switches, markets --")
-check("22 hubs", len(HUB_IDS), 22)
+check("24 hubs", len(HUB_IDS), 24)
 check("every hub's country is a market", all(h["country"] in CANONICAL_MARKETS for h in HUBS), True)
 HUB_ONLY = ("Finland", "Estonia", "Austria", "Denmark", "Sweden", "Norway", "Belgium", "Luxembourg", "Lithuania", "Malta",
             "France", "Spain", "Portugal", "Switzerland", "Cyprus", "Latvia", "Hungary", "Bulgaria")
@@ -701,6 +703,61 @@ check("hidden company, county when no city, stray comma, inactive dropped",
       [(r["company"], r["location"]) for r in rows[1000:]],
       [(jobs_ireland.COMPANY_HIDDEN, "Galway, Ireland"), ("Acme", "Athenry, Ireland")])
 check("health", (health["rows"], health["total"], health["error"]), (1002, 1003, None))
+
+print("-- Twente --")
+
+
+def tw_job(i, title="Senior UX Designer", location="Enschede", title_en=None, deleted=False):
+    return {"id": i, "title": title, "title_en": title_en, "organisation_name": "Acme BV", "location": location,
+            "absolute_url": f"https://twente.com/en/vacatures/{i}/x/", "page_url": f"/en/vacatures/{i}/x/",
+            "job_description": "<p>Ontwerp onze app.</p>", "job_description_en": None, "deleted": deleted}
+
+
+def tw_answer(method, url, kw):
+    offset = kw["params"]["offset"]
+    if offset == 0:
+        return Resp(200, {"count": 99, "next": "https://twente.com/api/vacancy/?offset=96", "results": [tw_job(i) for i in range(96)]})
+    return Resp(200, {"count": 99, "next": None, "results": [tw_job(96, "Productontwerper", "", "Product Designer"),
+                                                             tw_job(97, location="Hengelo"), tw_job(98, deleted=True)]})
+
+
+http = FakeHttp(tw_answer)
+rows, health = twente.read(http=http, sleep=NO_SLEEP)
+check("pages by 96 until there is no next page", [c[2]["params"]["offset"] for c in http.calls], [0, 96])
+check("row", (rows[0]["job_url"], rows[0]["company"], rows[0]["location"], rows[0]["description"]),
+      ("https://twente.com/en/vacatures/0/x/", "Acme BV", "Enschede, Netherlands", "Ontwerp onze app."))
+check("English title when there is one, no city -> country, deleted dropped",
+      [(r["title"], r["location"]) for r in rows[96:]], [("Product Designer", "Netherlands"), ("Senior UX Designer", "Hengelo, Netherlands")])
+check("health", (health["rows"], health["total"], health["error"]), (98, 99, None))
+
+print("-- GOV.UK Find a job --")
+
+
+def fj_card(i, title="Senior UX Designer", employer="Hippo Digital", where=" - Leeds, Yorkshire"):
+    return (f'<div data-testid="searchResultCard-{i}"><a href="/jobs/{i}"><h2>{title}</h2></a>'
+            f'<p data-testid="searchResultCardEmployer"><span>{employer}</span><span>{where}</span></p>'
+            f'<p data-testid="searchResultCardJobDescription">Design our services.</p><a href="/jobs/{i}">Read more</a></div>')
+
+
+def fj_answer(method, url, kw):
+    q, page = kw["params"]["keywords"], kw["params"]["pageNumber"]
+    if q == "ux designer":
+        if page == 1:
+            return Resp(200, text="<main>45 ux designer jobs in UK Showing results 1 to 30 of 45" + "".join(fj_card(f"a{i}") for i in range(30)) + "</main>")
+        return Resp(200, text="<main>Showing results 31 to 45 of 45" + fj_card("b1", where=" - None, None") + fj_card("b2", where="") + "</main>")
+    return Resp(200, text="<main>0 jobs in UK No results found</main>")
+
+
+http = FakeHttp(fj_answer)
+rows, health = find_a_job.read(http=http, sleep=NO_SLEEP)
+check("2 pages of 30 for a full first page, one page for the rest",
+      [(c[2]["params"]["keywords"], c[2]["params"]["pageNumber"]) for c in http.calls][:3], [("ux designer", 1), ("ux designer", 2), ("product designer", 1)])
+check("row", (rows[0]["job_url"], rows[0]["company"], rows[0]["title"], rows[0]["location"], rows[0]["description"]),
+      ("https://www.jobs.service.gov.uk/jobs/a0", "Hippo Digital", "Senior UX Designer", "Leeds, Yorkshire, United Kingdom", "Design our services."))
+check("'None, None' and no place -> country", [r["location"] for r in rows[30:]], ["United Kingdom", "United Kingdom"])
+check("no results is not an error", (health["rows"], health["error"]), (32, None))
+check("changed page reported", find_a_job.read(http=FakeHttp(lambda m, u, k: Resp(200, text="<html>Service unavailable</html>")), sleep=NO_SLEEP)[1]["error"],
+      "'ux designer' page 1: no result list in the page (changed or blocked)")
 
 print("-- Brainport (browser answers faked) --")
 bp_calls = []

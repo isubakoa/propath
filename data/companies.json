@@ -6189,38 +6189,6 @@
     },
     {
       "region": "Global",
-      "name": "GetYourGuide",
-      "slug": "getyourguide",
-      "category": "Travel Tech (OTA)",
-      "hq": "Berlin, Germany",
-      "founded": 2009,
-      "asia": "limited",
-      "asiaNote": "No Asia office surfaced; footprint centered on Berlin and Zurich hubs.",
-      "sponsorship": "likely",
-      "sponsorshipNote": "Established employer — the UK Skilled Worker visa or an EU Blue Card / national work-permit route is the standard path for specialist design hires at firms this size. Not individually checked against an official sponsor registry (bulk verification wasn't feasible in this environment).",
-      "note": "Online marketplace for tours/activities/attractions; European travel-tech scale-up.",
-      "url": "https://www.getyourguide.careers/",
-      "openStatus": "below-target",
-      "openRoles": [
-        {
-          "id": "getyourguide-r0",
-          "title": "Lead Product Manager, Landing Pages",
-          "location": "Berlin, Germany",
-          "level": "Lead-level, but Product Management domain (not Design/UX-specific) — below target on the domain axis",
-          "fit": "below",
-          "firstSeen": "2026-09-22",
-          "url": "https://www.getyourguide.careers/jobs/8194650",
-          "status": "not-started"
-        }
-      ],
-      "openNote": "Ashby board 'getyourguide' (76 roles on 2026-12-10); GetYourGuide moved from Greenhouse to Ashby (the Greenhouse board answered 404). Checked live by ProPath (see ats).",
-      "ats": {
-        "type": "ashby",
-        "slug": "getyourguide"
-      }
-    },
-    {
-      "region": "Global",
       "name": "HelloFresh",
       "slug": "hellofresh",
       "category": "E-commerce (Meal Kits/D2C)",

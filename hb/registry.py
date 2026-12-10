@@ -3,6 +3,7 @@ import time
 
 import arbetsformedlingen
 import browser
+import find_a_job
 import brainport
 import gothenburg
 import hire_helsinki
@@ -15,6 +16,7 @@ import nav
 import skane
 import south_holland
 import talent_berlin
+import twente
 import vdab
 import welcome_to_nl
 import work_in_austria
@@ -34,6 +36,8 @@ HUBS = [
      "url": "https://brainporteindhoven.com/int/work/jobs", "read": brainport.read},
     {"id": "makeitinthenorth", "name": "Make it in the North", "country": "Netherlands",
      "url": "https://www.makeitinthenorth.nl/jobs/", "read": make_it_in_the_north.read},
+    {"id": "twente", "name": "Twente Jobportal", "country": "Netherlands",
+     "url": "https://twente.com/en/job-portal/", "read": twente.read},
     {"id": "talentberlin", "name": "Talent Berlin", "country": "Germany",
      "url": "https://talent.berlin/jobs", "read": talent_berlin.read},
     {"id": "makeitinmunich", "name": "Make it in Munich", "country": "Germany",
@@ -70,6 +74,8 @@ HUBS = [
      "url": "https://www.jobbank.gc.ca/jobsearch/jobsearch", "read": job_bank.read},
     {"id": "jobsireland", "name": "JobsIreland", "country": "Ireland",
      "url": "https://jobsireland.ie/search-jobs", "read": jobs_ireland.read},
+    {"id": "findajob", "name": "GOV.UK Find a job", "country": "United Kingdom",
+     "url": "https://www.jobs.service.gov.uk/jobs", "read": find_a_job.read},
 ]
 HUB_IDS = [h["id"] for h in HUBS]
 assert len(set(HUB_IDS)) == len(HUB_IDS), "hub ids must be unique"
