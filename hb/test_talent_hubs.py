@@ -759,6 +759,30 @@ check("no results is not an error", (health["rows"], health["error"]), (32, None
 check("changed page reported", find_a_job.read(http=FakeHttp(lambda m, u, k: Resp(200, text="<html>Service unavailable</html>")), sleep=NO_SLEEP)[1]["error"],
       "'ux designer' page 1: no result list in the page (changed or blocked)")
 
+
+class FjPage:
+    def __init__(self):
+        self.visited, self.fetched = [], []
+
+    def goto(self, url, **kw):
+        self.visited.append(url)
+
+    def evaluate(self, js, url):
+        self.fetched.append(url)
+        if "keywords=ux+designer" in url:
+            return {"status": 200, "text": "<main>Showing results 1 to 1 of 1" + fj_card("c1") + "</main>"}
+        return {"status": 200, "text": "<main>No results found</main>"}
+
+
+fj_page = FjPage()
+rows, health = find_a_job.read(http=FakeHttp(lambda m, u, k: Resp(403)), sleep=NO_SLEEP,
+                               browser_runner=lambda c, read_with: read_with(type("B", (), {"page": fj_page})()))
+check("refused directly (403) -> read through Chrome from the jobs page",
+      (fj_page.visited, len(fj_page.fetched), len(rows), rows[0]["job_url"], health["error"]),
+      ([find_a_job.START_PAGE], len(find_a_job.QUERIES), 1, "https://www.jobs.service.gov.uk/jobs/c1", None))
+check("other direct failure reported", find_a_job.read(http=FakeHttp(lambda m, u, k: Resp(500)), sleep=NO_SLEEP)[1]["error"],
+      "'ux designer' page 1: HTTP 500")
+
 print("-- Brainport (browser answers faked) --")
 bp_calls = []
 
