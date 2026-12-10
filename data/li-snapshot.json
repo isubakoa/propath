@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T14:41:03Z",
+  "generatedAt": "2026-12-10T18:18:53Z",
   "companies": {
     "google": {
       "roles": [
@@ -1691,14 +1691,14 @@
           "title": "Strategic Service Designer \u2013 Business Lending",
           "location": "Utrecht, Utrecht, Netherlands",
           "url": "https://www.linkedin.com/jobs/view/4492062003",
-          "postedDate": "2026-11-18",
+          "postedDate": "2026-12-10",
           "source": "li",
           "sources": [
             "li",
             "indeed"
           ],
           "sponsorshipSignal": [],
-          "lastSeenAt": "2026-11-28"
+          "lastSeenAt": "2026-12-10"
         },
         {
           "title": "User Experience (UX) Researcher",
@@ -3201,6 +3201,18 @@
           ],
           "sponsorshipSignal": [],
           "lastSeenAt": "2026-11-28"
+        },
+        {
+          "title": "Senior UX Designer",
+          "location": "Kingswood, ENG, UK",
+          "url": "https://uk.indeed.com/viewjob?jk=9456f066fa41491a",
+          "postedDate": "2026-12-10",
+          "source": "indeed",
+          "sources": [
+            "indeed"
+          ],
+          "sponsorshipSignal": [],
+          "lastSeenAt": "2026-12-10"
         }
       ]
     },
@@ -3291,6 +3303,18 @@
           ],
           "sponsorshipSignal": [],
           "lastSeenAt": "2026-12-08"
+        },
+        {
+          "title": "Senior Director - Head of Visa Creative and Design Studio EU",
+          "location": "London, ENG, UK",
+          "url": "https://uk.indeed.com/viewjob?jk=30df2d7939491bf9",
+          "postedDate": "2026-12-10",
+          "source": "indeed",
+          "sources": [
+            "indeed"
+          ],
+          "sponsorshipSignal": [],
+          "lastSeenAt": "2026-12-10"
         }
       ]
     },
@@ -3640,6 +3664,18 @@
           "source": "li",
           "sources": [
             "li"
+          ],
+          "sponsorshipSignal": [],
+          "lastSeenAt": "2026-12-10"
+        },
+        {
+          "title": "Group Policy Report Design Specialist",
+          "location": "London, ENG, UK",
+          "url": "https://uk.indeed.com/viewjob?jk=f5c17e9b67988a21",
+          "postedDate": "2026-12-10",
+          "source": "indeed",
+          "sources": [
+            "indeed"
           ],
           "sponsorshipSignal": [],
           "lastSeenAt": "2026-12-10"
@@ -4340,6 +4376,18 @@
           ],
           "sponsorshipSignal": [],
           "lastSeenAt": "2026-12-04"
+        },
+        {
+          "title": "Senior UX Designer (For independent contractors)",
+          "location": "Amsterdam, North Holland, Netherlands",
+          "url": "https://www.linkedin.com/jobs/view/4500017717",
+          "postedDate": "2026-12-10",
+          "source": "li",
+          "sources": [
+            "li"
+          ],
+          "sponsorshipSignal": [],
+          "lastSeenAt": "2026-12-10"
         }
       ]
     },
@@ -7522,7 +7570,7 @@
         {
           "title": "Senior UX Designer, Consumer (m/f/d)",
           "location": "Heerenveen, Friesland, Netherlands",
-          "url": "https://www.linkedin.com/jobs/view/4500815092",
+          "url": "https://www.linkedin.com/jobs/view/4500858766",
           "postedDate": "2026-12-10",
           "source": "li",
           "sources": [
@@ -7969,7 +8017,8 @@
         "postedDate": "2026-12-10",
         "source": "li",
         "sources": [
-          "li"
+          "li",
+          "indeed"
         ],
         "sponsorshipSignal": [],
         "lastSeenAt": "2026-12-10"
@@ -8122,6 +8171,133 @@
         "title": "Lead User Experience Designer",
         "location": "London, ENG, UK",
         "url": "https://uk.indeed.com/viewjob?jk=8f951be5aa02008a",
+        "postedDate": "2026-12-10",
+        "source": "indeed",
+        "sources": [
+          "indeed"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-12-10"
+      },
+      {
+        "employer": "Jobster",
+        "market": "Netherlands",
+        "title": "Product Owner met oog voor UX | Eigen SaaS-product - Jobbird.com",
+        "location": "Oosterhout, North Brabant, Netherlands",
+        "url": "https://www.linkedin.com/jobs/view/4499667536",
+        "postedDate": "2026-12-10",
+        "source": "li",
+        "sources": [
+          "li"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-12-10"
+      },
+      {
+        "employer": "Jobster",
+        "market": "Netherlands",
+        "title": "Product Designer: Digitale Innovatie & Vertrouwen - Jobbird.com",
+        "location": "The Hague, South Holland, Netherlands",
+        "url": "https://www.linkedin.com/jobs/view/4499666615",
+        "postedDate": "2026-12-10",
+        "source": "li",
+        "sources": [
+          "li"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-12-10"
+      },
+      {
+        "employer": "Centraal Justitieel Incassobureau (CJIB)",
+        "market": "Netherlands",
+        "title": "De Rijksoverheid zoekt: UX Designer",
+        "location": "Leeuwarden, Friesland, Netherlands",
+        "url": "https://www.linkedin.com/jobs/view/4492055922",
+        "postedDate": "2026-12-10",
+        "source": "li",
+        "sources": [
+          "li"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-12-10"
+      },
+      {
+        "employer": "Bever",
+        "market": "Netherlands",
+        "title": "UX/ UI Designer",
+        "location": "Pijnacker, South Holland, Netherlands",
+        "url": "https://www.linkedin.com/jobs/view/4499664738",
+        "postedDate": "2026-12-10",
+        "source": "li",
+        "sources": [
+          "li"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-12-10"
+      },
+      {
+        "employer": "Autoriteit Financi\u00eble Markten",
+        "market": "Netherlands",
+        "title": "Toezichthouder Digitale Consumentenbescherming (CRO, UX & digitale be\u00efnvloeding)",
+        "location": "Amsterdam, North Holland, Netherlands",
+        "url": "https://www.linkedin.com/jobs/view/4500815820",
+        "postedDate": "2026-12-10",
+        "source": "li",
+        "sources": [
+          "li",
+          "indeed"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-12-10"
+      },
+      {
+        "employer": "Albert Heijn",
+        "market": "Netherlands",
+        "title": "Stage UX Design",
+        "location": "Zaandam, North Holland, Netherlands",
+        "url": "https://www.linkedin.com/jobs/view/4467752295",
+        "postedDate": "2026-12-10",
+        "source": "li",
+        "sources": [
+          "li"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-12-10"
+      },
+      {
+        "employer": "Talentmark",
+        "market": "Netherlands",
+        "title": "Product Design & Development Manager",
+        "location": "Utrecht, Netherlands",
+        "url": "https://www.linkedin.com/jobs/view/4498731652",
+        "postedDate": "2026-12-10",
+        "source": "li",
+        "sources": [
+          "li"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-12-10"
+      },
+      {
+        "employer": "BBC",
+        "market": "United Kingdom",
+        "title": "Design Director, BBC Sport",
+        "location": "Salford, ENG, UK",
+        "url": "https://uk.indeed.com/viewjob?jk=3668eecacf54ab97",
+        "postedDate": "2026-12-10",
+        "source": "indeed",
+        "sources": [
+          "indeed"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-12-10"
+      },
+      {
+        "employer": "adidas",
+        "market": "Germany",
+        "title": "Senior Design Director, FTW Creative Direction - BU Lifestyle",
+        "location": "Herzogenaurach, BY, Germany",
+        "url": "https://de.indeed.com/viewjob?jk=9c10e019d1b21fb2",
         "postedDate": "2026-12-10",
         "source": "indeed",
         "sources": [
@@ -8674,8 +8850,8 @@
         "employer": "DXC Technology",
         "market": "Germany",
         "title": "Senior UX/UI Designer (m/w/d)",
-        "location": "Leipzig, SN, Germany",
-        "url": "https://de.indeed.com/viewjob?jk=4807856c537d9401",
+        "location": "Erfurt, TH, Germany",
+        "url": "https://de.indeed.com/viewjob?jk=502c31aa11d319f7",
         "postedDate": "2026-12-09",
         "source": "indeed",
         "sources": [
@@ -9111,8 +9287,8 @@
         "employer": "DIGILAB",
         "market": "United Kingdom",
         "title": "Product Designer",
-        "location": "Bristol, ENG, UK",
-        "url": "https://uk.indeed.com/viewjob?jk=c176404426abb6be",
+        "location": "Exeter, ENG, UK",
+        "url": "https://uk.indeed.com/viewjob?jk=090d7bc77b597db2",
         "postedDate": "2026-12-09",
         "source": "indeed",
         "sources": [
@@ -12702,34 +12878,6 @@
         "title": "Senior UX Designer, Consumer (m/f/d)",
         "location": "Amsterdam, North Holland, Netherlands",
         "url": "https://www.linkedin.com/jobs/view/4499226111",
-        "postedDate": "2026-12-07",
-        "source": "li",
-        "sources": [
-          "li"
-        ],
-        "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-08"
-      },
-      {
-        "employer": "Jobster",
-        "market": "Netherlands",
-        "title": "Product Owner met oog voor UX | Eigen SaaS-product - Jobbird.com",
-        "location": "Oosterhout, North Brabant, Netherlands",
-        "url": "https://www.linkedin.com/jobs/view/4498446172",
-        "postedDate": "2026-12-07",
-        "source": "li",
-        "sources": [
-          "li"
-        ],
-        "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-08"
-      },
-      {
-        "employer": "Jobster",
-        "market": "Netherlands",
-        "title": "Product Designer: Digitale Innovatie & Vertrouwen - Jobbird.com",
-        "location": "The Hague, South Holland, Netherlands",
-        "url": "https://www.linkedin.com/jobs/view/4498455839",
         "postedDate": "2026-12-07",
         "source": "li",
         "sources": [
@@ -42980,28 +43128,28 @@
       "Head of Design",
       "Associate Design Director"
     ],
-    "runEveryHours": 8.4,
+    "runEveryHours": 8.2,
     "liEveryHours": 8,
     "sourceHealth": {
-      "checkedAt": "2026-12-10T14:27:23Z",
+      "checkedAt": "2026-12-10T17:55:07Z",
       "li": {
         "variant": "requests",
         "searches": 10,
         "done": 2,
-        "requests": 5,
-        "blocked": 3,
+        "requests": 6,
+        "blocked": 4,
         "stoppedEarly": true,
-        "rows": 33,
+        "rows": 43,
         "capped": 0,
-        "stalestHours": 32.8,
-        "firstBlockRequest": 3,
-        "firstBlockSecs": 151,
-        "minutes": 13.6
+        "stalestHours": 36.5,
+        "firstBlockRequest": 1,
+        "firstBlockSecs": 0,
+        "minutes": 23.8
       },
       "indeed": {
         "searches": 90,
         "failed": 0,
-        "rows": 1424,
+        "rows": 1438,
         "resultsCap": 50,
         "hoursOld": 36,
         "capped": 13,
@@ -43020,8 +43168,8 @@
     "United Kingdom|\"senior product designer\" OR \"lead product designer\" OR \"principal product designer\" OR \"staff product designer\" OR \"design director\" OR \"senior ux designer\" OR \"senior ux/ui designer\" OR \"experience designer\" OR \"design lead\" OR \"ux lead\"": "2026-12-10T11:48:54Z",
     "Germany|\"senior product designer\" OR \"lead product designer\" OR \"principal product designer\" OR \"staff product designer\" OR \"design director\" OR \"senior ux designer\" OR \"senior ux/ui designer\" OR \"experience designer\" OR \"design lead\" OR \"ux lead\"": "2026-12-09T05:50:05Z",
     "Kuala Lumpur, Malaysia|\"senior product designer\" OR \"lead product designer\" OR \"principal product designer\" OR \"staff product designer\" OR \"design director\" OR \"senior ux designer\" OR \"senior ux/ui designer\" OR \"experience designer\" OR \"design lead\" OR \"ux lead\"": "2026-12-10T14:28:42Z",
-    "Singapore|\"ux specialist\" OR \"design technologist\" OR \"creative technologist\" OR \"head of product design\" OR \"head of design\"": "2026-12-10T08:32:51Z",
-    "Netherlands|\"ux specialist\" OR \"design technologist\" OR \"creative technologist\" OR \"head of product design\" OR \"head of design\"": "2026-12-10T08:34:08Z",
+    "Singapore|\"ux specialist\" OR \"design technologist\" OR \"creative technologist\" OR \"head of product design\" OR \"head of design\"": "2026-12-10T18:06:21Z",
+    "Netherlands|\"ux specialist\" OR \"design technologist\" OR \"creative technologist\" OR \"head of product design\" OR \"head of design\"": "2026-12-10T18:07:45Z",
     "United Kingdom|\"ux specialist\" OR \"design technologist\" OR \"creative technologist\" OR \"head of product design\" OR \"head of design\"": "2026-12-10T08:35:32Z",
     "Germany|\"ux specialist\" OR \"design technologist\" OR \"creative technologist\" OR \"head of product design\" OR \"head of design\"": "2026-12-10T08:36:58Z",
     "Kuala Lumpur, Malaysia|\"ux specialist\" OR \"design technologist\" OR \"creative technologist\" OR \"head of product design\" OR \"head of design\"": "2026-12-10T11:36:38Z"
@@ -43029,47 +43177,57 @@
   "liLastRun": [
     {
       "s": 0,
-      "loc": "Singapore",
-      "g": 0,
-      "windowH": 33.9,
-      "status": 200,
-      "cards": 16,
-      "bytes": 156467
-    },
-    {
-      "s": 78,
-      "loc": "Kuala Lumpur, Malaysia",
-      "g": 0,
-      "windowH": 33.7,
-      "status": 200,
-      "cards": 17,
-      "bytes": 161581
-    },
-    {
-      "s": 151,
       "loc": "Germany",
       "g": 0,
-      "windowH": 33.7,
+      "windowH": 37.1,
       "status": 429,
       "blocked": true,
       "title": "",
       "bytes": 24633
     },
     {
-      "s": 451,
+      "s": 300,
       "loc": "Germany",
       "g": 0,
-      "windowH": 33.7,
+      "windowH": 37.1,
       "status": 429,
       "blocked": true,
       "title": "",
       "bytes": 24633
     },
     {
-      "s": 818,
+      "s": 674,
       "loc": "Singapore",
       "g": 1,
-      "windowH": 7.1,
+      "windowH": 10.6,
+      "status": 200,
+      "cards": 15,
+      "bytes": 159869
+    },
+    {
+      "s": 758,
+      "loc": "Netherlands",
+      "g": 1,
+      "windowH": 10.6,
+      "status": 200,
+      "cards": 28,
+      "bytes": 202762
+    },
+    {
+      "s": 825,
+      "loc": "United Kingdom",
+      "g": 1,
+      "windowH": 10.6,
+      "status": 429,
+      "blocked": true,
+      "title": "",
+      "bytes": 24633
+    },
+    {
+      "s": 1125,
+      "loc": "United Kingdom",
+      "g": 1,
+      "windowH": 10.6,
       "status": 429,
       "blocked": true,
       "title": "",
@@ -43077,21 +43235,6 @@
     }
   ],
   "liHistory": [
-    {
-      "at": "2026-11-04T02:38:57Z",
-      "variant": "requests",
-      "searches": 33,
-      "done": 33,
-      "requests": 34,
-      "blocked": 1,
-      "stoppedEarly": false,
-      "rows": 275,
-      "capped": 0,
-      "stalestHours": 0.7,
-      "firstBlockRequest": 14,
-      "firstBlockSecs": 963,
-      "minutes": 44.1
-    },
     {
       "at": "2026-11-04T09:58:00Z",
       "variant": "chrome",
@@ -44876,6 +45019,21 @@
       "firstBlockRequest": 3,
       "firstBlockSecs": 151,
       "minutes": 13.6
+    },
+    {
+      "at": "2026-12-10T17:55:07Z",
+      "variant": "requests",
+      "searches": 10,
+      "done": 2,
+      "requests": 6,
+      "blocked": 4,
+      "stoppedEarly": true,
+      "rows": 43,
+      "capped": 0,
+      "stalestHours": 36.5,
+      "firstBlockRequest": 1,
+      "firstBlockSecs": 0,
+      "minutes": 23.8
     }
   ]
 }
