@@ -568,6 +568,16 @@ rows, health = jobsplus.read(sleep=NO_SLEEP, fragment=jp_one_page)
 check("all 12 on page 1 -> no click for a page 2 that doesn't exist", [p for q, p in jp_calls if q == "design"], [1])
 check("...and no error", (len(rows), health["error"]), (12, None))
 
+
+def jp_none_found(query, page):
+    if query == "ux":
+        return "<div>No vacancies have been found.</div><script>$('.list-d li').click(function () {});</script>"
+    return "<ul><li><strong>0 Job(s)</strong></li></ul><ul class='list-d'></ul>"
+
+
+rows, health = jobsplus.read(sleep=NO_SLEEP, fragment=jp_none_found)
+check("'No vacancies have been found' -> no rows, no error", (len(rows), health["error"]), (0, None))
+
 print("-- Workforce Australia --")
 
 

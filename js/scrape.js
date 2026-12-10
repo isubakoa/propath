@@ -274,6 +274,40 @@ const COMPANIES = [
     },
   },
   {
+    slug: "natwest-group",
+    urls: ["design", "product"].flatMap((q) => [1, 2, 3].map((n) => `https://jobs.natwestgroup.com/search/jobs/in?page=${n}&q=${q}`)),
+    linkPattern: /\/jobs\/\d+-/,
+    waitForSelector: "a.job",
+    titleSelector: ".job__title",
+    locationSelector: ".job__detail",
+  },
+  {
+    slug: "klm",
+    urls: ["https://careers.klm.com/en/jobs/?language=en"],
+    inPage: async () => {
+      const out = [];
+      for (let page = 1; page <= 20; page++) {
+        const res = await fetch("/api/v1/jobs/", {
+          method: "POST",
+          headers: { "Content-Type": "application/json", Accept: "application/json" },
+          body: JSON.stringify({ language: "en", page }),
+        });
+        if (!res.ok) throw new Error(`job search answered HTTP ${res.status}`);
+        const data = await res.json();
+        const hits = (data.hits && data.hits.hits) || [];
+        for (const hit of hits) {
+          const job = hit._source || {};
+          if (!job.title || !job.id) continue;
+          const slug = job.title.toLowerCase().replace(/&/g, " and ").normalize("NFKD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "");
+          out.push({ title: job.title, url: `${location.origin}/en/jobs/${slug}/${job.id}/`, location: job.location ? `${job.location}, Netherlands` : "Netherlands" });
+        }
+        const total = (data.hits && data.hits.total && data.hits.total.value) || 0;
+        if (!hits.length || out.length >= total) break;
+      }
+      return out;
+    },
+  },
+  {
     slug: "goldman-sachs",
     urls: [1, 2, 3].map((n) => `https://higher.gs.com/results?page=${n}&search=design&sort=RELEVANCE`),
     linkPattern: /\/roles\/\d+$/,

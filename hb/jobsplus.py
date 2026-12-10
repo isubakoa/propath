@@ -56,6 +56,8 @@ def _read_with(fragment, c, sleep):
             items = soup.select("ul.list-d > li[id]")
             count = re.search(r"(\d+)\s+Job\(s\)", soup.get_text(" ", strip=True))
             if page == 1 and not items and not count:
+                if "no vacancies have been found" in soup.get_text(" ", strip=True).lower():
+                    return [], 0, False
                 raise RuntimeError("no vacancy list in the answer (changed or blocked)")
             total = int(count.group(1)) if count else None
             seen["items"] += len(items)

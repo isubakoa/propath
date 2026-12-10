@@ -30,7 +30,7 @@ ATS_REQUIRED = {
     "unknown": set(), "other": set(),
     "nordea": set(), "dassault": set(), "amazon": set(),
     "telekom": set(), "microsoft": set(), "emirates": set(), "line": set(),
-    "bt": set(), "fujitsu": set(), "capgemini": set(), "klm": set(),
+    "bt": set(), "fujitsu": set(), "capgemini": set(),
     "lufthansa": set(), "tiktok": set(), "antgroup": {"bgCode", "nameMatch"},
     "dynatrace": set(), "ibm": set(), "mercedes": set(), "personio": set(),
     "workatsea": {"entity", "jobUrl"},

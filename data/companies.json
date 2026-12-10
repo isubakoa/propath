@@ -1865,12 +1865,10 @@
           "status": "not-started"
         }
       ],
-      "openNote": "jobs.natwestgroup.com's \"design\" search is server-rendered (25 per page, title in p.job__title) -- read by check.php since 2026-10-27, when the browser scraper's browser on GitHub stopped seeing any jobs on it.",
+      "openNote": "Read by ProPath's browser scraper on Isu's Mac since 2026-12-10: jobs.natwestgroup.com's \"design\" and \"product\" searches, 3 pages each (25 per page). check.php's plain request kept getting HTTP 403 while a real browser loads the same page.",
       "ats": {
-        "type": "html",
-        "url": "https://jobs.natwestgroup.com/search/jobs?q=design",
-        "linkPattern": "#/jobs/\\d+-#",
-        "titleClass": "job__title"
+        "type": "snapshot",
+        "slug": "natwest-group"
       }
     },
     {
@@ -5913,11 +5911,10 @@
       "url": "https://careers.klm.com/en/jobs/?language=en",
       "openStatus": "none",
       "openRoles": [],
-      "openNote": "CONVERTED (2026-09-17, real browser + live network capture): the earlier 'confirmed SuccessFactors end-to-end' conclusion (2026-09-14) turned out to be wrong — vacancy.klm.com's SF-pattern session cookies belong only to the old apply-flow redirect (a leftover/parallel path, likely for internal transfers), not to careers.klm.com's actual job search, which is a Sanity-CMS-backed site with its own same-origin JSON API at careers.klm.com/api/v1/jobs/. Confirmed genuinely stateless and cookie-less. Its own UI search box (labelled 'searchString' in the page's own JS bundle) turned out not to be wired to anything server-side, though — every query tried, including outright nonsense strings, returned an identical result set, so free-text filtering doesn't actually work despite existing in the UI. What DOES genuinely change the result set: 'language': 'en' alone narrows KLM's 58 total open postings down to the 8 that are in English (the rest are Dutch-only). Fetched all 8 directly: Business Analyst Commercial Level 3, Graduation Internship Operations Research, Senior Business Product Analyst, Technical Architect Level 1, Data Scientist Level 3, Licensed Engine Mechanic, Line Maintenance Mechanic (CAT A), Aircraft Maintenance Technician B1 and/or B2 — zero Director+ Product Design/UX/PM roles, consistent with the 2026-09-14 finding that every design-adjacent posting there was dead or expired. Difference now: this is a live, per-check API call instead of a static manual note, so a future design opening posted in English will actually surface here automatically. Job URLs are reconstructed from slugify(title)+id (no slug field in the API response itself — confirmed against real rendered links on the site) so could occasionally be wrong for an unusual title; not a concern for any of today's 8 non-matching roles. Also being checked via the job-site scraper (LI/Indeed) as a supplement.",
+      "openNote": "Read by ProPath's browser scraper on Isu's Mac since 2026-12-10: the careers site's own job API (careers.klm.com/api/v1/jobs/, English postings, every page), called from inside the page. check.php's direct request timed out on every check, while the same call answers at once in a browser. Most KLM postings are Dutch-only and are not read. Also matched through LI/IN.",
       "ats": {
-        "type": "klm",
-        "slug": null,
-        "http1": true
+        "type": "snapshot",
+        "slug": "klm"
       },
       "match": {
         "aliases": [
@@ -6216,9 +6213,9 @@
           "status": "not-started"
         }
       ],
-      "openNote": "Confirmed Greenhouse (board token getyourguide, via boards.greenhouse.io/embed/job_app application-form URLs). Open-roles listing also shows 'Lead Product Manager, B2C', 'Group Product Manager, B2C' (Zurich), and 'Lead Product Manager, Paid Search' — all Product Management leadership, none Design/UX-titled, so none reach 'target' on the domain axis. No qualifying Design/UX leadership role found.",
+      "openNote": "Ashby board 'getyourguide' (76 roles on 2026-12-10); GetYourGuide moved from Greenhouse to Ashby (the Greenhouse board answered 404). Checked live by ProPath (see ats).",
       "ats": {
-        "type": "greenhouse",
+        "type": "ashby",
         "slug": "getyourguide"
       }
     },
@@ -7685,7 +7682,7 @@
     },
     {
       "region": "Europe/UK",
-      "name": "Lendable",
+      "name": "Zable",
       "slug": "lendable",
       "category": "Digital Bank",
       "hq": "London, UK",
@@ -7695,13 +7692,18 @@
       "sponsorship": "likely",
       "sponsorshipNote": "Established employer — the UK Skilled Worker visa or an EU Blue Card / national work-permit route is the standard path for specialist design hires at firms this size. Not individually checked against an official sponsor registry.",
       "note": "UK consumer-lending fintech (Zable, Lendable loans).",
-      "url": "https://careers.lendable.com/jobs",
+      "url": "https://careers.zable.com/jobs",
       "openStatus": "none",
       "openRoles": [],
-      "openNote": "Ashby board 'lendable' (69 roles on 2026-10-24); careers.lendable.com's static HTML only holds placeholder jobs. Checked live by ProPath (see ats); the first live check sets the real status. Board found and verified 2026-10-24.",
+      "openNote": "Lendable rebranded as Zable: careers.lendable.com now redirects to careers.zable.com and the Ashby board is 'zable' (58 roles on 2026-12-10; the old 'lendable' board answers 404). Postings under the old name still match through the alias. Checked live by ProPath (see ats).",
       "ats": {
         "type": "ashby",
-        "slug": "lendable"
+        "slug": "zable"
+      },
+      "match": {
+        "aliases": [
+          "Lendable"
+        ]
       }
     },
     {
