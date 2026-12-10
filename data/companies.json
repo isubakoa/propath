@@ -10642,6 +10642,27 @@
         "type": "greenhouse",
         "slug": "paypay"
       }
+    },
+    {
+      "region": "Global",
+      "name": "AKQA",
+      "slug": "akqa",
+      "category": "Design & Creative Agency",
+      "hq": "London, UK",
+      "founded": 1995,
+      "asia": "some",
+      "asiaNote": "Studios in Tokyo, Sydney, Melbourne, Auckland and Wellington had open roles on 2026-12-10; most hiring is in Europe (London, Amsterdam, Berlin, Paris, Stockholm/Gothenburg).",
+      "sponsorship": "likely",
+      "sponsorshipNote": "Established employer (part of WPP) — the UK Skilled Worker visa or an EU Blue Card / national work-permit route (e.g. the Dutch kennismigrant route) is the standard path for specialist design hires at firms this size. Not individually checked against an official sponsor registry.",
+      "note": "Global design and innovation agency (WPP); strong product, UX and service design practice across about 29 studios.",
+      "url": "https://www.akqa.com/careers/",
+      "openStatus": "none",
+      "openRoles": [],
+      "openNote": "Greenhouse board 'akqa' (45 roles on 2026-12-10, several product/UX design). Checked live by ProPath (see ats); the first live check sets the real status. Added by Isu, 2026-12-10.",
+      "ats": {
+        "type": "greenhouse",
+        "slug": "akqa"
+      }
     }
   ]
 }
