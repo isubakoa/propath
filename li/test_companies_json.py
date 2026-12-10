@@ -34,6 +34,7 @@ ATS_REQUIRED = {
     "lufthansa": set(), "tiktok": set(), "antgroup": {"bgCode", "nameMatch"},
     "dynatrace": set(), "ibm": set(), "mercedes": set(), "personio": set(),
     "workatsea": {"entity", "jobUrl"},
+    "teamtailor": {"slug"}, "personioxml": {"slug"}, "recruitee": {"slug"},
 }
 ROLE_REQUIRED = {"id", "title", "url"}
 MATCH_KEYS = {"name", "aliases", "exclude"}

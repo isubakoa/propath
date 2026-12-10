@@ -4677,6 +4677,12 @@
       "ats": {
         "type": "greenhouse",
         "slug": "block"
+      },
+      "match": {
+        "aliases": [
+          "Clearpay",
+          "Cash App"
+        ]
       }
     },
     {
@@ -8874,6 +8880,1767 @@
           "Vonage Holdings",
           "Vonage UK"
         ]
+      }
+    },
+    {
+      "region": "Europe/UK",
+      "name": "Fourthline",
+      "slug": "fourthline",
+      "category": "Banking Infrastructure",
+      "hq": "Amsterdam, Netherlands",
+      "founded": 2017,
+      "asia": "limited",
+      "asiaNote": "Europe-focused; no significant Asia presence",
+      "sponsorship": "likely",
+      "sponsorshipNote": "From Isu's fintech sponsor list (9-10 Dec 2026): IND recognised sponsor (Dec 2026): Fourthline. Being able to sponsor doesn't mean every role is open to it; check the ad.",
+      "note": "KYC and identity-verification platform used by European banks and fintechs.",
+      "url": "https://job-boards.greenhouse.io/fourthline",
+      "openStatus": "none",
+      "openRoles": [],
+      "openNote": "Greenhouse board 'fourthline' (3 roles on 2026-12-10). Checked live by ProPath (see ats); the first live check sets the real status. Added from Isu's fintech list (tier 1), 2026-12-10.",
+      "ats": {
+        "type": "greenhouse",
+        "slug": "fourthline"
+      }
+    },
+    {
+      "region": "Europe/UK",
+      "name": "Signicat",
+      "slug": "signicat",
+      "category": "Banking Infrastructure",
+      "hq": "Trondheim, Norway",
+      "founded": 2007,
+      "asia": "limited",
+      "asiaNote": "Europe-focused; no significant Asia presence",
+      "sponsorship": "likely",
+      "sponsorshipNote": "From Isu's fintech sponsor list (9-10 Dec 2026): IND recognised sponsor (Dec 2026): Signicat B.V.; UK Home Office register (9 Dec 2026): Symphonic Solutions Ltd t/a Signicat – Skilled Worker. Being able to sponsor doesn't mean every role is open to it; check the ad.",
+      "note": "Pan-European digital identity, onboarding and e-signing provider.",
+      "url": "https://signicat.teamtailor.com/jobs",
+      "openStatus": "none",
+      "openRoles": [],
+      "openNote": "Teamtailor board 'signicat' (5 roles on 2026-12-10). Checked live by ProPath (see ats); the first live check sets the real status. Added from Isu's fintech list (tier 1), 2026-12-10.",
+      "ats": {
+        "type": "teamtailor",
+        "slug": "signicat"
+      }
+    },
+    {
+      "region": "Europe/UK",
+      "name": "Modulr",
+      "slug": "modulr",
+      "category": "Banking Infrastructure",
+      "hq": "London, UK",
+      "founded": 2016,
+      "asia": "limited",
+      "asiaNote": "UK/EU payments; engineering hub in India",
+      "sponsorship": "likely",
+      "sponsorshipNote": "From Isu's fintech sponsor list (9-10 Dec 2026): IND recognised sponsor (Dec 2026): Modulr Finance B.V.; UK Home Office register (9 Dec 2026): Modulr Finance / Modulr Technology Ltd – Skilled Worker. Being able to sponsor doesn't mean every role is open to it; check the ad.",
+      "note": "Embedded payments platform (accounts, cards, payouts) for businesses.",
+      "url": "https://job-boards.greenhouse.io/modulrfinance",
+      "openStatus": "none",
+      "openRoles": [],
+      "openNote": "Greenhouse board 'modulrfinance' (23 roles on 2026-12-10). Checked live by ProPath (see ats); the first live check sets the real status. Added from Isu's fintech list (tier 1), 2026-12-10.",
+      "ats": {
+        "type": "greenhouse",
+        "slug": "modulrfinance"
+      },
+      "match": {
+        "aliases": [
+          "Modulr Finance"
+        ]
+      }
+    },
+    {
+      "region": "Europe/UK",
+      "name": "Mondu",
+      "slug": "mondu",
+      "category": "Business Banking & Expense",
+      "hq": "Berlin, Germany",
+      "founded": 2021,
+      "asia": "limited",
+      "asiaNote": "Europe-focused; no significant Asia presence",
+      "sponsorship": "likely",
+      "sponsorshipNote": "From Isu's fintech sponsor list (9-10 Dec 2026): IND recognised sponsor (Dec 2026): Mondu Financial Services B.V.. Being able to sponsor doesn't mean every role is open to it; check the ad.",
+      "note": "B2B buy-now-pay-later and payment terms for merchants.",
+      "url": "https://apply.workable.com/mondu/",
+      "openStatus": "none",
+      "openRoles": [],
+      "openNote": "Workable board 'mondu'. Checked live by ProPath (see ats); the first live check sets the real status. Added from Isu's fintech list (tier 1), 2026-12-10.",
+      "ats": {
+        "type": "workable",
+        "slug": "mondu"
+      }
+    },
+    {
+      "region": "Global",
+      "name": "Plaid",
+      "slug": "plaid",
+      "category": "Banking Infrastructure",
+      "hq": "San Francisco, USA",
+      "founded": 2013,
+      "asia": "limited",
+      "asiaNote": "US and Europe (London, Amsterdam)",
+      "sponsorship": "likely",
+      "sponsorshipNote": "From Isu's fintech sponsor list (9-10 Dec 2026): IND recognised sponsor (Dec 2026): Plaid, B.V.; UK Home Office register (9 Dec 2026): Plaid Financial Ltd – Skilled Worker, GBM. Being able to sponsor doesn't mean every role is open to it; check the ad.",
+      "note": "Open-banking and account-connectivity APIs behind many consumer fintech apps.",
+      "url": "https://jobs.ashbyhq.com/plaid",
+      "openStatus": "none",
+      "openRoles": [],
+      "openNote": "Ashby board 'plaid' (139 roles on 2026-12-10). Checked live by ProPath (see ats); the first live check sets the real status. Added from Isu's fintech list (tier 1), 2026-12-10.",
+      "ats": {
+        "type": "ashby",
+        "slug": "plaid"
+      },
+      "match": {
+        "aliases": [
+          "Plaid Inc"
+        ]
+      }
+    },
+    {
+      "region": "Europe/UK",
+      "name": "Pliant",
+      "slug": "pliant",
+      "category": "Business Banking & Expense",
+      "hq": "Berlin, Germany",
+      "founded": 2020,
+      "asia": "limited",
+      "asiaNote": "Europe-focused; no significant Asia presence",
+      "sponsorship": "likely",
+      "sponsorshipNote": "From Isu's fintech sponsor list (9-10 Dec 2026): IND recognised sponsor (Dec 2026): Pliant B.V.; UK Home Office register (9 Dec 2026): Pliant Payments Limited – Skilled Worker; 9 English roles in Germany; visa/relocation mentioned in all 9. Also on NL & UK registers. Being able to sponsor doesn't mean every role is open to it; check the ad.",
+      "note": "Corporate credit cards and spend management.",
+      "url": "https://jobs.ashbyhq.com/pliant",
+      "openStatus": "none",
+      "openRoles": [],
+      "openNote": "Ashby board 'pliant' (28 roles on 2026-12-10). Checked live by ProPath (see ats); the first live check sets the real status. Added from Isu's fintech list (tier 1), 2026-12-10.",
+      "ats": {
+        "type": "ashby",
+        "slug": "pliant"
+      }
+    },
+    {
+      "region": "Europe/UK",
+      "name": "Riverty",
+      "slug": "riverty",
+      "category": "Payments & Transfers",
+      "hq": "Verl, Germany (Bertelsmann; Amsterdam and Berlin offices)",
+      "founded": 2021,
+      "asia": "limited",
+      "asiaNote": "Europe-focused; no significant Asia presence",
+      "sponsorship": "likely",
+      "sponsorshipNote": "From Isu's fintech sponsor list (9-10 Dec 2026): IND recognised sponsor (Dec 2026): Riverty Services Netherlands B.V.. Being able to sponsor doesn't mean every role is open to it; check the ad.",
+      "note": "Bertelsmann's buy-now-pay-later and payments business (formerly Arvato Financial Solutions); regularly hires UX designers.",
+      "url": "https://jobsearch.createyourowncareer.com/Riverty/",
+      "openStatus": "uncertain",
+      "openRoles": [],
+      "openNote": "Job sites only: its jobs sit on Bertelsmann's SuccessFactors career site, so its roles come through LI, IN and talent hubs matches. Added from Isu's fintech list (tier 1), 2026-12-10.",
+      "ats": {
+        "type": "unknown"
+      },
+      "match": {
+        "aliases": [
+          "Arvato Financial Solutions"
+        ]
+      }
+    },
+    {
+      "region": "Europe/UK",
+      "name": "Vivid Money",
+      "slug": "vivid-money",
+      "category": "Digital Bank",
+      "hq": "Berlin, Germany",
+      "founded": 2019,
+      "asia": "limited",
+      "asiaNote": "Europe-focused; no significant Asia presence",
+      "sponsorship": "likely",
+      "sponsorshipNote": "From Isu's fintech sponsor list (9-10 Dec 2026): IND recognised sponsor (Dec 2026): Vivid Money B.V.; 3 English roles in Germany; visa/relocation mentioned (8 across all). Also on NL register. Being able to sponsor doesn't mean every role is open to it; check the ad.",
+      "note": "Neobank and investing app for consumers and SMEs.",
+      "url": "https://vivid.jobs.personio.de",
+      "openStatus": "none",
+      "openRoles": [],
+      "openNote": "Personio board 'vivid'. Checked live by ProPath (see ats); the first live check sets the real status. Added from Isu's fintech list (tier 1), 2026-12-10.",
+      "ats": {
+        "type": "personioxml",
+        "slug": "vivid"
+      },
+      "match": {
+        "aliases": [
+          "Vivid"
+        ]
+      }
+    },
+    {
+      "region": "Europe/UK",
+      "name": "Bitvavo",
+      "slug": "bitvavo",
+      "category": "Crypto",
+      "hq": "Amsterdam, Netherlands",
+      "founded": 2018,
+      "asia": "limited",
+      "asiaNote": "Europe-focused; no significant Asia presence",
+      "sponsorship": "likely",
+      "sponsorshipNote": "From Isu's fintech sponsor list (9-10 Dec 2026): IND recognised sponsor (Dec 2026): Bitvavo B.V.. Being able to sponsor doesn't mean every role is open to it; check the ad.",
+      "note": "Europe's largest crypto exchange by users.",
+      "url": "https://jobs.ashbyhq.com/bitvavo",
+      "openStatus": "none",
+      "openRoles": [],
+      "openNote": "Ashby board 'bitvavo' (14 roles on 2026-12-10). Checked live by ProPath (see ats); the first live check sets the real status. Added from Isu's fintech list (tier 1), 2026-12-10.",
+      "ats": {
+        "type": "ashby",
+        "slug": "bitvavo"
+      }
+    },
+    {
+      "region": "Europe/UK",
+      "name": "flatexDEGIRO",
+      "slug": "flatexdegiro",
+      "category": "Trading & Investing",
+      "hq": "Frankfurt, Germany (DEGIRO in Amsterdam)",
+      "founded": 1999,
+      "asia": "limited",
+      "asiaNote": "Europe-focused; no significant Asia presence",
+      "sponsorship": "likely",
+      "sponsorshipNote": "From Isu's fintech sponsor list (9-10 Dec 2026): IND recognised sponsor (Dec 2026): flatex DEGIRO Bank Dutch Branch. Being able to sponsor doesn't mean every role is open to it; check the ad.",
+      "note": "Online brokerage group behind flatex and DEGIRO.",
+      "url": "https://jobs.flatexdegiro.com/",
+      "openStatus": "uncertain",
+      "openRoles": [],
+      "openNote": "Job sites only: its jobs sit on a SuccessFactors career site, so its roles come through LI, IN and talent hubs matches. Added from Isu's fintech list (tier 1), 2026-12-10.",
+      "ats": {
+        "type": "unknown"
+      },
+      "match": {
+        "aliases": [
+          "flatex DEGIRO",
+          "DEGIRO",
+          "flatex"
+        ]
+      }
+    },
+    {
+      "region": "Global",
+      "name": "MoonPay",
+      "slug": "moonpay",
+      "category": "Crypto",
+      "hq": "Miami, USA (offices in London, Amsterdam, Lisbon)",
+      "founded": 2019,
+      "asia": "limited",
+      "asiaNote": "US and Europe",
+      "sponsorship": "likely",
+      "sponsorshipNote": "From Isu's fintech sponsor list (9-10 Dec 2026): IND recognised sponsor (Dec 2026): MoonPay Europe B.V.; UK Home Office register (9 Dec 2026): MoonPay (UK) Limited – Skilled Worker. Being able to sponsor doesn't mean every role is open to it; check the ad.",
+      "note": "Crypto on- and off-ramp payments infrastructure.",
+      "url": "https://jobs.lever.co/moonpay",
+      "openStatus": "none",
+      "openRoles": [],
+      "openNote": "Lever board 'moonpay' (22 roles on 2026-12-10). Checked live by ProPath (see ats); the first live check sets the real status. Added from Isu's fintech list (tier 1), 2026-12-10.",
+      "ats": {
+        "type": "lever",
+        "slug": "moonpay"
+      }
+    },
+    {
+      "region": "Europe/UK",
+      "name": "Saxo",
+      "slug": "saxo",
+      "category": "Trading & Investing",
+      "hq": "Copenhagen, Denmark",
+      "founded": 1992,
+      "asia": "some",
+      "asiaNote": "Singapore, Hong Kong, Japan, Australia",
+      "sponsorship": "likely",
+      "sponsorshipNote": "From Isu's fintech sponsor list (9-10 Dec 2026): IND recognised sponsor (Dec 2026): Saxo Bank A/S; UK Home Office register (9 Dec 2026): Saxo Capital Markets UK Ltd – Skilled Worker, GBM; SIRI Fast-track certified company: Saxo Bank A/S. Being able to sponsor doesn't mean every role is open to it; check the ad.",
+      "note": "Online investment bank and trading platform.",
+      "url": "https://www.home.saxo/careers",
+      "openStatus": "uncertain",
+      "openRoles": [],
+      "openNote": "Job sites only: its jobs sit on its own career site, not a public job platform, so its roles come through LI, IN and talent hubs matches. Added from Isu's fintech list (tier 1), 2026-12-10.",
+      "ats": {
+        "type": "unknown"
+      },
+      "match": {
+        "aliases": [
+          "Saxo Bank",
+          "Saxo Bank A/S"
+        ]
+      }
+    },
+    {
+      "region": "Europe/UK",
+      "name": "ComplyAdvantage",
+      "slug": "complyadvantage",
+      "category": "Banking Infrastructure",
+      "hq": "London, UK",
+      "founded": 2014,
+      "asia": "limited",
+      "asiaNote": "UK/EU and US; Manila and Cluj hubs",
+      "sponsorship": "likely",
+      "sponsorshipNote": "From Isu's fintech sponsor list (9-10 Dec 2026): UK Home Office register (9 Dec 2026): IVXS UK Limited – Skilled Worker. Being able to sponsor doesn't mean every role is open to it; check the ad.",
+      "note": "AI-driven AML and financial-crime screening.",
+      "url": "https://job-boards.greenhouse.io/complyadvantage",
+      "openStatus": "none",
+      "openRoles": [],
+      "openNote": "Greenhouse board 'complyadvantage' (22 roles on 2026-12-10). Checked live by ProPath (see ats); the first live check sets the real status. Added from Isu's fintech list (tier 1), 2026-12-10.",
+      "ats": {
+        "type": "greenhouse",
+        "slug": "complyadvantage"
+      }
+    },
+    {
+      "region": "Europe/UK",
+      "name": "Cuvva",
+      "slug": "cuvva",
+      "category": "Insurtech",
+      "hq": "London, UK",
+      "founded": 2014,
+      "asia": "limited",
+      "asiaNote": "UK only",
+      "sponsorship": "likely",
+      "sponsorshipNote": "From Isu's fintech sponsor list (9-10 Dec 2026): UK Home Office register (9 Dec 2026): Cuvva Limited – Skilled Worker. Being able to sponsor doesn't mean every role is open to it; check the ad.",
+      "note": "App-based flexible car insurance.",
+      "url": "https://cuvva.bamboohr.com/careers",
+      "openStatus": "none",
+      "openRoles": [],
+      "openNote": "BambooHR board 'cuvva' (1 roles on 2026-12-10). Checked live by ProPath (see ats); the first live check sets the real status. Added from Isu's fintech list (tier 1), 2026-12-10.",
+      "ats": {
+        "type": "bamboohr",
+        "slug": "cuvva"
+      }
+    },
+    {
+      "region": "Europe/UK",
+      "name": "Fenergo",
+      "slug": "fenergo",
+      "category": "Banking Infrastructure",
+      "hq": "Dublin, Ireland",
+      "founded": 2009,
+      "asia": "some",
+      "asiaNote": "Offices in Singapore, Sydney and Tokyo",
+      "sponsorship": "likely",
+      "sponsorshipNote": "From Isu's fintech sponsor list (9-10 Dec 2026): UK Home Office register (9 Dec 2026): Fenergo UK Limited – Skilled Worker; Ireland DETE 'employment permits issued to companies': Fenergo Limited – permits 2025 & 2026. Being able to sponsor doesn't mean every role is open to it; check the ad.",
+      "note": "Client lifecycle and KYC software for banks.",
+      "url": "https://apply.workable.com/fenergocareers/",
+      "openStatus": "none",
+      "openRoles": [],
+      "openNote": "Workable board 'fenergocareers'. Checked live by ProPath (see ats); the first live check sets the real status. Added from Isu's fintech list (tier 1), 2026-12-10.",
+      "ats": {
+        "type": "workable",
+        "slug": "fenergocareers"
+      }
+    },
+    {
+      "region": "Europe/UK",
+      "name": "Funding Circle",
+      "slug": "funding-circle",
+      "category": "Business Banking & Expense",
+      "hq": "London, UK",
+      "founded": 2010,
+      "asia": "limited",
+      "asiaNote": "UK only",
+      "sponsorship": "likely",
+      "sponsorshipNote": "From Isu's fintech sponsor list (9-10 Dec 2026): UK Home Office register (9 Dec 2026): FUNDING CIRCLE LTD – Skilled Worker, GBM. Being able to sponsor doesn't mean every role is open to it; check the ad.",
+      "note": "Small-business lending marketplace.",
+      "url": "https://jobs.ashbyhq.com/fundingcircle",
+      "openStatus": "none",
+      "openRoles": [],
+      "openNote": "Ashby board 'fundingcircle' (20 roles on 2026-12-10). Checked live by ProPath (see ats); the first live check sets the real status. Added from Isu's fintech list (tier 1), 2026-12-10.",
+      "ats": {
+        "type": "ashby",
+        "slug": "fundingcircle"
+      }
+    },
+    {
+      "region": "Europe/UK",
+      "name": "ManyPets",
+      "slug": "manypets",
+      "category": "Insurtech",
+      "hq": "London, UK",
+      "founded": 2012,
+      "asia": "limited",
+      "asiaNote": "UK, US and Sweden",
+      "sponsorship": "likely",
+      "sponsorshipNote": "From Isu's fintech sponsor list (9-10 Dec 2026): UK Home Office register (9 Dec 2026): ManyPets Ltd – Skilled Worker. Being able to sponsor doesn't mean every role is open to it; check the ad.",
+      "note": "Pet insurance (formerly Bought By Many).",
+      "url": "https://uk.indeed.com/cmp/Manypets/jobs",
+      "openStatus": "uncertain",
+      "openRoles": [],
+      "openNote": "Job sites only: no public job board found, so its roles come through LI, IN and talent hubs matches. Added from Isu's fintech list (tier 1), 2026-12-10.",
+      "ats": {
+        "type": "unknown"
+      },
+      "match": {
+        "aliases": [
+          "Bought By Many"
+        ]
+      }
+    },
+    {
+      "region": "Europe/UK",
+      "name": "Onfido (Entrust)",
+      "slug": "onfido",
+      "category": "Banking Infrastructure",
+      "hq": "London, UK",
+      "founded": 2012,
+      "asia": "limited",
+      "asiaNote": "UK/EU and US",
+      "sponsorship": "likely",
+      "sponsorshipNote": "From Isu's fintech sponsor list (9-10 Dec 2026): UK Home Office register (9 Dec 2026): Onfido Ltd – Skilled Worker, GBM. Being able to sponsor doesn't mean every role is open to it; check the ad.",
+      "note": "AI identity verification; part of Entrust since 2024.",
+      "url": "https://www.entrust.com/careers",
+      "openStatus": "uncertain",
+      "openRoles": [],
+      "openNote": "Job sites only: its jobs sit on Entrust's career site, so its roles come through LI, IN and talent hubs matches. Added from Isu's fintech list (tier 1), 2026-12-10.",
+      "ats": {
+        "type": "unknown"
+      },
+      "match": {
+        "aliases": [
+          "Onfido",
+          "Entrust"
+        ]
+      }
+    },
+    {
+      "region": "Europe/UK",
+      "name": "Quantexa",
+      "slug": "quantexa",
+      "category": "Enterprise Software",
+      "hq": "London, UK",
+      "founded": 2016,
+      "asia": "some",
+      "asiaNote": "Singapore, Sydney and Tokyo offices",
+      "sponsorship": "likely",
+      "sponsorshipNote": "From Isu's fintech sponsor list (9-10 Dec 2026): UK Home Office register (9 Dec 2026): Quantexa Ltd – Skilled Worker. Being able to sponsor doesn't mean every role is open to it; check the ad.",
+      "note": "Decision-intelligence platform for financial crime and data.",
+      "url": "https://jobs.ashbyhq.com/quantexa",
+      "openStatus": "none",
+      "openRoles": [],
+      "openNote": "Ashby board 'quantexa' (56 roles on 2026-12-10). Checked live by ProPath (see ats); the first live check sets the real status. Added from Isu's fintech list (tier 1), 2026-12-10.",
+      "ats": {
+        "type": "ashby",
+        "slug": "quantexa"
+      }
+    },
+    {
+      "region": "Europe/UK",
+      "name": "Wayflyer",
+      "slug": "wayflyer",
+      "category": "Business Banking & Expense",
+      "hq": "Dublin, Ireland",
+      "founded": 2019,
+      "asia": "limited",
+      "asiaNote": "Sydney office",
+      "sponsorship": "likely",
+      "sponsorshipNote": "From Isu's fintech sponsor list (9-10 Dec 2026): UK Home Office register (9 Dec 2026): Wayflyer UK Limited – Skilled Worker; Ireland DETE 'employment permits issued to companies': Wayflyer Limited – permits 2025 & 2026. Being able to sponsor doesn't mean every role is open to it; check the ad.",
+      "note": "Revenue-based financing for e-commerce brands.",
+      "url": "https://jobs.ashbyhq.com/wayflyer",
+      "openStatus": "none",
+      "openRoles": [],
+      "openNote": "Ashby board 'wayflyer' (9 roles on 2026-12-10). Checked live by ProPath (see ats); the first live check sets the real status. Added from Isu's fintech list (tier 1), 2026-12-10.",
+      "ats": {
+        "type": "ashby",
+        "slug": "wayflyer"
+      }
+    },
+    {
+      "region": "Europe/UK",
+      "name": "Zego",
+      "slug": "zego",
+      "category": "Insurtech",
+      "hq": "London, UK",
+      "founded": 2016,
+      "asia": "limited",
+      "asiaNote": "Europe-focused; no significant Asia presence",
+      "sponsorship": "likely",
+      "sponsorshipNote": "From Isu's fintech sponsor list (9-10 Dec 2026): UK Home Office register (9 Dec 2026): EXTRACOVER LIMITED – Skilled Worker. Being able to sponsor doesn't mean every role is open to it; check the ad.",
+      "note": "Commercial motor insurance for fleets and gig drivers.",
+      "url": "https://jobs.ashbyhq.com/zego",
+      "openStatus": "none",
+      "openRoles": [],
+      "openNote": "Ashby board 'zego' (9 roles on 2026-12-10). Checked live by ProPath (see ats); the first live check sets the real status. Added from Isu's fintech list (tier 1), 2026-12-10.",
+      "ats": {
+        "type": "ashby",
+        "slug": "zego"
+      }
+    },
+    {
+      "region": "Global",
+      "name": "Affirm",
+      "slug": "affirm",
+      "category": "Payments & Transfers",
+      "hq": "San Francisco, USA",
+      "founded": 2012,
+      "asia": "limited",
+      "asiaNote": "US, Canada and UK",
+      "sponsorship": "likely",
+      "sponsorshipNote": "From Isu's fintech sponsor list (9-10 Dec 2026): UK Home Office register (9 Dec 2026): AFFIRM UK LTD – Skilled Worker, GBM. Being able to sponsor doesn't mean every role is open to it; check the ad.",
+      "note": "Buy-now-pay-later; large product and design organisation.",
+      "url": "https://job-boards.greenhouse.io/affirm",
+      "openStatus": "none",
+      "openRoles": [],
+      "openNote": "Greenhouse board 'affirm' (226 roles on 2026-12-10). Checked live by ProPath (see ats); the first live check sets the real status. Added from Isu's fintech list (tier 1), 2026-12-10.",
+      "ats": {
+        "type": "greenhouse",
+        "slug": "affirm"
+      }
+    },
+    {
+      "region": "Europe/UK",
+      "name": "ClearBank",
+      "slug": "clearbank",
+      "category": "Banking Infrastructure",
+      "hq": "London, UK",
+      "founded": 2015,
+      "asia": "limited",
+      "asiaNote": "Europe-focused; no significant Asia presence",
+      "sponsorship": "likely",
+      "sponsorshipNote": "From Isu's fintech sponsor list (9-10 Dec 2026): UK Home Office register (9 Dec 2026): ClearBank Group Holdings Limited – Skilled Worker, GBM. Being able to sponsor doesn't mean every role is open to it; check the ad.",
+      "note": "Clearing bank and embedded-banking platform.",
+      "url": "https://jobs.ashbyhq.com/clearbank",
+      "openStatus": "none",
+      "openRoles": [],
+      "openNote": "Ashby board 'clearbank' (9 roles on 2026-12-10). Checked live by ProPath (see ats); the first live check sets the real status. Added from Isu's fintech list (tier 1), 2026-12-10.",
+      "ats": {
+        "type": "ashby",
+        "slug": "clearbank"
+      },
+      "match": {
+        "aliases": [
+          "ClearBank Europe"
+        ]
+      }
+    },
+    {
+      "region": "Europe/UK",
+      "name": "Cleo",
+      "slug": "cleo",
+      "category": "Digital Bank",
+      "hq": "London, UK",
+      "founded": 2016,
+      "asia": "limited",
+      "asiaNote": "UK and US",
+      "sponsorship": "likely",
+      "sponsorshipNote": "From Isu's fintech sponsor list (9-10 Dec 2026): UK Home Office register (9 Dec 2026): Cleo AI Ltd – Skilled Worker. Being able to sponsor doesn't mean every role is open to it; check the ad.",
+      "note": "AI money assistant app.",
+      "url": "https://web.meetcleo.com/careers",
+      "openStatus": "uncertain",
+      "openRoles": [],
+      "openNote": "Job sites only: its Greenhouse board no longer answers (404 on 2026-12-10), so its roles come through LI, IN and talent hubs matches. Added from Isu's fintech list (tier 1), 2026-12-10.",
+      "ats": {
+        "type": "unknown"
+      },
+      "match": {
+        "aliases": [
+          "Cleo AI"
+        ]
+      }
+    },
+    {
+      "region": "Europe/UK",
+      "name": "Dojo",
+      "slug": "dojo",
+      "category": "Payments & Transfers",
+      "hq": "London, UK",
+      "founded": 2008,
+      "asia": "limited",
+      "asiaNote": "UK and Ireland",
+      "sponsorship": "likely",
+      "sponsorshipNote": "From Isu's fintech sponsor list (9-10 Dec 2026): UK Home Office register (9 Dec 2026): Paymentsense Limited – Skilled Worker. Being able to sponsor doesn't mean every role is open to it; check the ad.",
+      "note": "Card payments for in-person businesses (formerly Paymentsense).",
+      "url": "https://job-boards.greenhouse.io/dojo",
+      "openStatus": "none",
+      "openRoles": [],
+      "openNote": "Greenhouse board 'dojo' (2 roles on 2026-12-10). Checked live by ProPath (see ats); the first live check sets the real status. Added from Isu's fintech list (tier 1), 2026-12-10.",
+      "ats": {
+        "type": "greenhouse",
+        "slug": "dojo"
+      },
+      "match": {
+        "aliases": [
+          "Paymentsense"
+        ]
+      }
+    },
+    {
+      "region": "Europe/UK",
+      "name": "Form3",
+      "slug": "form3",
+      "category": "Banking Infrastructure",
+      "hq": "London, UK",
+      "founded": 2016,
+      "asia": "limited",
+      "asiaNote": "Remote across UK/EU and US",
+      "sponsorship": "likely",
+      "sponsorshipNote": "From Isu's fintech sponsor list (9-10 Dec 2026): UK Home Office register (9 Dec 2026): Form3 Technology Limited – Skilled Worker. Being able to sponsor doesn't mean every role is open to it; check the ad.",
+      "note": "Cloud payments-processing platform for banks.",
+      "url": "https://job-boards.greenhouse.io/form3",
+      "openStatus": "none",
+      "openRoles": [],
+      "openNote": "Greenhouse board 'form3' (6 roles on 2026-12-10). Checked live by ProPath (see ats); the first live check sets the real status. Added from Isu's fintech list (tier 1), 2026-12-10.",
+      "ats": {
+        "type": "greenhouse",
+        "slug": "form3"
+      }
+    },
+    {
+      "region": "Europe/UK",
+      "name": "LemFi",
+      "slug": "lemfi",
+      "category": "Payments & Transfers",
+      "hq": "London, UK",
+      "founded": 2020,
+      "asia": "limited",
+      "asiaNote": "UK, Ireland, Canada and Europe",
+      "sponsorship": "likely",
+      "sponsorshipNote": "From Isu's fintech sponsor list (9-10 Dec 2026): UK Home Office register (9 Dec 2026): Rightcard Payment Services Ltd t/a Lemonade Finance – Skilled Worker. Being able to sponsor doesn't mean every role is open to it; check the ad.",
+      "note": "Cross-border payments for immigrant communities.",
+      "url": "https://jobs.ashbyhq.com/lemfi",
+      "openStatus": "none",
+      "openRoles": [],
+      "openNote": "Ashby board 'lemfi' (31 roles on 2026-12-10). Checked live by ProPath (see ats); the first live check sets the real status. Added from Isu's fintech list (tier 1), 2026-12-10.",
+      "ats": {
+        "type": "ashby",
+        "slug": "lemfi"
+      }
+    },
+    {
+      "region": "Global",
+      "name": "Marqeta",
+      "slug": "marqeta",
+      "category": "Banking Infrastructure",
+      "hq": "Oakland, USA",
+      "founded": 2010,
+      "asia": "some",
+      "asiaNote": "Australia and Singapore",
+      "sponsorship": "likely",
+      "sponsorshipNote": "From Isu's fintech sponsor list (9-10 Dec 2026): UK Home Office register (9 Dec 2026): Marqeta UK Ltd – Skilled Worker, GBM. Being able to sponsor doesn't mean every role is open to it; check the ad.",
+      "note": "Modern card-issuing platform.",
+      "url": "https://www.marqeta.com/company/careers",
+      "openStatus": "uncertain",
+      "openRoles": [],
+      "openNote": "Job sites only: its Greenhouse board no longer answers (404 on 2026-12-10), so its roles come through LI, IN and talent hubs matches. Added from Isu's fintech list (tier 1), 2026-12-10.",
+      "ats": {
+        "type": "unknown"
+      }
+    },
+    {
+      "region": "Europe/UK",
+      "name": "Monument Bank",
+      "slug": "monument-bank",
+      "category": "Digital Bank",
+      "hq": "London, UK",
+      "founded": 2019,
+      "asia": "limited",
+      "asiaNote": "UK only",
+      "sponsorship": "likely",
+      "sponsorshipNote": "From Isu's fintech sponsor list (9-10 Dec 2026): UK Home Office register (9 Dec 2026): Monument Bank Limited – Skilled Worker. Being able to sponsor doesn't mean every role is open to it; check the ad.",
+      "note": "Digital bank for the mass affluent.",
+      "url": "https://builtinlondon.uk/company/monument-bank",
+      "openStatus": "uncertain",
+      "openRoles": [],
+      "openNote": "Job sites only: no public job board found, so its roles come through LI, IN and talent hubs matches. Added from Isu's fintech list (tier 1), 2026-12-10.",
+      "ats": {
+        "type": "unknown"
+      },
+      "match": {
+        "aliases": [
+          "Monument"
+        ]
+      }
+    },
+    {
+      "region": "Europe/UK",
+      "name": "Paysend",
+      "slug": "paysend",
+      "category": "Payments & Transfers",
+      "hq": "London, UK",
+      "founded": 2017,
+      "asia": "limited",
+      "asiaNote": "Europe-focused; no significant Asia presence",
+      "sponsorship": "likely",
+      "sponsorshipNote": "From Isu's fintech sponsor list (9-10 Dec 2026): UK Home Office register (9 Dec 2026): Paysend Group Ltd – Skilled Worker. Being able to sponsor doesn't mean every role is open to it; check the ad.",
+      "note": "Global card-to-card and account money transfers.",
+      "url": "https://paysend.teamtailor.com/jobs",
+      "openStatus": "none",
+      "openRoles": [],
+      "openNote": "Teamtailor board 'paysend' (15 roles on 2026-12-10). Checked live by ProPath (see ats); the first live check sets the real status. Added from Isu's fintech list (tier 1), 2026-12-10.",
+      "ats": {
+        "type": "teamtailor",
+        "slug": "paysend"
+      }
+    },
+    {
+      "region": "Europe/UK",
+      "name": "Teya",
+      "slug": "teya",
+      "category": "Payments & Transfers",
+      "hq": "London, UK",
+      "founded": 2019,
+      "asia": "limited",
+      "asiaNote": "Europe-focused; no significant Asia presence",
+      "sponsorship": "likely",
+      "sponsorshipNote": "From Isu's fintech sponsor list (9-10 Dec 2026): UK Home Office register (9 Dec 2026): Teya Services Ltd / Teya Europe Ltd – Skilled Worker, GBM; 6 English roles in Portugal. Also on UK register. Being able to sponsor doesn't mean every role is open to it; check the ad.",
+      "note": "Payments and business tools for small merchants (formerly SaltPay).",
+      "url": "https://jobs.ashbyhq.com/teya",
+      "openStatus": "none",
+      "openRoles": [],
+      "openNote": "Ashby board 'teya' (107 roles on 2026-12-10). Checked live by ProPath (see ats); the first live check sets the real status. Added from Isu's fintech list (tier 1), 2026-12-10.",
+      "ats": {
+        "type": "ashby",
+        "slug": "teya"
+      },
+      "match": {
+        "aliases": [
+          "SaltPay"
+        ]
+      }
+    },
+    {
+      "region": "Europe/UK",
+      "name": "Tide",
+      "slug": "tide",
+      "category": "Business Banking & Expense",
+      "hq": "London, UK",
+      "founded": 2015,
+      "asia": "limited",
+      "asiaNote": "UK, Germany; large India hub",
+      "sponsorship": "likely",
+      "sponsorshipNote": "From Isu's fintech sponsor list (9-10 Dec 2026): UK Home Office register (9 Dec 2026): Tide Platform Ltd – Skilled Worker. Being able to sponsor doesn't mean every role is open to it; check the ad.",
+      "note": "Business banking for SMEs.",
+      "url": "https://job-boards.greenhouse.io/tide",
+      "openStatus": "none",
+      "openRoles": [],
+      "openNote": "Greenhouse board 'tide' (89 roles on 2026-12-10). Checked live by ProPath (see ats); the first live check sets the real status. Added from Isu's fintech list (tier 1), 2026-12-10.",
+      "ats": {
+        "type": "greenhouse",
+        "slug": "tide"
+      }
+    },
+    {
+      "region": "Europe/UK",
+      "name": "Trustly",
+      "slug": "trustly",
+      "category": "Payments & Transfers",
+      "hq": "Stockholm, Sweden",
+      "founded": 2008,
+      "asia": "limited",
+      "asiaNote": "Europe and the Americas",
+      "sponsorship": "likely",
+      "sponsorshipNote": "From Isu's fintech sponsor list (9-10 Dec 2026): UK Home Office register (9 Dec 2026): Trustly UK Limited / Trustly Technologies UK – Skilled Worker, GBM; 3 English roles in Sweden. Also on UK register. Being able to sponsor doesn't mean every role is open to it; check the ad.",
+      "note": "Open-banking account-to-account payments.",
+      "url": "https://jobs.ashbyhq.com/trustly",
+      "openStatus": "none",
+      "openRoles": [],
+      "openNote": "Ashby board 'trustly' (46 roles on 2026-12-10). Checked live by ProPath (see ats); the first live check sets the real status. Added from Isu's fintech list (tier 1), 2026-12-10.",
+      "ats": {
+        "type": "ashby",
+        "slug": "trustly"
+      }
+    },
+    {
+      "region": "Europe/UK",
+      "name": "Volt",
+      "slug": "volt",
+      "category": "Payments & Transfers",
+      "hq": "London, UK",
+      "founded": 2019,
+      "asia": "limited",
+      "asiaNote": "UK/EU and Australia",
+      "sponsorship": "likely",
+      "sponsorshipNote": "From Isu's fintech sponsor list (9-10 Dec 2026): UK Home Office register (9 Dec 2026): Volt Technologies Holdings Ltd – Skilled Worker, GBM. Being able to sponsor doesn't mean every role is open to it; check the ad.",
+      "note": "Open-payments infrastructure.",
+      "url": "https://apply.workable.com/volt-dot-i-o/",
+      "openStatus": "none",
+      "openRoles": [],
+      "openNote": "Workable board 'volt-dot-i-o'. Checked live by ProPath (see ats); the first live check sets the real status. Added from Isu's fintech list (tier 1), 2026-12-10.",
+      "ats": {
+        "type": "workable",
+        "slug": "volt-dot-i-o"
+      },
+      "match": {
+        "aliases": [
+          "Volt.io",
+          "Volt Technologies"
+        ]
+      }
+    },
+    {
+      "region": "Europe/UK",
+      "name": "Yapily",
+      "slug": "yapily",
+      "category": "Banking Infrastructure",
+      "hq": "London, UK",
+      "founded": 2017,
+      "asia": "limited",
+      "asiaNote": "Europe-focused; no significant Asia presence",
+      "sponsorship": "likely",
+      "sponsorshipNote": "From Isu's fintech sponsor list (9-10 Dec 2026): UK Home Office register (9 Dec 2026): Yapily Limited – Skilled Worker. Being able to sponsor doesn't mean every role is open to it; check the ad.",
+      "note": "Open-banking API platform.",
+      "url": "https://apply.workable.com/yapily/",
+      "openStatus": "none",
+      "openRoles": [],
+      "openNote": "Workable board 'yapily'. Checked live by ProPath (see ats); the first live check sets the real status. Added from Isu's fintech list (tier 1), 2026-12-10.",
+      "ats": {
+        "type": "workable",
+        "slug": "yapily"
+      }
+    },
+    {
+      "region": "Europe/UK",
+      "name": "Zilch",
+      "slug": "zilch",
+      "category": "Payments & Transfers",
+      "hq": "London, UK",
+      "founded": 2018,
+      "asia": "limited",
+      "asiaNote": "UK and Lithuania",
+      "sponsorship": "likely",
+      "sponsorshipNote": "From Isu's fintech sponsor list (9-10 Dec 2026): UK Home Office register (9 Dec 2026): Zilch Technology Limited – Skilled Worker. Being able to sponsor doesn't mean every role is open to it; check the ad.",
+      "note": "Ad-subsidised buy-now-pay-later card.",
+      "url": "https://jobs.ashbyhq.com/zilch",
+      "openStatus": "none",
+      "openRoles": [],
+      "openNote": "Ashby board 'zilch' (17 roles on 2026-12-10). Checked live by ProPath (see ats); the first live check sets the real status. Added from Isu's fintech list (tier 1), 2026-12-10.",
+      "ats": {
+        "type": "ashby",
+        "slug": "zilch"
+      }
+    },
+    {
+      "region": "Europe/UK",
+      "name": "Ledger",
+      "slug": "ledger",
+      "category": "Crypto",
+      "hq": "Paris, France",
+      "founded": 2014,
+      "asia": "limited",
+      "asiaNote": "France, UK and US",
+      "sponsorship": "likely",
+      "sponsorshipNote": "From Isu's fintech sponsor list (9-10 Dec 2026): UK Home Office register (9 Dec 2026): Ledger Technologies UK LTD – Skilled Worker; 17 English roles in France (incl. Senior Product Manager); visa/relocation mentioned in 2. Being able to sponsor doesn't mean every role is open to it; check the ad.",
+      "note": "Crypto hardware wallets and security.",
+      "url": "https://jobs.ashbyhq.com/ledger",
+      "openStatus": "none",
+      "openRoles": [],
+      "openNote": "Ashby board 'ledger' (18 roles on 2026-12-10). Checked live by ProPath (see ats); the first live check sets the real status. Added from Isu's fintech list (tier 1), 2026-12-10.",
+      "ats": {
+        "type": "ashby",
+        "slug": "ledger"
+      }
+    },
+    {
+      "region": "Europe/UK",
+      "name": "Lightyear",
+      "slug": "lightyear",
+      "category": "Trading & Investing",
+      "hq": "Tallinn, Estonia (and London)",
+      "founded": 2020,
+      "asia": "limited",
+      "asiaNote": "Europe-focused; no significant Asia presence",
+      "sponsorship": "likely",
+      "sponsorshipNote": "From Isu's fintech sponsor list (9-10 Dec 2026): UK Home Office register (9 Dec 2026): Lightyear Financial Ltd. – Skilled Worker; 1 English role in Estonia. Also on UK register. Being able to sponsor doesn't mean every role is open to it; check the ad.",
+      "note": "Multi-currency investing app.",
+      "url": "https://lightyear.teamtailor.com/jobs",
+      "openStatus": "none",
+      "openRoles": [],
+      "openNote": "Teamtailor board 'lightyear' (3 roles on 2026-12-10). Checked live by ProPath (see ats); the first live check sets the real status. Added from Isu's fintech list (tier 1), 2026-12-10.",
+      "ats": {
+        "type": "teamtailor",
+        "slug": "lightyear"
+      }
+    },
+    {
+      "region": "Global",
+      "name": "OKX",
+      "slug": "okx",
+      "category": "Crypto",
+      "hq": "Seychelles (hubs in Singapore, Dubai, Hong Kong and Malta)",
+      "founded": 2017,
+      "asia": "strong",
+      "asiaNote": "Singapore, Hong Kong, Australia and wider APAC",
+      "sponsorship": "likely",
+      "sponsorshipNote": "From Isu's fintech sponsor list (9-10 Dec 2026): UK Home Office register (9 Dec 2026): OKX UK FinTech Company Limited – Skilled Worker, GBM; 14 English roles in Malta. Also on UK register. Being able to sponsor doesn't mean every role is open to it; check the ad.",
+      "note": "Global crypto exchange and Web3 wallet; one of the most active design hirers on this list.",
+      "url": "https://job-boards.greenhouse.io/okx",
+      "openStatus": "none",
+      "openRoles": [],
+      "openNote": "Greenhouse board 'okx' (404 roles on 2026-12-10). Checked live by ProPath (see ats); the first live check sets the real status. Added from Isu's fintech list (tier 1), 2026-12-10.",
+      "ats": {
+        "type": "greenhouse",
+        "slug": "okx"
+      }
+    },
+    {
+      "region": "Europe/UK",
+      "name": "Plum",
+      "slug": "plum",
+      "category": "Trading & Investing",
+      "hq": "London, UK",
+      "founded": 2016,
+      "asia": "limited",
+      "asiaNote": "UK and EU",
+      "sponsorship": "likely",
+      "sponsorshipNote": "From Isu's fintech sponsor list (9-10 Dec 2026): UK Home Office register (9 Dec 2026): Plum Fintech – Skilled Worker. Being able to sponsor doesn't mean every role is open to it; check the ad.",
+      "note": "Automated saving and investing app.",
+      "url": "https://apply.workable.com/withplum/",
+      "openStatus": "none",
+      "openRoles": [],
+      "openNote": "Workable board 'withplum'. Checked live by ProPath (see ats); the first live check sets the real status. Added from Isu's fintech list (tier 1), 2026-12-10.",
+      "ats": {
+        "type": "workable",
+        "slug": "withplum"
+      },
+      "match": {
+        "aliases": [
+          "withplum",
+          "Plum Fintech"
+        ]
+      }
+    },
+    {
+      "region": "Europe/UK",
+      "name": "Raisin",
+      "slug": "raisin",
+      "category": "Trading & Investing",
+      "hq": "Berlin, Germany",
+      "founded": 2013,
+      "asia": "limited",
+      "asiaNote": "Europe and US",
+      "sponsorship": "likely",
+      "sponsorshipNote": "From Isu's fintech sponsor list (9-10 Dec 2026): UK Home Office register (9 Dec 2026): Raisin Platforms Limited – Skilled Worker, GBM; 23 English roles in Germany; visa/relocation mentioned in 16. Being able to sponsor doesn't mean every role is open to it; check the ad.",
+      "note": "Savings and deposits marketplace.",
+      "url": "https://job-boards.greenhouse.io/raisin",
+      "openStatus": "none",
+      "openRoles": [],
+      "openNote": "Greenhouse board 'raisin' (32 roles on 2026-12-10). Checked live by ProPath (see ats); the first live check sets the real status. Added from Isu's fintech list (tier 1), 2026-12-10.",
+      "ats": {
+        "type": "greenhouse",
+        "slug": "raisin"
+      }
+    },
+    {
+      "region": "Europe/UK",
+      "name": "Ramp Network",
+      "slug": "ramp-network",
+      "category": "Crypto",
+      "hq": "London, UK (founded in Warsaw)",
+      "founded": 2017,
+      "asia": "limited",
+      "asiaNote": "Europe-focused; no significant Asia presence",
+      "sponsorship": "likely",
+      "sponsorshipNote": "From Isu's fintech sponsor list (9-10 Dec 2026): UK Home Office register (9 Dec 2026): Ramp Swaps Limited – Skilled Worker. Being able to sponsor doesn't mean every role is open to it; check the ad.",
+      "note": "Crypto on- and off-ramp for apps and wallets.",
+      "url": "https://builtin.com/company/ramp-network/jobs",
+      "openStatus": "uncertain",
+      "openRoles": [],
+      "openNote": "Job sites only: its Greenhouse board no longer answers (404 on 2026-12-10), so its roles come through LI, IN and talent hubs matches. Added from Isu's fintech list (tier 1), 2026-12-10.",
+      "ats": {
+        "type": "unknown"
+      }
+    },
+    {
+      "region": "Global",
+      "name": "Robinhood",
+      "slug": "robinhood",
+      "category": "Trading & Investing",
+      "hq": "Menlo Park, USA",
+      "founded": 2013,
+      "asia": "limited",
+      "asiaNote": "US and UK (London)",
+      "sponsorship": "likely",
+      "sponsorshipNote": "From Isu's fintech sponsor list (9-10 Dec 2026): UK Home Office register (9 Dec 2026): Robinhood U.K Ltd. – Skilled Worker, GBM. Being able to sponsor doesn't mean every role is open to it; check the ad.",
+      "note": "Commission-free trading app; design-led product culture.",
+      "url": "https://job-boards.greenhouse.io/robinhood",
+      "openStatus": "none",
+      "openRoles": [],
+      "openNote": "Greenhouse board 'robinhood' (184 roles on 2026-12-10). Checked live by ProPath (see ats); the first live check sets the real status. Added from Isu's fintech list (tier 1), 2026-12-10.",
+      "ats": {
+        "type": "greenhouse",
+        "slug": "robinhood"
+      }
+    },
+    {
+      "region": "Europe/UK",
+      "name": "Trading 212",
+      "slug": "trading-212",
+      "category": "Trading & Investing",
+      "hq": "London, UK",
+      "founded": 2004,
+      "asia": "limited",
+      "asiaNote": "UK, Bulgaria, Cyprus and EU",
+      "sponsorship": "likely",
+      "sponsorshipNote": "From Isu's fintech sponsor list (9-10 Dec 2026): UK Home Office register (9 Dec 2026): Trading 212 UK Ltd – Skilled Worker, GBM. Being able to sponsor doesn't mean every role is open to it; check the ad.",
+      "note": "Retail investing and trading app.",
+      "url": "https://jobs.ashbyhq.com/trading212",
+      "openStatus": "none",
+      "openRoles": [],
+      "openNote": "Ashby board 'trading212' (41 roles on 2026-12-10). Checked live by ProPath (see ats); the first live check sets the real status. Added from Isu's fintech list (tier 1), 2026-12-10.",
+      "ats": {
+        "type": "ashby",
+        "slug": "trading212"
+      },
+      "match": {
+        "aliases": [
+          "Trading212"
+        ]
+      }
+    },
+    {
+      "region": "Europe/UK",
+      "name": "Upvest",
+      "slug": "upvest",
+      "category": "Trading & Investing",
+      "hq": "Berlin, Germany",
+      "founded": 2017,
+      "asia": "limited",
+      "asiaNote": "Europe-focused; no significant Asia presence",
+      "sponsorship": "likely",
+      "sponsorshipNote": "From Isu's fintech sponsor list (9-10 Dec 2026): UK Home Office register (9 Dec 2026): UPVEST SECURITIES LTD – Skilled Worker, GBM; 28 roles in Germany, 27 in English; no visa mention found. Also on UK register. Being able to sponsor doesn't mean every role is open to it; check the ad.",
+      "note": "Investment infrastructure API for fintechs and banks.",
+      "url": "https://jobs.ashbyhq.com/upvest",
+      "openStatus": "none",
+      "openRoles": [],
+      "openNote": "Ashby board 'upvest' (33 roles on 2026-12-10). Checked live by ProPath (see ats); the first live check sets the real status. Added from Isu's fintech list (tier 1), 2026-12-10.",
+      "ats": {
+        "type": "ashby",
+        "slug": "upvest"
+      }
+    },
+    {
+      "region": "Global",
+      "name": "Trulioo",
+      "slug": "trulioo",
+      "category": "Banking Infrastructure",
+      "hq": "Vancouver, Canada",
+      "founded": 2011,
+      "asia": "some",
+      "asiaNote": "Singapore office",
+      "sponsorship": "likely",
+      "sponsorshipNote": "From Isu's fintech sponsor list (9-10 Dec 2026): Ireland DETE 'employment permits issued to companies': Trulioo (Ireland) Limited – permits 2025 & 2026. Being able to sponsor doesn't mean every role is open to it; check the ad.",
+      "note": "Global identity verification.",
+      "url": "https://jobs.ashbyhq.com/trulioo",
+      "openStatus": "none",
+      "openRoles": [],
+      "openNote": "Ashby board 'trulioo' (20 roles on 2026-12-10). Checked live by ProPath (see ats); the first live check sets the real status. Added from Isu's fintech list (tier 1), 2026-12-10.",
+      "ats": {
+        "type": "ashby",
+        "slug": "trulioo"
+      }
+    },
+    {
+      "region": "Europe/UK",
+      "name": "Flatpay",
+      "slug": "flatpay",
+      "category": "Payments & Transfers",
+      "hq": "Copenhagen, Denmark",
+      "founded": 2022,
+      "asia": "limited",
+      "asiaNote": "Europe-focused; no significant Asia presence",
+      "sponsorship": "likely",
+      "sponsorshipNote": "From Isu's fintech sponsor list (9-10 Dec 2026): SIRI Fast-track certified company: FLATPAY ApS. Being able to sponsor doesn't mean every role is open to it; check the ad.",
+      "note": "Card terminals and payments for small merchants.",
+      "url": "https://flatpay.teamtailor.com/jobs",
+      "openStatus": "none",
+      "openRoles": [],
+      "openNote": "Teamtailor board 'flatpay' (100 roles on 2026-12-10). Checked live by ProPath (see ats); the first live check sets the real status. Added from Isu's fintech list (tier 1), 2026-12-10.",
+      "ats": {
+        "type": "teamtailor",
+        "slug": "flatpay"
+      }
+    },
+    {
+      "region": "Europe/UK",
+      "name": "Lunar",
+      "slug": "lunar",
+      "category": "Digital Bank",
+      "hq": "Aarhus, Denmark",
+      "founded": 2015,
+      "asia": "limited",
+      "asiaNote": "Nordics only",
+      "sponsorship": "likely",
+      "sponsorshipNote": "From Isu's fintech sponsor list (9-10 Dec 2026): SIRI Fast-track certified company: Lunar Bank A/S. Being able to sponsor doesn't mean every role is open to it; check the ad.",
+      "note": "Nordic digital bank.",
+      "url": "https://jobs.lunar.app/",
+      "openStatus": "none",
+      "openRoles": [],
+      "openNote": "Teamtailor board 'lunar' (22 roles on 2026-12-10). Checked live by ProPath (see ats); the first live check sets the real status. Added from Isu's fintech list (tier 1), 2026-12-10.",
+      "ats": {
+        "type": "teamtailor",
+        "slug": "lunar"
+      },
+      "match": {
+        "aliases": [
+          "Lunar Bank"
+        ]
+      }
+    },
+    {
+      "region": "Europe/UK",
+      "name": "Vipps MobilePay",
+      "slug": "vipps-mobilepay",
+      "category": "Payments & Transfers",
+      "hq": "Oslo, Norway (and Copenhagen)",
+      "founded": 2022,
+      "asia": "limited",
+      "asiaNote": "Nordics only",
+      "sponsorship": "likely",
+      "sponsorshipNote": "From Isu's fintech sponsor list (9-10 Dec 2026): SIRI Fast-track certified company: Vipps MobilePay (Danish branch); 6 roles in Norway; visa/relocation mentioned in 5. Also on Danish certified list. Being able to sponsor doesn't mean every role is open to it; check the ad.",
+      "note": "The Nordics' leading mobile-payments app (Vipps and MobilePay merged in 2022).",
+      "url": "https://vipps.teamtailor.com/jobs",
+      "openStatus": "none",
+      "openRoles": [],
+      "openNote": "Teamtailor board 'vipps' (7 roles on 2026-12-10). Checked live by ProPath (see ats); the first live check sets the real status. Added from Isu's fintech list (tier 1), 2026-12-10.",
+      "ats": {
+        "type": "teamtailor",
+        "slug": "vipps"
+      },
+      "match": {
+        "aliases": [
+          "Vipps",
+          "MobilePay"
+        ]
+      }
+    },
+    {
+      "region": "Europe/UK",
+      "name": "Feather",
+      "slug": "feather",
+      "category": "Insurtech",
+      "hq": "Berlin, Germany",
+      "founded": 2018,
+      "asia": "limited",
+      "asiaNote": "Germany only",
+      "sponsorship": "likely",
+      "sponsorshipNote": "From Isu's fintech sponsor list (9-10 Dec 2026): 3 English roles in Germany; visa/relocation mentioned in 1. Being able to sponsor doesn't mean every role is open to it; check the ad.",
+      "note": "English-language insurance for expats in Germany.",
+      "url": "https://feather.jobs.personio.de",
+      "openStatus": "none",
+      "openRoles": [],
+      "openNote": "Personio board 'feather'. Checked live by ProPath (see ats); the first live check sets the real status. Added from Isu's fintech list (tier 1), 2026-12-10.",
+      "ats": {
+        "type": "personioxml",
+        "slug": "feather"
+      },
+      "match": {
+        "aliases": [
+          "Feather Insurance"
+        ]
+      }
+    },
+    {
+      "region": "Europe/UK",
+      "name": "Unzer",
+      "slug": "unzer",
+      "category": "Payments & Transfers",
+      "hq": "Munich, Germany",
+      "founded": 2003,
+      "asia": "limited",
+      "asiaNote": "Europe-focused; no significant Asia presence",
+      "sponsorship": "likely",
+      "sponsorshipNote": "From Isu's fintech sponsor list (9-10 Dec 2026): 7 English roles in Germany; visa/relocation mentioned in 4. Being able to sponsor doesn't mean every role is open to it; check the ad.",
+      "note": "Payments platform for merchants (formerly heidelpay).",
+      "url": "https://jobs.eu.lever.co/unzer",
+      "openStatus": "none",
+      "openRoles": [],
+      "openNote": "Lever (EU) board 'unzer' (14 roles on 2026-12-10). Checked live by ProPath (see ats); the first live check sets the real status. Added from Isu's fintech list (tier 1), 2026-12-10.",
+      "ats": {
+        "type": "lever",
+        "slug": "unzer",
+        "region": "eu"
+      },
+      "match": {
+        "aliases": [
+          "heidelpay"
+        ]
+      }
+    },
+    {
+      "region": "Europe/UK",
+      "name": "IDnow",
+      "slug": "idnow",
+      "category": "Banking Infrastructure",
+      "hq": "Munich, Germany",
+      "founded": 2014,
+      "asia": "limited",
+      "asiaNote": "Europe-focused; no significant Asia presence",
+      "sponsorship": "uncertain",
+      "sponsorshipNote": "From Isu's fintech sponsor list (9-10 Dec 2026): 4 English roles in Germany (incl. Product Manager); no visa mention found. Being able to sponsor doesn't mean every role is open to it; check the ad.",
+      "note": "Identity verification and digital signing.",
+      "url": "https://job-boards.greenhouse.io/idnow",
+      "openStatus": "none",
+      "openRoles": [],
+      "openNote": "Greenhouse board 'idnow' (7 roles on 2026-12-10). Checked live by ProPath (see ats); the first live check sets the real status. Added from Isu's fintech list (tier 1), 2026-12-10.",
+      "ats": {
+        "type": "greenhouse",
+        "slug": "idnow"
+      }
+    },
+    {
+      "region": "Europe/UK",
+      "name": "Akur8",
+      "slug": "akur8",
+      "category": "Insurtech",
+      "hq": "Paris, France",
+      "founded": 2018,
+      "asia": "limited",
+      "asiaNote": "Europe and the Americas",
+      "sponsorship": "likely",
+      "sponsorshipNote": "From Isu's fintech sponsor list (9-10 Dec 2026): 6 English roles in France; visa/relocation mentioned in 4. Listed on Relocate.me. Being able to sponsor doesn't mean every role is open to it; check the ad.",
+      "note": "AI pricing platform for insurers.",
+      "url": "https://jobs.ashbyhq.com/akur8",
+      "openStatus": "none",
+      "openRoles": [],
+      "openNote": "Ashby board 'akur8' (15 roles on 2026-12-10). Checked live by ProPath (see ats); the first live check sets the real status. Added from Isu's fintech list (tier 1), 2026-12-10.",
+      "ats": {
+        "type": "ashby",
+        "slug": "akur8"
+      }
+    },
+    {
+      "region": "Europe/UK",
+      "name": "Younited",
+      "slug": "younited",
+      "category": "Digital Bank",
+      "hq": "Paris, France",
+      "founded": 2009,
+      "asia": "limited",
+      "asiaNote": "Europe-focused; no significant Asia presence",
+      "sponsorship": "likely",
+      "sponsorshipNote": "From Isu's fintech sponsor list (9-10 Dec 2026): 9 roles in France (7 English); visa/relocation mentioned in 1. Being able to sponsor doesn't mean every role is open to it; check the ad.",
+      "note": "Instant consumer credit across Europe.",
+      "url": "https://jobs.lever.co/younited",
+      "openStatus": "none",
+      "openRoles": [],
+      "openNote": "Lever board 'younited' (13 roles on 2026-12-10). Checked live by ProPath (see ats); the first live check sets the real status. Added from Isu's fintech list (tier 1), 2026-12-10.",
+      "ats": {
+        "type": "lever",
+        "slug": "younited"
+      },
+      "match": {
+        "aliases": [
+          "Younited Credit"
+        ]
+      }
+    },
+    {
+      "region": "Europe/UK",
+      "name": "Agicap",
+      "slug": "agicap",
+      "category": "Business Banking & Expense",
+      "hq": "Lyon, France",
+      "founded": 2016,
+      "asia": "limited",
+      "asiaNote": "Europe-focused; no significant Asia presence",
+      "sponsorship": "likely",
+      "sponsorshipNote": "From Isu's fintech sponsor list (9-10 Dec 2026): 7 roles in France (6 English); visa/relocation mentioned in 1. Being able to sponsor doesn't mean every role is open to it; check the ad.",
+      "note": "Cash-flow management software for SMEs.",
+      "url": "https://jobs.lever.co/agicap",
+      "openStatus": "none",
+      "openRoles": [],
+      "openNote": "Lever board 'agicap' (21 roles on 2026-12-10). Checked live by ProPath (see ats); the first live check sets the real status. Added from Isu's fintech list (tier 1), 2026-12-10.",
+      "ats": {
+        "type": "lever",
+        "slug": "agicap"
+      }
+    },
+    {
+      "region": "Europe/UK",
+      "name": "Alma",
+      "slug": "alma",
+      "category": "Payments & Transfers",
+      "hq": "Paris, France",
+      "founded": 2018,
+      "asia": "limited",
+      "asiaNote": "Europe-focused; no significant Asia presence",
+      "sponsorship": "likely",
+      "sponsorshipNote": "From Isu's fintech sponsor list (9-10 Dec 2026): 30 English roles in France; visa/relocation mentioned in 1. Being able to sponsor doesn't mean every role is open to it; check the ad.",
+      "note": "Buy-now-pay-later for European merchants.",
+      "url": "https://jobs.ashbyhq.com/alma",
+      "openStatus": "none",
+      "openRoles": [],
+      "openNote": "Ashby board 'alma' (37 roles on 2026-12-10). Checked live by ProPath (see ats); the first live check sets the real status. Added from Isu's fintech list (tier 1), 2026-12-10.",
+      "ats": {
+        "type": "ashby",
+        "slug": "alma"
+      }
+    },
+    {
+      "region": "Europe/UK",
+      "name": "Shift Technology",
+      "slug": "shift-technology",
+      "category": "Insurtech",
+      "hq": "Paris, France",
+      "founded": 2014,
+      "asia": "some",
+      "asiaNote": "Tokyo office",
+      "sponsorship": "uncertain",
+      "sponsorshipNote": "From Isu's fintech sponsor list (9-10 Dec 2026): 8 English roles in France. Being able to sponsor doesn't mean every role is open to it; check the ad.",
+      "note": "AI fraud detection and claims automation for insurers.",
+      "url": "https://job-boards.greenhouse.io/shifttechnology",
+      "openStatus": "none",
+      "openRoles": [],
+      "openNote": "Greenhouse board 'shifttechnology' (14 roles on 2026-12-10). Checked live by ProPath (see ats); the first live check sets the real status. Added from Isu's fintech list (tier 1), 2026-12-10.",
+      "ats": {
+        "type": "greenhouse",
+        "slug": "shifttechnology"
+      }
+    },
+    {
+      "region": "Europe/UK",
+      "name": "Swile",
+      "slug": "swile",
+      "category": "Business Banking & Expense",
+      "hq": "Montpellier, France",
+      "founded": 2018,
+      "asia": "limited",
+      "asiaNote": "France and Brazil",
+      "sponsorship": "uncertain",
+      "sponsorshipNote": "From Isu's fintech sponsor list (9-10 Dec 2026): 14 English roles in France; no visa mention in France roles. Being able to sponsor doesn't mean every role is open to it; check the ad.",
+      "note": "Employee benefits card and app.",
+      "url": "https://jobs.lever.co/swile",
+      "openStatus": "none",
+      "openRoles": [],
+      "openNote": "Lever board 'swile' (23 roles on 2026-12-10). Checked live by ProPath (see ats); the first live check sets the real status. Added from Isu's fintech list (tier 1), 2026-12-10.",
+      "ats": {
+        "type": "lever",
+        "slug": "swile"
+      }
+    },
+    {
+      "region": "Europe/UK",
+      "name": "Swan",
+      "slug": "swan",
+      "category": "Banking Infrastructure",
+      "hq": "Paris, France",
+      "founded": 2019,
+      "asia": "limited",
+      "asiaNote": "Europe-focused; no significant Asia presence",
+      "sponsorship": "uncertain",
+      "sponsorshipNote": "From Isu's fintech sponsor list (9-10 Dec 2026): Listed by Relocate.me (France) as offering visa/relocation help. Being able to sponsor doesn't mean every role is open to it; check the ad.",
+      "note": "Embedded banking (accounts, cards, payments) API.",
+      "url": "https://swanio.teamtailor.com/jobs",
+      "openStatus": "none",
+      "openRoles": [],
+      "openNote": "Teamtailor board 'swanio' (31 roles on 2026-12-10). Checked live by ProPath (see ats); the first live check sets the real status. Added from Isu's fintech list (tier 1), 2026-12-10.",
+      "ats": {
+        "type": "teamtailor",
+        "slug": "swanio"
+      },
+      "match": {
+        "aliases": [
+          "Swan.io"
+        ]
+      }
+    },
+    {
+      "region": "Europe/UK",
+      "name": "seQura",
+      "slug": "sequra",
+      "category": "Payments & Transfers",
+      "hq": "Barcelona, Spain",
+      "founded": 2013,
+      "asia": "limited",
+      "asiaNote": "Southern Europe and Latin America",
+      "sponsorship": "likely",
+      "sponsorshipNote": "From Isu's fintech sponsor list (9-10 Dec 2026): 9 English roles in Spain; visa/relocation mentioned in 1. Listed on Relocate.me. Being able to sponsor doesn't mean every role is open to it; check the ad.",
+      "note": "Flexible payments and buy-now-pay-later.",
+      "url": "https://sequra.recruitee.com",
+      "openStatus": "none",
+      "openRoles": [],
+      "openNote": "Recruitee board 'sequra' (10 roles on 2026-12-10). Checked live by ProPath (see ats); the first live check sets the real status. Added from Isu's fintech list (tier 1), 2026-12-10.",
+      "ats": {
+        "type": "recruitee",
+        "slug": "sequra"
+      }
+    },
+    {
+      "region": "Global",
+      "name": "Capchase",
+      "slug": "capchase",
+      "category": "Business Banking & Expense",
+      "hq": "New York, USA (Madrid and Barcelona hubs)",
+      "founded": 2020,
+      "asia": "limited",
+      "asiaNote": "US and Spain",
+      "sponsorship": "uncertain",
+      "sponsorshipNote": "From Isu's fintech sponsor list (9-10 Dec 2026): 2 English roles in Spain (incl. Product Manager). Being able to sponsor doesn't mean every role is open to it; check the ad.",
+      "note": "Non-dilutive financing for SaaS companies.",
+      "url": "https://jobs.ashbyhq.com/capchase",
+      "openStatus": "none",
+      "openRoles": [],
+      "openNote": "Ashby board 'capchase' (10 roles on 2026-12-10). Checked live by ProPath (see ats); the first live check sets the real status. Added from Isu's fintech list (tier 1), 2026-12-10.",
+      "ats": {
+        "type": "ashby",
+        "slug": "capchase"
+      }
+    },
+    {
+      "region": "Europe/UK",
+      "name": "Swissquote",
+      "slug": "swissquote",
+      "category": "Trading & Investing",
+      "hq": "Gland, Switzerland",
+      "founded": 1996,
+      "asia": "some",
+      "asiaNote": "Singapore and Hong Kong offices",
+      "sponsorship": "uncertain",
+      "sponsorshipNote": "From Isu's fintech sponsor list (9-10 Dec 2026): 28 roles in Switzerland (some ask for extra languages). Note: Swiss non-EU permits are quota-limited. Being able to sponsor doesn't mean every role is open to it; check the ad.",
+      "note": "Swiss online bank and trading platform.",
+      "url": "https://jobs.smartrecruiters.com/Swissquote",
+      "openStatus": "none",
+      "openRoles": [],
+      "openNote": "SmartRecruiters board 'Swissquote' (35 roles on 2026-12-10). Checked live by ProPath (see ats); the first live check sets the real status. Added from Isu's fintech list (tier 1), 2026-12-10.",
+      "ats": {
+        "type": "smartrecruiters",
+        "slug": "Swissquote"
+      }
+    },
+    {
+      "region": "Europe/UK",
+      "name": "Anyfin",
+      "slug": "anyfin",
+      "category": "Digital Bank",
+      "hq": "Stockholm, Sweden",
+      "founded": 2017,
+      "asia": "limited",
+      "asiaNote": "Europe-focused; no significant Asia presence",
+      "sponsorship": "likely",
+      "sponsorshipNote": "From Isu's fintech sponsor list (9-10 Dec 2026): 14 roles in Sweden (13 English); visa/relocation mentioned in 3. Being able to sponsor doesn't mean every role is open to it; check the ad.",
+      "note": "Consumer-loan refinancing app.",
+      "url": "https://anyfin.teamtailor.com/jobs",
+      "openStatus": "none",
+      "openRoles": [],
+      "openNote": "Teamtailor board 'anyfin' (14 roles on 2026-12-10). Checked live by ProPath (see ats); the first live check sets the real status. Added from Isu's fintech list (tier 1), 2026-12-10.",
+      "ats": {
+        "type": "teamtailor",
+        "slug": "anyfin"
+      }
+    },
+    {
+      "region": "Europe/UK",
+      "name": "Two",
+      "slug": "two",
+      "category": "Business Banking & Expense",
+      "hq": "Oslo, Norway",
+      "founded": 2020,
+      "asia": "limited",
+      "asiaNote": "Europe-focused; no significant Asia presence",
+      "sponsorship": "uncertain",
+      "sponsorshipNote": "From Isu's fintech sponsor list (9-10 Dec 2026): 4 English roles in Norway. Being able to sponsor doesn't mean every role is open to it; check the ad.",
+      "note": "B2B buy-now-pay-later checkout (formerly Tillit).",
+      "url": "https://two.teamtailor.com/jobs",
+      "openStatus": "none",
+      "openRoles": [],
+      "openNote": "Teamtailor board 'two' (8 roles on 2026-12-10). Checked live by ProPath (see ats); the first live check sets the real status. Added from Isu's fintech list (tier 1), 2026-12-10.",
+      "ats": {
+        "type": "teamtailor",
+        "slug": "two"
+      },
+      "match": {
+        "aliases": [
+          "Tillit",
+          "Two AS"
+        ]
+      }
+    },
+    {
+      "region": "Europe/UK",
+      "name": "Veriff",
+      "slug": "veriff",
+      "category": "Banking Infrastructure",
+      "hq": "Tallinn, Estonia",
+      "founded": 2015,
+      "asia": "limited",
+      "asiaNote": "Europe and US",
+      "sponsorship": "likely",
+      "sponsorshipNote": "From Isu's fintech sponsor list (9-10 Dec 2026): 4 English roles in Estonia (incl. Lead Product Manager); visa/relocation mentioned in 1. Being able to sponsor doesn't mean every role is open to it; check the ad.",
+      "note": "AI identity verification.",
+      "url": "https://job-boards.greenhouse.io/veriff",
+      "openStatus": "none",
+      "openRoles": [],
+      "openNote": "Greenhouse board 'veriff' (9 roles on 2026-12-10). Checked live by ProPath (see ats); the first live check sets the real status. Added from Isu's fintech list (tier 1), 2026-12-10.",
+      "ats": {
+        "type": "greenhouse",
+        "slug": "veriff"
+      }
+    },
+    {
+      "region": "Europe/UK",
+      "name": "TransferGo",
+      "slug": "transfergo",
+      "category": "Payments & Transfers",
+      "hq": "London, UK (founded in Vilnius)",
+      "founded": 2012,
+      "asia": "limited",
+      "asiaNote": "Europe-focused; no significant Asia presence",
+      "sponsorship": "likely",
+      "sponsorshipNote": "From Isu's fintech sponsor list (9-10 Dec 2026): 8 English roles in Lithuania; visa/relocation mentioned in 2. Listed on Relocate.me. Being able to sponsor doesn't mean every role is open to it; check the ad.",
+      "note": "International money transfers.",
+      "url": "https://job-boards.greenhouse.io/transfergo",
+      "openStatus": "none",
+      "openRoles": [],
+      "openNote": "Greenhouse board 'transfergo' (17 roles on 2026-12-10). Checked live by ProPath (see ats); the first live check sets the real status. Added from Isu's fintech list (tier 1), 2026-12-10.",
+      "ats": {
+        "type": "greenhouse",
+        "slug": "transfergo"
+      }
+    },
+    {
+      "region": "Europe/UK",
+      "name": "Mintos",
+      "slug": "mintos",
+      "category": "Trading & Investing",
+      "hq": "Riga, Latvia",
+      "founded": 2015,
+      "asia": "limited",
+      "asiaNote": "Europe-focused; no significant Asia presence",
+      "sponsorship": "uncertain",
+      "sponsorshipNote": "From Isu's fintech sponsor list (9-10 Dec 2026): 9 roles in Latvia (8 English). Being able to sponsor doesn't mean every role is open to it; check the ad.",
+      "note": "Investing platform for loans, bonds and ETFs.",
+      "url": "https://mintos.teamtailor.com/jobs",
+      "openStatus": "none",
+      "openRoles": [],
+      "openNote": "Teamtailor board 'mintos' (9 roles on 2026-12-10). Checked live by ProPath (see ats); the first live check sets the real status. Added from Isu's fintech list (tier 1), 2026-12-10.",
+      "ats": {
+        "type": "teamtailor",
+        "slug": "mintos"
+      }
+    },
+    {
+      "region": "Europe/UK",
+      "name": "Payhawk",
+      "slug": "payhawk",
+      "category": "Business Banking & Expense",
+      "hq": "Sofia, Bulgaria (offices in London, Berlin, Barcelona, Amsterdam)",
+      "founded": 2018,
+      "asia": "limited",
+      "asiaNote": "Europe-focused; no significant Asia presence",
+      "sponsorship": "likely",
+      "sponsorshipNote": "From Isu's fintech sponsor list (9-10 Dec 2026): 18 English roles in Bulgaria; visa/relocation mentioned (6 across all); posts roles with 'relocation to Sofia'. Being able to sponsor doesn't mean every role is open to it; check the ad.",
+      "note": "Spend management with corporate cards.",
+      "url": "https://job-boards.greenhouse.io/payhawkio",
+      "openStatus": "none",
+      "openRoles": [],
+      "openNote": "Greenhouse board 'payhawkio' (75 roles on 2026-12-10). Checked live by ProPath (see ats); the first live check sets the real status. Added from Isu's fintech list (tier 1), 2026-12-10.",
+      "ats": {
+        "type": "greenhouse",
+        "slug": "payhawkio"
+      }
+    },
+    {
+      "region": "Europe/UK",
+      "name": "Prima",
+      "slug": "prima",
+      "category": "Insurtech",
+      "hq": "Milan, Italy",
+      "founded": 2015,
+      "asia": "limited",
+      "asiaNote": "Italy, Spain and UK",
+      "sponsorship": "likely",
+      "sponsorshipNote": "From Isu's fintech sponsor list (9-10 Dec 2026): 33 roles in Italy (32 English); visa/relocation mentioned in 1. Being able to sponsor doesn't mean every role is open to it; check the ad.",
+      "note": "Online car insurance.",
+      "url": "https://jobs.eu.lever.co/prima",
+      "openStatus": "none",
+      "openRoles": [],
+      "openNote": "Lever (EU) board 'prima' (90 roles on 2026-12-10). Checked live by ProPath (see ats); the first live check sets the real status. Added from Isu's fintech list (tier 1), 2026-12-10.",
+      "ats": {
+        "type": "lever",
+        "slug": "prima",
+        "region": "eu"
+      },
+      "match": {
+        "aliases": [
+          "Prima Assicurazioni"
+        ]
+      }
+    },
+    {
+      "region": "Europe/UK",
+      "name": "Satispay",
+      "slug": "satispay",
+      "category": "Payments & Transfers",
+      "hq": "Milan, Italy",
+      "founded": 2013,
+      "asia": "limited",
+      "asiaNote": "Europe-focused; no significant Asia presence",
+      "sponsorship": "likely",
+      "sponsorshipNote": "From Isu's fintech sponsor list (9-10 Dec 2026): 60 English roles in Italy; visa/relocation mentioned in 54. Being able to sponsor doesn't mean every role is open to it; check the ad.",
+      "note": "Mobile payments network for consumers and merchants.",
+      "url": "https://jobs.ashbyhq.com/satispay",
+      "openStatus": "none",
+      "openRoles": [],
+      "openNote": "Ashby board 'satispay' (80 roles on 2026-12-10). Checked live by ProPath (see ats); the first live check sets the real status. Added from Isu's fintech list (tier 1), 2026-12-10.",
+      "ats": {
+        "type": "ashby",
+        "slug": "satispay"
+      }
+    },
+    {
+      "region": "APAC",
+      "name": "Xendit",
+      "slug": "xendit",
+      "category": "Payments & Transfers",
+      "hq": "Jakarta, Indonesia",
+      "founded": 2015,
+      "asia": "strong",
+      "asiaNote": "Singapore, Malaysia, Philippines, Thailand, Indonesia",
+      "sponsorship": "likely",
+      "sponsorshipNote": "From Isu's fintech sponsor list (9-10 Dec 2026): 10 English roles in Singapore incl. Product Director; visa/relocation mentioned in 1. Being able to sponsor doesn't mean every role is open to it; check the ad.",
+      "note": "Payments infrastructure across Southeast Asia.",
+      "url": "https://job-boards.greenhouse.io/xendit",
+      "openStatus": "none",
+      "openRoles": [],
+      "openNote": "Greenhouse board 'xendit' (18 roles on 2026-12-10). Checked live by ProPath (see ats); the first live check sets the real status. Added from Isu's fintech list (tier 1), 2026-12-10.",
+      "ats": {
+        "type": "greenhouse",
+        "slug": "xendit"
+      }
+    },
+    {
+      "region": "APAC",
+      "name": "Bowtie",
+      "slug": "bowtie",
+      "category": "Insurtech",
+      "hq": "Hong Kong",
+      "founded": 2018,
+      "asia": "strong",
+      "asiaNote": "Hong Kong only",
+      "sponsorship": "likely",
+      "sponsorshipNote": "From Isu's fintech sponsor list (9-10 Dec 2026): 40 English roles in Hong Kong; visa/relocation mentioned in 32. Being able to sponsor doesn't mean every role is open to it; check the ad.",
+      "note": "Hong Kong's first virtual insurer.",
+      "url": "https://bowtie.teamtailor.com/jobs",
+      "openStatus": "none",
+      "openRoles": [],
+      "openNote": "Teamtailor board 'bowtie' (40 roles on 2026-12-10). Checked live by ProPath (see ats); the first live check sets the real status. Added from Isu's fintech list (tier 1), 2026-12-10.",
+      "ats": {
+        "type": "teamtailor",
+        "slug": "bowtie"
+      },
+      "match": {
+        "aliases": [
+          "Bowtie Life Insurance"
+        ]
+      }
+    },
+    {
+      "region": "APAC",
+      "name": "Paidy",
+      "slug": "paidy",
+      "category": "Payments & Transfers",
+      "hq": "Tokyo, Japan",
+      "founded": 2008,
+      "asia": "strong",
+      "asiaNote": "Japan only",
+      "sponsorship": "uncertain",
+      "sponsorshipNote": "From Isu's fintech sponsor list (9-10 Dec 2026): English job ads on its Greenhouse board. Being able to sponsor doesn't mean every role is open to it; check the ad.",
+      "note": "Japan's leading buy-now-pay-later; part of PayPal since 2021.",
+      "url": "https://paidy.com/",
+      "openStatus": "uncertain",
+      "openRoles": [],
+      "openNote": "Job sites only: its Greenhouse board no longer answers (404 on 2026-12-10), so its roles come through LI, IN and talent hubs matches. Added from Isu's fintech list (tier 1), 2026-12-10.",
+      "ats": {
+        "type": "unknown"
+      },
+      "match": {
+        "aliases": [
+          "Paidy"
+        ]
+      }
+    },
+    {
+      "region": "APAC",
+      "name": "KOMOJU (Degica)",
+      "slug": "komoju",
+      "category": "Payments & Transfers",
+      "hq": "Tokyo, Japan",
+      "founded": 2005,
+      "asia": "strong",
+      "asiaNote": "Japan and wider APAC",
+      "sponsorship": "uncertain",
+      "sponsorshipNote": "From Isu's fintech sponsor list (9-10 Dec 2026): Listed by Japan Dev as a visa sponsor and on Relocate.me. Being able to sponsor doesn't mean every role is open to it; check the ad.",
+      "note": "Payment gateway for Japan and Asia.",
+      "url": "https://apply.workable.com/komoju/",
+      "openStatus": "none",
+      "openRoles": [],
+      "openNote": "Workable board 'komoju'. Checked live by ProPath (see ats); the first live check sets the real status. Added from Isu's fintech list (tier 1), 2026-12-10.",
+      "ats": {
+        "type": "workable",
+        "slug": "komoju"
+      },
+      "match": {
+        "aliases": [
+          "KOMOJU",
+          "Degica"
+        ]
+      }
+    },
+    {
+      "region": "APAC",
+      "name": "Money Forward",
+      "slug": "money-forward",
+      "category": "Accounting & Business Software",
+      "hq": "Tokyo, Japan",
+      "founded": 2012,
+      "asia": "strong",
+      "asiaNote": "Japan and Vietnam",
+      "sponsorship": "uncertain",
+      "sponsorshipNote": "From Isu's fintech sponsor list (9-10 Dec 2026): Listed by Japan Dev as a visa sponsor; English roles (some require Japanese). Being able to sponsor doesn't mean every role is open to it; check the ad.",
+      "note": "Personal finance and cloud accounting software; hires English-speaking roles.",
+      "url": "https://recruit.moneyforward.com/en",
+      "openStatus": "uncertain",
+      "openRoles": [],
+      "openNote": "Job sites only: its jobs sit on HRMOS, which ProPath can't read, so its roles come through LI, IN and talent hubs matches. Added from Isu's fintech list (tier 1), 2026-12-10.",
+      "ats": {
+        "type": "unknown"
+      },
+      "match": {
+        "aliases": [
+          "Money Forward, Inc."
+        ]
+      }
+    },
+    {
+      "region": "APAC",
+      "name": "Moneytree",
+      "slug": "moneytree",
+      "category": "Banking Infrastructure",
+      "hq": "Tokyo, Japan",
+      "founded": 2012,
+      "asia": "strong",
+      "asiaNote": "Japan and Australia",
+      "sponsorship": "uncertain",
+      "sponsorshipNote": "From Isu's fintech sponsor list (9-10 Dec 2026): Listed by Japan Dev as a visa sponsor. Being able to sponsor doesn't mean every role is open to it; check the ad.",
+      "note": "Personal finance app and open-banking data platform.",
+      "url": "https://japan-dev.com/companies/moneytree",
+      "openStatus": "uncertain",
+      "openRoles": [],
+      "openNote": "Job sites only: its Lever board no longer answers (404 on 2026-12-10), so its roles come through LI, IN and talent hubs matches. Added from Isu's fintech list (tier 1), 2026-12-10.",
+      "ats": {
+        "type": "unknown"
+      },
+      "match": {
+        "aliases": [
+          "Moneytree KK"
+        ]
+      }
+    },
+    {
+      "region": "APAC",
+      "name": "PayPay",
+      "slug": "paypay",
+      "category": "Payments & Transfers",
+      "hq": "Tokyo, Japan",
+      "founded": 2018,
+      "asia": "strong",
+      "asiaNote": "Japan only",
+      "sponsorship": "uncertain",
+      "sponsorshipNote": "From Isu's fintech sponsor list (9-10 Dec 2026): Listed by Japan Dev as a visa sponsor (also PayPay Card & PayPay Securities); listed on Relocate.me. Being able to sponsor doesn't mean every role is open to it; check the ad.",
+      "note": "Japan's largest QR-code payments app.",
+      "url": "https://job-boards.greenhouse.io/paypay",
+      "openStatus": "none",
+      "openRoles": [],
+      "openNote": "Greenhouse board 'paypay' (88 roles on 2026-12-10). Checked live by ProPath (see ats); the first live check sets the real status. Added from Isu's fintech list (tier 1), 2026-12-10.",
+      "ats": {
+        "type": "greenhouse",
+        "slug": "paypay"
       }
     }
   ]
