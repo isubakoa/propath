@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T11:49:46Z",
+  "generatedAt": "2026-12-10T14:40:09Z",
   "companies": {
     "adyen": {
       "roles": [
@@ -678,7 +678,7 @@
         {
           "title": "Web designer",
           "location": "Sylvan Lake, Canada",
-          "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50782511;jsessionid=AB935C9127C53F9464CC2B92523F8C29.jobsearch74",
+          "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50782511;jsessionid=1DB68AD8B73731727C18E2AB71675575.jobsearch76",
           "postedDate": "2026-11-22",
           "source": "jobbank",
           "sources": [
@@ -1029,6 +1029,20 @@
         "lastSeenAt": "2026-12-10"
       },
       {
+        "employer": "Mentimeter AB (publ)",
+        "market": "Sweden",
+        "title": "Product Designer, Growth Acquisition",
+        "location": "STOCKHOLM, Sweden",
+        "url": "https://arbetsformedlingen.se/platsbanken/annonser/31837302",
+        "postedDate": "2026-12-10",
+        "source": "arbetsformedlingen",
+        "sources": [
+          "arbetsformedlingen"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-12-10"
+      },
+      {
         "employer": "Framna Sweden AB",
         "market": "Sweden",
         "title": "Product Designer",
@@ -1217,7 +1231,7 @@
         "market": "Canada",
         "title": "product designer",
         "location": "Saanichton, Canada",
-        "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50855613;jsessionid=8806B9DE907A49FD14C3346FB41C6E84.jobsearch76",
+        "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50855613;jsessionid=C4D7A6010F4ECBC6ED0CA2140852EBFF.jobsearch75",
         "postedDate": "2026-12-03",
         "source": "jobbank",
         "sources": [
@@ -1918,7 +1932,7 @@
         "market": "Canada",
         "title": "product designer",
         "location": "Onward Willow, Canada",
-        "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50867940;jsessionid=8806B9DE907A49FD14C3346FB41C6E84.jobsearch76",
+        "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50867940;jsessionid=C4D7A6010F4ECBC6ED0CA2140852EBFF.jobsearch75",
         "postedDate": "2026-11-28",
         "source": "jobbank",
         "sources": [
@@ -3692,7 +3706,7 @@
         "market": "Canada",
         "title": "product designer",
         "location": "Toronto, Canada",
-        "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50720755;jsessionid=AB935C9127C53F9464CC2B92523F8C29.jobsearch74",
+        "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50720755;jsessionid=1DB68AD8B73731727C18E2AB71675575.jobsearch76",
         "postedDate": "2026-11-13",
         "source": "jobbank",
         "sources": [
@@ -5452,7 +5466,7 @@
         "market": "Canada",
         "title": "product designer",
         "location": "Wingham, Canada",
-        "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50307941;jsessionid=354B23B44DCBC978748A58D49C8BD04D.jobsearch75",
+        "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50307941;jsessionid=192DC288E1CB7D6101B584876306C06C.jobsearch74",
         "postedDate": "2026-09-17",
         "source": "jobbank",
         "sources": [
@@ -6319,7 +6333,7 @@
         "name": "Work in South Holland",
         "country": "Netherlands",
         "url": "https://jobs.workinsouthholland.nl/jobs",
-        "rows": 558,
+        "rows": 569,
         "pages": 47,
         "total": null,
         "error": null
@@ -6339,8 +6353,8 @@
         "name": "Make it in the North",
         "country": "Netherlands",
         "url": "https://www.makeitinthenorth.nl/jobs/",
-        "rows": 132,
-        "pages": 13,
+        "rows": 130,
+        "pages": 12,
         "total": null,
         "error": null
       },
@@ -6389,9 +6403,9 @@
         "name": "Work in Austria",
         "country": "Austria",
         "url": "https://www.workinaustria.com/en/employees/jobs",
-        "rows": 708,
+        "rows": 709,
         "pages": 8,
-        "total": 708,
+        "total": 709,
         "error": null
       },
       {
@@ -6399,9 +6413,9 @@
         "name": "Workindenmark",
         "country": "Denmark",
         "url": "https://workindenmark.jobnet.dk/find-job",
-        "rows": 1697,
-        "pages": 17,
-        "total": 1697,
+        "rows": 1721,
+        "pages": 18,
+        "total": 1721,
         "error": null
       },
       {
@@ -6409,7 +6423,7 @@
         "name": "Arbetsf\u00f6rmedlingen",
         "country": "Sweden",
         "url": "https://arbetsformedlingen.se/platsbanken",
-        "rows": 357,
+        "rows": 360,
         "pages": 10,
         "total": null,
         "error": null
@@ -6422,7 +6436,7 @@
         "rows": 0,
         "pages": 0,
         "total": null,
-        "error": "page 1: no job list on the page (changed or blocked)"
+        "error": "page 1: HTTP 404"
       },
       {
         "id": "gothenburg",
@@ -6439,7 +6453,7 @@
         "name": "NAV arbeidsplassen",
         "country": "Norway",
         "url": "https://arbeidsplassen.nav.no/stillinger?v=6&workLanguage=Engelsk",
-        "rows": 294,
+        "rows": 297,
         "pages": 21,
         "total": null,
         "error": null
@@ -6449,9 +6463,9 @@
         "name": "Hire Helsinki",
         "country": "Finland",
         "url": "https://www.myhelsinki.fi/hire-helsinki/",
-        "rows": 675,
+        "rows": 676,
         "pages": 14,
-        "total": 675,
+        "total": 676,
         "error": null
       },
       {
@@ -6459,9 +6473,9 @@
         "name": "Work in Finland",
         "country": "Finland",
         "url": "https://www.workinfinland.com/en/jobs",
-        "rows": 1214,
+        "rows": 1218,
         "pages": 13,
-        "total": 1214,
+        "total": 1218,
         "error": null
       },
       {
@@ -6489,7 +6503,7 @@
         "name": "Jobsplus",
         "country": "Malta",
         "url": "https://jobsplus.gov.mt/vacancy",
-        "rows": 18,
+        "rows": 19,
         "pages": 2,
         "total": null,
         "error": "'ux' page 1: no vacancy list in the answer (changed or blocked)"
@@ -6519,9 +6533,9 @@
         "name": "JobsIreland",
         "country": "Ireland",
         "url": "https://jobsireland.ie/search-jobs",
-        "rows": 4272,
+        "rows": 4308,
         "pages": 5,
-        "total": 4272,
+        "total": 4308,
         "error": null
       }
     ],
@@ -6549,5 +6563,5 @@
       "Bulgaria"
     ]
   },
-  "checkedAt": "2026-12-10T11:36:29Z"
+  "checkedAt": "2026-12-10T14:27:17Z"
 }
