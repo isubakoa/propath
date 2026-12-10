@@ -747,7 +747,7 @@
       "sponsorshipNote": "Established employer — the UK Skilled Worker visa or an EU Blue Card / national work-permit route is the standard path for specialist design hires at firms this size. Not individually checked against an official sponsor registry (bulk verification wasn't feasible in this environment).",
       "note": "Composable core-banking SaaS powering many neobanks worldwide.",
       "url": "https://mambu.com/en/careers",
-      "openStatus": "uncertain",
+      "openStatus": "none",
       "openRoles": [],
       "openNote": "Mambu's iCIMS board answers GitHub's servers with a 'confirm you are human' check (405, since 2026-11-16), so Mambu is covered through job-site and talent hubs matches only (moved 2026-11-28).",
       "ats": {
@@ -963,7 +963,7 @@
       "sponsorshipNote": "Established employer — the UK Skilled Worker visa or an EU Blue Card / national work-permit route is the standard path for specialist design hires at firms this size. Not individually checked against an official sponsor registry (bulk verification wasn't feasible in this environment).",
       "note": "Eurozone's largest bank by assets.",
       "url": "https://group.bnpparibas/en/careers",
-      "openStatus": "uncertain",
+      "openStatus": "none",
       "openRoles": [
         {
           "id": "bnp-paribas-r0",
@@ -3026,7 +3026,7 @@
       "sponsorshipNote": "Malaysia's Employment Pass is the standard route for skilled/managerial hires at firms this size (Singapore roles would use Singapore's EP instead). Not individually verified against official records.",
       "note": "Malayan Banking Berhad (Maybank) is Malaysia and SEA's largest banking group, spanning consumer, commercial, investment banking and insurance across the region.",
       "url": "https://www.maybank.com/en/careers.page",
-      "openStatus": "uncertain",
+      "openStatus": "none",
       "openRoles": [],
       "openNote": "RE-CONFIRMED (2026-09): maybankjobs.com is still the live board, no sign of a platform migration. Found the real board — maybankjobs.com, a dedicated AngularJS jobs portal (the old careers.page URL now 404s) — and ran a live 'design' search directly on it: zero results, and 'product' returns exactly one, a Product (Unsecured Credit) role in Singapore, not product/UX design. Genuinely double-blocked from automation though: its search API (POST /api/v1/searchjobs) sits behind Distil/Imperva bot-protection that returns the empty app shell to a plain stateless request, and even a real browser can't help via this project's current scraper — job cards have no `<a href>` at all, only an Angular `ng-click=\"viewJob(job.id)\"` handler, the same click-only pattern that makes Hang Seng Bank and Mubadala unreachable. Same bucket as those two: would need a click-simulation rewrite of the scraper, not just a new adapter. RE-TRIED WITH A REAL BROWSER (2026-09-17): the Incapsula challenge page (visibly a '97%...checking your browser' interstitial) does resolve for an actual browser and the site loads through to a working search box. Ran both 'design' and 'user experience' keyword searches directly through the UI (not guessed URLs) — both returned a clean, real 'No Jobs Found' from the live /api/v1/searchjobs endpoint (200 OK, {\"totalCount\":0}), so this is now a confirmed, current zero rather than an unverifiable blocked state. Still not automatable for ongoing checks, though: check.php's stateless single-request fetch has no way to pass Incapsula's browser challenge, so this zero-result snapshot can't be kept fresh without a real, JS-executing scraping session — genuinely the same tooling gap as before, just with today's answer now independently confirmed rather than assumed.",
       "ats": {
@@ -3330,7 +3330,7 @@
       "sponsorshipNote": "Huge, long-established multinational employer with standard visa sponsorship pathways in Germany (EU Blue Card), Singapore (EP) and other hubs; this is a heuristic, not an individual registry check.",
       "note": "German enterprise software giant (ERP/cloud) with a large in-house UX org (SAP Fiori design language, SAP AppHaus network); genuine enterprise design leadership tracks exist and are relevant to a Director-level candidate from finance/enterprise backgrounds.",
       "url": "https://jobs.sap.com/",
-      "openStatus": "uncertain",
+      "openStatus": "none",
       "openRoles": [
         {
           "id": "sap-r0",
@@ -7861,7 +7861,7 @@
       "sponsorshipNote": "Established employer — Singapore's Employment Pass (or the home country's work-permit route) is the standard path for specialist design hires at firms this size. Not individually checked.",
       "note": "French universal bank; corporate and investment banking hub in Singapore.",
       "url": "https://careers.societegenerale.com/",
-      "openStatus": "uncertain",
+      "openStatus": "none",
       "openRoles": [],
       "openNote": "careers.societegenerale.com searches through its own proxy (search-proxy.php) in front of an SG Markets API that needs an OAuth token; the page itself carries no titles (2026-10-30). Covered through job-site matches.",
       "ats": {
@@ -9031,7 +9031,7 @@
       "sponsorshipNote": "From Isu's fintech sponsor list (9-10 Dec 2026): IND recognised sponsor (Dec 2026): Riverty Services Netherlands B.V.. Being able to sponsor doesn't mean every role is open to it; check the ad.",
       "note": "Bertelsmann's buy-now-pay-later and payments business (formerly Arvato Financial Solutions); regularly hires UX designers.",
       "url": "https://jobsearch.createyourowncareer.com/Riverty/",
-      "openStatus": "uncertain",
+      "openStatus": "none",
       "openRoles": [],
       "openNote": "Job sites only: its jobs sit on Bertelsmann's SuccessFactors career site, so its roles come through LI, IN and talent hubs matches. Added from Isu's fintech list (tier 1), 2026-12-10.",
       "ats": {
@@ -9103,7 +9103,7 @@
       "sponsorshipNote": "From Isu's fintech sponsor list (9-10 Dec 2026): IND recognised sponsor (Dec 2026): flatex DEGIRO Bank Dutch Branch. Being able to sponsor doesn't mean every role is open to it; check the ad.",
       "note": "Online brokerage group behind flatex and DEGIRO.",
       "url": "https://jobs.flatexdegiro.com/",
-      "openStatus": "uncertain",
+      "openStatus": "none",
       "openRoles": [],
       "openNote": "Job sites only: its jobs sit on a SuccessFactors career site, so its roles come through LI, IN and talent hubs matches. Added from Isu's fintech list (tier 1), 2026-12-10.",
       "ats": {
@@ -9151,7 +9151,7 @@
       "sponsorshipNote": "From Isu's fintech sponsor list (9-10 Dec 2026): IND recognised sponsor (Dec 2026): Saxo Bank A/S; UK Home Office register (9 Dec 2026): Saxo Capital Markets UK Ltd – Skilled Worker, GBM; SIRI Fast-track certified company: Saxo Bank A/S. Being able to sponsor doesn't mean every role is open to it; check the ad.",
       "note": "Online investment bank and trading platform.",
       "url": "https://www.home.saxo/careers",
-      "openStatus": "uncertain",
+      "openStatus": "none",
       "openRoles": [],
       "openNote": "Job sites only: its jobs sit on its own career site, not a public job platform, so its roles come through LI, IN and talent hubs matches. Added from Isu's fintech list (tier 1), 2026-12-10.",
       "ats": {
@@ -9261,7 +9261,7 @@
       "sponsorshipNote": "From Isu's fintech sponsor list (9-10 Dec 2026): UK Home Office register (9 Dec 2026): ManyPets Ltd – Skilled Worker. Being able to sponsor doesn't mean every role is open to it; check the ad.",
       "note": "Pet insurance (formerly Bought By Many).",
       "url": "https://uk.indeed.com/cmp/Manypets/jobs",
-      "openStatus": "uncertain",
+      "openStatus": "none",
       "openRoles": [],
       "openNote": "Job sites only: no public job board found, so its roles come through LI, IN and talent hubs matches. Added from Isu's fintech list (tier 1), 2026-12-10.",
       "ats": {
@@ -9286,7 +9286,7 @@
       "sponsorshipNote": "From Isu's fintech sponsor list (9-10 Dec 2026): UK Home Office register (9 Dec 2026): Onfido Ltd – Skilled Worker, GBM. Being able to sponsor doesn't mean every role is open to it; check the ad.",
       "note": "AI identity verification; part of Entrust since 2024.",
       "url": "https://www.entrust.com/careers",
-      "openStatus": "uncertain",
+      "openStatus": "none",
       "openRoles": [],
       "openNote": "Job sites only: its jobs sit on Entrust's career site, so its roles come through LI, IN and talent hubs matches. Added from Isu's fintech list (tier 1), 2026-12-10.",
       "ats": {
@@ -9422,7 +9422,7 @@
       "sponsorshipNote": "From Isu's fintech sponsor list (9-10 Dec 2026): UK Home Office register (9 Dec 2026): Cleo AI Ltd – Skilled Worker. Being able to sponsor doesn't mean every role is open to it; check the ad.",
       "note": "AI money assistant app.",
       "url": "https://web.meetcleo.com/careers",
-      "openStatus": "uncertain",
+      "openStatus": "none",
       "openRoles": [],
       "openNote": "Job sites only: its Greenhouse board no longer answers (404 on 2026-12-10), so its roles come through LI, IN and talent hubs matches. Added from Isu's fintech list (tier 1), 2026-12-10.",
       "ats": {
@@ -9515,7 +9515,7 @@
       "sponsorshipNote": "From Isu's fintech sponsor list (9-10 Dec 2026): UK Home Office register (9 Dec 2026): Marqeta UK Ltd – Skilled Worker, GBM. Being able to sponsor doesn't mean every role is open to it; check the ad.",
       "note": "Modern card-issuing platform.",
       "url": "https://www.marqeta.com/company/careers",
-      "openStatus": "uncertain",
+      "openStatus": "none",
       "openRoles": [],
       "openNote": "Job sites only: its Greenhouse board no longer answers (404 on 2026-12-10), so its roles come through LI, IN and talent hubs matches. Added from Isu's fintech list (tier 1), 2026-12-10.",
       "ats": {
@@ -9535,7 +9535,7 @@
       "sponsorshipNote": "From Isu's fintech sponsor list (9-10 Dec 2026): UK Home Office register (9 Dec 2026): Monument Bank Limited – Skilled Worker. Being able to sponsor doesn't mean every role is open to it; check the ad.",
       "note": "Digital bank for the mass affluent.",
       "url": "https://builtinlondon.uk/company/monument-bank",
-      "openStatus": "uncertain",
+      "openStatus": "none",
       "openRoles": [],
       "openNote": "Job sites only: no public job board found, so its roles come through LI, IN and talent hubs matches. Added from Isu's fintech list (tier 1), 2026-12-10.",
       "ats": {
@@ -9829,7 +9829,7 @@
       "sponsorshipNote": "From Isu's fintech sponsor list (9-10 Dec 2026): UK Home Office register (9 Dec 2026): Ramp Swaps Limited – Skilled Worker. Being able to sponsor doesn't mean every role is open to it; check the ad.",
       "note": "Crypto on- and off-ramp for apps and wallets.",
       "url": "https://builtin.com/company/ramp-network/jobs",
-      "openStatus": "uncertain",
+      "openStatus": "none",
       "openRoles": [],
       "openNote": "Job sites only: its Greenhouse board no longer answers (404 on 2026-12-10), so its roles come through LI, IN and talent hubs matches. Added from Isu's fintech list (tier 1), 2026-12-10.",
       "ats": {
@@ -10533,7 +10533,7 @@
       "sponsorshipNote": "From Isu's fintech sponsor list (9-10 Dec 2026): English job ads on its Greenhouse board. Being able to sponsor doesn't mean every role is open to it; check the ad.",
       "note": "Japan's leading buy-now-pay-later; part of PayPal since 2021.",
       "url": "https://paidy.com/",
-      "openStatus": "uncertain",
+      "openStatus": "none",
       "openRoles": [],
       "openNote": "Job sites only: its Greenhouse board no longer answers (404 on 2026-12-10), so its roles come through LI, IN and talent hubs matches. Added from Isu's fintech list (tier 1), 2026-12-10.",
       "ats": {
@@ -10585,7 +10585,7 @@
       "sponsorshipNote": "From Isu's fintech sponsor list (9-10 Dec 2026): Listed by Japan Dev as a visa sponsor; English roles (some require Japanese). Being able to sponsor doesn't mean every role is open to it; check the ad.",
       "note": "Personal finance and cloud accounting software; hires English-speaking roles.",
       "url": "https://recruit.moneyforward.com/en",
-      "openStatus": "uncertain",
+      "openStatus": "none",
       "openRoles": [],
       "openNote": "Job sites only: its jobs sit on HRMOS, which ProPath can't read, so its roles come through LI, IN and talent hubs matches. Added from Isu's fintech list (tier 1), 2026-12-10.",
       "ats": {
@@ -10610,7 +10610,7 @@
       "sponsorshipNote": "From Isu's fintech sponsor list (9-10 Dec 2026): Listed by Japan Dev as a visa sponsor. Being able to sponsor doesn't mean every role is open to it; check the ad.",
       "note": "Personal finance app and open-banking data platform.",
       "url": "https://japan-dev.com/companies/moneytree",
-      "openStatus": "uncertain",
+      "openStatus": "none",
       "openRoles": [],
       "openNote": "Job sites only: its Lever board no longer answers (404 on 2026-12-10), so its roles come through LI, IN and talent hubs matches. Added from Isu's fintech list (tier 1), 2026-12-10.",
       "ats": {
