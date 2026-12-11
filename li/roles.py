@@ -394,7 +394,7 @@ def result_urls(rows):
 
 def merge_and_prune(existing, fresh_roles, today_iso, fresh_open_market_roles=None, debug=False, keep_sources=None,
                     seen_urls=None, stats_out=None, markets=None):
-    cutoff = (datetime.now(timezone.utc) - timedelta(days=EXPIRY_DAYS)).strftime("%Y-%m-%d")
+    cutoff = (datetime.strptime(today_iso, "%Y-%m-%d") - timedelta(days=EXPIRY_DAYS)).strftime("%Y-%m-%d")
     fresh_open_market_roles = fresh_open_market_roles or {}
     seen_urls = seen_urls or set()
     placed = {(key, role.get("url")) for key, role in list(fresh_roles.values()) + list(fresh_open_market_roles.values())}
