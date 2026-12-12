@@ -1,20 +1,8 @@
 {
-  "generatedAt": "2026-12-11T20:32:36Z",
+  "generatedAt": "2026-12-12T10:54:37Z",
   "companies": {
     "adyen": {
       "roles": [
-        {
-          "title": "Tech Strategy & Program Manager",
-          "location": "Amsterdam, Netherlands",
-          "url": "https://boards.greenhouse.io/adyen/jobs/8276792",
-          "postedDate": "2026-11-25",
-          "source": "welcometonl",
-          "sources": [
-            "welcometonl"
-          ],
-          "sponsorshipSignal": [],
-          "lastSeenAt": "2026-11-27"
-        },
         {
           "title": "Product Manager - Business Intelligence and Data DevEx",
           "location": "Amsterdam, Netherlands",
@@ -37,7 +25,7 @@
             "welcometonl"
           ],
           "sponsorshipSignal": [],
-          "lastSeenAt": "2026-12-11"
+          "lastSeenAt": "2026-12-12"
         },
         {
           "title": "Product Design Manager, Unified Financial Platform",
@@ -61,7 +49,19 @@
             "welcometonl"
           ],
           "sponsorshipSignal": [],
-          "lastSeenAt": "2026-12-11"
+          "lastSeenAt": "2026-12-12"
+        },
+        {
+          "title": "Senior Product Designer - Checkout",
+          "location": "Amsterdam, Netherlands",
+          "url": "https://boards.greenhouse.io/adyen/jobs/8045285",
+          "postedDate": "2026-10-17",
+          "source": "welcometonl",
+          "sources": [
+            "welcometonl"
+          ],
+          "sponsorshipSignal": [],
+          "lastSeenAt": "2026-12-12"
         }
       ]
     },
@@ -78,7 +78,7 @@
             "southholland"
           ],
           "sponsorshipSignal": [],
-          "lastSeenAt": "2026-12-11"
+          "lastSeenAt": "2026-12-12"
         }
       ]
     },
@@ -95,7 +95,7 @@
             "brainport"
           ],
           "sponsorshipSignal": [],
-          "lastSeenAt": "2026-12-11"
+          "lastSeenAt": "2026-12-12"
         },
         {
           "title": "Senior Global Product Manager",
@@ -131,7 +131,7 @@
             "welcometonl"
           ],
           "sponsorshipSignal": [],
-          "lastSeenAt": "2026-12-11"
+          "lastSeenAt": "2026-12-12"
         },
         {
           "title": "Product Designer Digital X-ray Detectors",
@@ -143,7 +143,7 @@
             "welcometonl"
           ],
           "sponsorshipSignal": [],
-          "lastSeenAt": "2026-12-11"
+          "lastSeenAt": "2026-12-12"
         },
         {
           "title": "UX Telemetry Expert - Program, Research & Enablement",
@@ -156,19 +156,19 @@
             "brainport"
           ],
           "sponsorshipSignal": [],
-          "lastSeenAt": "2026-12-11"
+          "lastSeenAt": "2026-12-12"
         },
         {
           "title": "Senior Product Designer Shaving",
           "location": "Amsterdam, Netherlands",
-          "url": "https://www.careers.philips.com/global/en/job/594050",
+          "url": "https://www.careers.philips.com/na/en/job/594050",
           "postedDate": "2026-12-01",
           "source": "welcometonl",
           "sources": [
             "welcometonl"
           ],
           "sponsorshipSignal": [],
-          "lastSeenAt": "2026-12-11"
+          "lastSeenAt": "2026-12-12"
         }
       ]
     },
@@ -184,19 +184,7 @@
             "welcometonl"
           ],
           "sponsorshipSignal": [],
-          "lastSeenAt": "2026-12-11"
-        },
-        {
-          "title": "Product Cybersecurity Architect (f/m/d)",
-          "location": "Denmark",
-          "url": "https://dk.linkedin.com/jobs/view/product-cybersecurity-architect-f-m-d-at-siemens-energy-4481323389?refId=SiN6BxRpmYLpqlyhyYB0kw%3D%3D&trackingId=7K0kkUzEeVILX6Lgu3Wk9w%3D%3D",
-          "postedDate": "2026-10-29",
-          "source": "workindenmark",
-          "sources": [
-            "workindenmark"
-          ],
-          "sponsorshipSignal": [],
-          "lastSeenAt": "2026-11-27"
+          "lastSeenAt": "2026-12-12"
         },
         {
           "title": "Product Integrity Program Manager",
@@ -228,50 +216,6 @@
         }
       ]
     },
-    "tabby": {
-      "roles": [
-        {
-          "title": "Product Marketing Specialist",
-          "location": "Netherlands",
-          "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/USA-NC-Cary/Product-Marketing-Specialist_JR00053527",
-          "postedDate": "2026-11-18",
-          "source": "welcometonl",
-          "sources": [
-            "welcometonl"
-          ],
-          "sponsorshipSignal": [],
-          "lastSeenAt": "2026-11-27"
-        },
-        {
-          "title": "Technical Design & Promotion Specialist",
-          "location": "Netherlands",
-          "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/USA-NC-Cary/Technical-Design---Promotion-Specialist_JR00053530-1",
-          "postedDate": "2026-11-18",
-          "source": "welcometonl",
-          "sources": [
-            "welcometonl"
-          ],
-          "sponsorshipSignal": [],
-          "lastSeenAt": "2026-11-27"
-        }
-      ]
-    },
-    "intel": {
-      "roles": [
-        {
-          "title": "Data Visualization Designer",
-          "location": "Utrecht, Netherlands",
-          "url": "https://intellerts.com/2021-careers#a7c52546eop9x6obdvujyc8jv&:~:text=Data%20Visualization%20Designer",
-          "postedDate": "2026-08-28",
-          "source": "welcometonl",
-          "sources": [
-            "welcometonl"
-          ],
-          "sponsorshipSignal": [],
-          "lastSeenAt": "2026-11-27"
-        }
-      ]
-    },
     "robeco": {
       "roles": [
         {
@@ -300,7 +244,7 @@
             "brainport"
           ],
           "sponsorshipSignal": [],
-          "lastSeenAt": "2026-12-11"
+          "lastSeenAt": "2026-12-12"
         },
         {
           "title": "Experienced Computer Systems Platform Designer",
@@ -312,7 +256,7 @@
             "brainport"
           ],
           "sponsorshipSignal": [],
-          "lastSeenAt": "2026-12-11"
+          "lastSeenAt": "2026-12-12"
         },
         {
           "title": "UX / UI Designer",
@@ -324,7 +268,7 @@
             "brainport"
           ],
           "sponsorshipSignal": [],
-          "lastSeenAt": "2026-12-11"
+          "lastSeenAt": "2026-12-12"
         },
         {
           "title": "Handling and Transport designer",
@@ -336,7 +280,7 @@
             "brainport"
           ],
           "sponsorshipSignal": [],
-          "lastSeenAt": "2026-12-11"
+          "lastSeenAt": "2026-12-12"
         },
         {
           "title": "Embedded Software Designer",
@@ -348,7 +292,7 @@
             "brainport"
           ],
           "sponsorshipSignal": [],
-          "lastSeenAt": "2026-12-11"
+          "lastSeenAt": "2026-12-12"
         }
       ]
     },
@@ -358,13 +302,13 @@
           "title": "Senior Product Manager, Google Design Platform (Product Owner)",
           "location": "Munich, Germany",
           "url": "https://europa.eu/eures/portal/jv-se/jv-details/MTc0ODYtNzk1NzgxMzU3ODMxODcxNDItUyAx?jvDisplayLanguage=de",
-          "postedDate": "2026-12-11",
+          "postedDate": "2026-12-12",
           "source": "makeitinmunich",
           "sources": [
             "makeitinmunich"
           ],
           "sponsorshipSignal": [],
-          "lastSeenAt": "2026-12-11"
+          "lastSeenAt": "2026-12-12"
         },
         {
           "title": "Senior Product Manager, Geo Auto Data Platform",
@@ -382,13 +326,13 @@
           "title": "Senior UX Designer, Chrome",
           "location": "Bavaria, Germany",
           "url": "https://www.adzuna.de/details/5923540742",
-          "postedDate": "2026-12-11",
+          "postedDate": "2026-12-12",
           "source": "makeitinmunich",
           "sources": [
             "makeitinmunich"
           ],
           "sponsorshipSignal": [],
-          "lastSeenAt": "2026-12-11"
+          "lastSeenAt": "2026-12-12"
         },
         {
           "title": "UX Design Strategic Lead",
@@ -458,25 +402,25 @@
           "title": "Praktikant UX/UI Design f\u00fcr interne Applikationen (w/m/x)",
           "location": "Bavaria, Germany",
           "url": "https://www.jobstairs.de/stellenangebot-praktikant-uxui-design-fuer-interne-applikationen-wmx-bmw-ag-80809-muenchen--2427388.html",
-          "postedDate": "2026-12-11",
+          "postedDate": "2026-12-12",
           "source": "makeitinmunich",
           "sources": [
             "makeitinmunich"
           ],
           "sponsorshipSignal": [],
-          "lastSeenAt": "2026-12-11"
+          "lastSeenAt": "2026-12-12"
         },
         {
           "title": "Werkstudent UI/UX-Validierung und E/E-Funktionsabsicherung (w/m/x)",
           "location": "Munich, Germany",
           "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12462-1662556-1-S",
-          "postedDate": "2026-12-11",
+          "postedDate": "2026-12-12",
           "source": "makeitinmunich",
           "sources": [
             "makeitinmunich"
           ],
           "sponsorshipSignal": [],
-          "lastSeenAt": "2026-12-11"
+          "lastSeenAt": "2026-12-12"
         }
       ]
     },
@@ -486,13 +430,13 @@
           "title": "Senior UX/UI Designer - Online Banking (all genders) - Inklusiver Job",
           "location": "Bavaria, Germany",
           "url": "https://www.adzuna.de/details/5921753378",
-          "postedDate": "2026-12-11",
+          "postedDate": "2026-12-12",
           "source": "makeitinmunich",
           "sources": [
             "makeitinmunich"
           ],
           "sponsorshipSignal": [],
-          "lastSeenAt": "2026-12-11"
+          "lastSeenAt": "2026-12-12"
         }
       ]
     },
@@ -509,22 +453,6 @@
           ],
           "sponsorshipSignal": [],
           "lastSeenAt": "2026-11-30"
-        }
-      ]
-    },
-    "morgan-stanley": {
-      "roles": [
-        {
-          "title": "Talent Product Owner - Skills - Associate Director",
-          "location": "Denmark",
-          "url": "https://dk.linkedin.com/jobs/view/talent-product-owner-skills-associate-director-at-ey-4459971122?refId=O4DYSrECF9RDfpqDOEZhXA%3D%3D&trackingId=r%2BfBl914cYVrnK6%2BzlRUhw%3D%3D",
-          "postedDate": "2026-10-30",
-          "source": "workindenmark",
-          "sources": [
-            "workindenmark"
-          ],
-          "sponsorshipSignal": [],
-          "lastSeenAt": "2026-11-27"
         }
       ]
     },
@@ -597,22 +525,6 @@
         }
       ]
     },
-    "euronext": {
-      "roles": [
-        {
-          "title": "Are you our next Product Manager?",
-          "location": "Oslo, Norway",
-          "url": "https://arbeidsplassen.nav.no/stillinger/stilling/4d30364e-e9ee-4ebf-a4c2-25b9d47451e2",
-          "postedDate": "2026-11-17",
-          "source": "nav",
-          "sources": [
-            "nav"
-          ],
-          "sponsorshipSignal": [],
-          "lastSeenAt": "2026-11-27"
-        }
-      ]
-    },
     "wise": {
       "roles": [
         {
@@ -647,13 +559,13 @@
           "title": "Praktikum im Bereich UI/UX - Design",
           "location": "Munich, Germany",
           "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/15986-REF302332S-014b7e3-S",
-          "postedDate": "2026-12-11",
+          "postedDate": "2026-12-12",
           "source": "makeitinmunich",
           "sources": [
             "makeitinmunich"
           ],
           "sponsorshipSignal": [],
-          "lastSeenAt": "2026-12-11"
+          "lastSeenAt": "2026-12-12"
         }
       ]
     },
@@ -669,7 +581,7 @@
             "workindenmark"
           ],
           "sponsorshipSignal": [],
-          "lastSeenAt": "2026-12-11"
+          "lastSeenAt": "2026-12-12"
         }
       ]
     },
@@ -678,14 +590,14 @@
         {
           "title": "Web designer",
           "location": "Sylvan Lake, Canada",
-          "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50782511;jsessionid=8E6E1435CABD275E2FFCEFEC7CE317B3.jobsearch75",
+          "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50782511;jsessionid=740D89400ECDF18BA0D14EF2FE856FA3.jobsearch76",
           "postedDate": "2026-11-22",
           "source": "jobbank",
           "sources": [
             "jobbank"
           ],
           "sponsorshipSignal": [],
-          "lastSeenAt": "2026-12-11"
+          "lastSeenAt": "2026-12-12"
         }
       ]
     },
@@ -701,7 +613,7 @@
             "southholland"
           ],
           "sponsorshipSignal": [],
-          "lastSeenAt": "2026-12-11"
+          "lastSeenAt": "2026-12-12"
         }
       ]
     }
@@ -714,13 +626,13 @@
         "title": "Technischer Product Designer (m/w/d) (Ingenieur/in - Maschinenbau)",
         "location": "Munich, Germany",
         "url": "https://europa.eu/eures/portal/jv-se/jv-details/MTQ5MzUtMDAwMTE5NTJfMDAxLVMgMQ?jvDisplayLanguage=de",
-        "postedDate": "2026-12-11",
+        "postedDate": "2026-12-12",
         "source": "makeitinmunich",
         "sources": [
           "makeitinmunich"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-11"
+        "lastSeenAt": "2026-12-12"
       },
       {
         "employer": "MVST GmbH",
@@ -728,13 +640,13 @@
         "title": "UX/UI Product Designer (m/f/d)",
         "location": "Munich, Germany",
         "url": "https://www.stepstone.de/stellenangebote--ux-ui-product-designer-m-f-d-80802-muenchen-mvst-gmbh--14838345-inline.html?cid=partner_jobnet___Y&adjust_t=1bbth7ql_1bjy99sm&adjust_campaign=partner_jobnet___Y",
-        "postedDate": "2026-12-11",
+        "postedDate": "2026-12-12",
         "source": "makeitinmunich",
         "sources": [
           "makeitinmunich"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-11"
+        "lastSeenAt": "2026-12-12"
       },
       {
         "employer": "HAT.tec GmbH",
@@ -742,13 +654,13 @@
         "title": "Werkstudent UI/UX Design mit Qt/QML-Fokus (m/w/d)",
         "location": "Bavaria, Germany",
         "url": "https://www.stepstone.de/stellenangebote--werkstudent-ui-ux-design-mit-qt-qml-fokus-m-w-d-neubiberg-hat-tec-gmbh--14759871-inline.html?cid=partner_jobnet___Y&adjust_t=1bbth7ql_1bjy99sm&adjust_campaign=partner_jobnet___Y",
-        "postedDate": "2026-12-11",
+        "postedDate": "2026-12-12",
         "source": "makeitinmunich",
         "sources": [
           "makeitinmunich"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-11"
+        "lastSeenAt": "2026-12-12"
       },
       {
         "employer": "HappyOps",
@@ -756,13 +668,13 @@
         "title": "Senior UX & Interaction Designer (m/w/d) | Industrial Software | Teilzeit",
         "location": "Bavaria, Germany",
         "url": "https://join.com/companies/happyops/14354897-senior-ux-und-interaction-designer-m-w-d-oder-industrial-software-oder-teilzeit?pid=a13795120131dbe48464",
-        "postedDate": "2026-12-11",
+        "postedDate": "2026-12-12",
         "source": "makeitinmunich",
         "sources": [
           "makeitinmunich"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-11"
+        "lastSeenAt": "2026-12-12"
       },
       {
         "employer": "Quantum-Systems",
@@ -770,13 +682,13 @@
         "title": "UX/UI Designer (m/f/d)",
         "location": "Bavaria, Germany",
         "url": "https://career.quantum-systems.com/l/en/o/uxui-designer-mfd?source=Indeed",
-        "postedDate": "2026-12-11",
+        "postedDate": "2026-12-12",
         "source": "makeitinmunich",
         "sources": [
           "makeitinmunich"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-11"
+        "lastSeenAt": "2026-12-12"
       },
       {
         "employer": "dental bauer GmbH",
@@ -784,13 +696,13 @@
         "title": "Senior UX-Designer (m/w/d) \u2013 befristet als Elternzeitvertretung (in Teilzeit mit mind. 50% m\u00f6glich)",
         "location": "Bavaria, Germany",
         "url": "https://www.stepstone.de/stellenangebote--senior-ux-designer-m-w-d-befristet-als-elternzeitvertretung-in-teilzeit-mit-mind-50-moeglich-muenchen-stuttgart-dental-bauer-gmbh--14741848-inline.html?cid=partner_jobnet___Y&adjust_t=1bbth7ql_1bjy99sm&adjust_ca=",
-        "postedDate": "2026-12-11",
+        "postedDate": "2026-12-12",
         "source": "makeitinmunich",
         "sources": [
           "makeitinmunich"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-11"
+        "lastSeenAt": "2026-12-12"
       },
       {
         "employer": "FLUID Design GmbH",
@@ -798,13 +710,13 @@
         "title": "Senior UX Designer - Interaction & Visual Design (m/f/d)",
         "location": "Bavaria, Germany",
         "url": "https://www.stepstone.de/stellenangebote--senior-ux-designer-interaction-visual-design-m-f-d-munich-fluid-design-gmbh--12915559-inline.html?cid=partner_jobnet___Y&adjust_t=1bbth7ql_1bjy99sm&adjust_campaign=partner_jobnet___Y",
-        "postedDate": "2026-12-11",
+        "postedDate": "2026-12-12",
         "source": "makeitinmunich",
         "sources": [
           "makeitinmunich"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-11"
+        "lastSeenAt": "2026-12-12"
       },
       {
         "employer": "Sthree Germany",
@@ -812,13 +724,13 @@
         "title": "UX/UI Consultant (m/w/d)",
         "location": "Bavaria, Germany",
         "url": "https://www.adzuna.de/details/5926636619",
-        "postedDate": "2026-12-11",
+        "postedDate": "2026-12-12",
         "source": "makeitinmunich",
         "sources": [
           "makeitinmunich"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-11"
+        "lastSeenAt": "2026-12-12"
       },
       {
         "employer": "DocuWare GmbH",
@@ -826,13 +738,13 @@
         "title": "Senior UX Researcher (m/f/d)",
         "location": "Bavaria, Germany",
         "url": "https://www.stepstone.de/stellenangebote--senior-ux-researcher-m-f-d-82110-germering-docuware-gmbh--14630667-inline.html?cid=partner_jobnet___Y&adjust_t=1bbth7ql_1bjy99sm&adjust_campaign=partner_jobnet___Y",
-        "postedDate": "2026-12-11",
+        "postedDate": "2026-12-12",
         "source": "makeitinmunich",
         "sources": [
           "makeitinmunich"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-11"
+        "lastSeenAt": "2026-12-12"
       },
       {
         "employer": "Atruvia AG",
@@ -840,13 +752,13 @@
         "title": "Werkstudent UX/UI Design - Banking Apps (m/w/d)",
         "location": "Bavaria, Germany",
         "url": "https://www.adzuna.de/details/5912842639",
-        "postedDate": "2026-12-11",
+        "postedDate": "2026-12-12",
         "source": "makeitinmunich",
         "sources": [
           "makeitinmunich"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-11"
+        "lastSeenAt": "2026-12-12"
       },
       {
         "employer": "de.indeed.com",
@@ -854,13 +766,13 @@
         "title": "UI/UX Designer:in / Art Director:in Screendesign (m/w/d)",
         "location": "Munich, Germany",
         "url": "https://t.gohiring.com/h/550e10d25b9b90f23e28f3581b7e27933018113468f8118958f9cde54985419e?source=Indeed",
-        "postedDate": "2026-12-11",
+        "postedDate": "2026-12-12",
         "source": "makeitinmunich",
         "sources": [
           "makeitinmunich"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-11"
+        "lastSeenAt": "2026-12-12"
       },
       {
         "employer": "Twentyfour Industries",
@@ -868,13 +780,13 @@
         "title": "(Senior) UX Designer",
         "location": "Bavaria, Germany",
         "url": "https://www.adzuna.de/details/5903845585",
-        "postedDate": "2026-12-11",
+        "postedDate": "2026-12-12",
         "source": "makeitinmunich",
         "sources": [
           "makeitinmunich"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-11"
+        "lastSeenAt": "2026-12-12"
       },
       {
         "employer": "Cobe",
@@ -882,13 +794,13 @@
         "title": "(Parental leave cover) Senior UX Researcher/Designer (m/w/d)",
         "location": "Bavaria, Germany",
         "url": "https://www.adzuna.de/details/5904067827",
-        "postedDate": "2026-12-11",
+        "postedDate": "2026-12-12",
         "source": "makeitinmunich",
         "sources": [
           "makeitinmunich"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-11"
+        "lastSeenAt": "2026-12-12"
       },
       {
         "employer": "appliedAI",
@@ -896,13 +808,13 @@
         "title": "Principal UX Designer (m/f/x) \u2013 AI Design",
         "location": "Bavaria, Germany",
         "url": "https://www.adzuna.de/details/5893870143",
-        "postedDate": "2026-12-11",
+        "postedDate": "2026-12-12",
         "source": "makeitinmunich",
         "sources": [
           "makeitinmunich"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-11"
+        "lastSeenAt": "2026-12-12"
       },
       {
         "employer": "]init[ AG",
@@ -910,13 +822,13 @@
         "title": "Senior UI/UX Designer (all genders)",
         "location": "Bavaria, Germany",
         "url": "https://www.adzuna.de/details/5894542932",
-        "postedDate": "2026-12-11",
+        "postedDate": "2026-12-12",
         "source": "makeitinmunich",
         "sources": [
           "makeitinmunich"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-11"
+        "lastSeenAt": "2026-12-12"
       },
       {
         "employer": "SYNTEX GmbH",
@@ -924,13 +836,13 @@
         "title": "Quereinsteiger gesucht: Werde UX/UI Designer mit KI (m/w/d)",
         "location": "Bavaria, Germany",
         "url": "https://www.adzuna.de/details/5894015740",
-        "postedDate": "2026-12-11",
+        "postedDate": "2026-12-12",
         "source": "makeitinmunich",
         "sources": [
           "makeitinmunich"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-11"
+        "lastSeenAt": "2026-12-12"
       },
       {
         "employer": "SKOPOS NOVA",
@@ -938,13 +850,13 @@
         "title": "Praktikant User Experience (m/w/d) UX Research",
         "location": "Bavaria, Germany",
         "url": "https://www.adzuna.de/details/5886411532",
-        "postedDate": "2026-12-11",
+        "postedDate": "2026-12-12",
         "source": "makeitinmunich",
         "sources": [
           "makeitinmunich"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-11"
+        "lastSeenAt": "2026-12-12"
       },
       {
         "employer": "Matter & Lout GmbH & Co. KG",
@@ -952,13 +864,13 @@
         "title": "UI/UX Designer:in / Art Director:in Screendesign (m/w/d)",
         "location": "Munich, Germany",
         "url": "https://www.stepstone.de/stellenangebote--ui-ux-designer-in-art-director-in-screendesign-m-w-d-80333-muenchen-matter-lout-gmbh-co-kg--14617221-inline.html?cid=partner_jobnet___Y&adjust_t=1bbth7ql_1bjy99sm&adjust_campaign=partner_jobnet___Y",
-        "postedDate": "2026-12-11",
+        "postedDate": "2026-12-12",
         "source": "makeitinmunich",
         "sources": [
           "makeitinmunich"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-11"
+        "lastSeenAt": "2026-12-12"
       },
       {
         "employer": "de.indeed.com",
@@ -966,13 +878,13 @@
         "title": "UX / UI Designer",
         "location": "Bavaria, Germany",
         "url": "https://apply.workable.com/j/EA48AAD78A",
-        "postedDate": "2026-12-11",
+        "postedDate": "2026-12-12",
         "source": "makeitinmunich",
         "sources": [
           "makeitinmunich"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-11"
+        "lastSeenAt": "2026-12-12"
       },
       {
         "employer": "SANOVIO GmbH",
@@ -980,27 +892,13 @@
         "title": "UX Designer",
         "location": "Bavaria, Germany",
         "url": "https://www.stepstone.de/stellenangebote--ux-designer-muenchen-sanovio-gmbh--14861026-inline.html?cid=partner_jobnet___Y&adjust_t=1bbth7ql_1bjy99sm&adjust_campaign=partner_jobnet___Y",
-        "postedDate": "2026-12-11",
+        "postedDate": "2026-12-12",
         "source": "makeitinmunich",
         "sources": [
           "makeitinmunich"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-11"
-      },
-      {
-        "employer": "BWI GmbH",
-        "market": "Germany",
-        "title": "Senior UX/UI Designer (m/w/d) (UX-Designer/in)",
-        "location": "Bavaria, Germany",
-        "url": "https://europa.eu/eures/portal/jv-se/jv-details/MTM1MDktMDAwMDIxMTE3ZjgwMDMtUyAx?jvDisplayLanguage=de",
-        "postedDate": "2026-12-11",
-        "source": "makeitinmunich",
-        "sources": [
-          "makeitinmunich"
-        ],
-        "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-11"
+        "lastSeenAt": "2026-12-12"
       },
       {
         "employer": "DEERSTREET-EXPERIENCE GMBH",
@@ -1008,13 +906,13 @@
         "title": "UX/UI Design Praktikum (Werkstudent/Pflichtpraktikant) (m/w/d)",
         "location": "Bavaria, Germany",
         "url": "https://www.stepstone.de/stellenangebote--ux-ui-design-praktikum-werkstudent-pflichtpraktikant-m-w-d-munich-deerstreet-experience-gmbh--12669438-inline.html?cid=partner_jobnet___Y&adjust_t=1bbth7ql_1bjy99sm&adjust_campaign=partner_jobnet___Y",
-        "postedDate": "2026-12-11",
+        "postedDate": "2026-12-12",
         "source": "makeitinmunich",
         "sources": [
           "makeitinmunich"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-11"
+        "lastSeenAt": "2026-12-12"
       },
       {
         "employer": "Bildung f\u00fcr Morgen Education",
@@ -1022,13 +920,13 @@
         "title": "UX/UI & Brand Designer (m/w/d) - Figma, Branding & Prototyping",
         "location": "Bavaria, Germany",
         "url": "https://masters-of-digital.heyrecruit.de/?page=job&id=140793&location=27772",
-        "postedDate": "2026-12-11",
+        "postedDate": "2026-12-12",
         "source": "makeitinmunich",
         "sources": [
           "makeitinmunich"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-11"
+        "lastSeenAt": "2026-12-12"
       },
       {
         "employer": "Nordic Investin Group Aktiebolag",
@@ -1039,10 +937,11 @@
         "postedDate": "2026-12-11",
         "source": "arbetsformedlingen",
         "sources": [
-          "arbetsformedlingen"
+          "arbetsformedlingen",
+          "gothenburg"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-11"
+        "lastSeenAt": "2026-12-12"
       },
       {
         "employer": "Nordic Investin Group Aktiebolag",
@@ -1056,7 +955,7 @@
           "arbetsformedlingen"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-11"
+        "lastSeenAt": "2026-12-12"
       },
       {
         "employer": "H & M Hennes & Mauritz GBC AB",
@@ -1070,7 +969,7 @@
           "arbetsformedlingen"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-11"
+        "lastSeenAt": "2026-12-12"
       },
       {
         "employer": "Nordic Investin Group Aktiebolag",
@@ -1084,7 +983,7 @@
           "arbetsformedlingen"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-11"
+        "lastSeenAt": "2026-12-12"
       },
       {
         "employer": "Nordic Investin Group Aktiebolag",
@@ -1098,7 +997,7 @@
           "arbetsformedlingen"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-11"
+        "lastSeenAt": "2026-12-12"
       },
       {
         "employer": "Nordic Investin Group Aktiebolag",
@@ -1112,29 +1011,29 @@
           "skane"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-11"
+        "lastSeenAt": "2026-12-12"
       },
       {
         "employer": "Barbican Architectural Products Ltd.",
         "market": "Canada",
         "title": "product designer",
         "location": "Fort Erie, Canada",
-        "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50901088;jsessionid=776A4AF9332E7741659C0BD2B606A4B5.jobsearch74",
+        "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50901088;jsessionid=C260692E8B1D7B33D30851694193BBC2.jobsearch75",
         "postedDate": "2026-12-11",
         "source": "jobbank",
         "sources": [
           "jobbank"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-11"
+        "lastSeenAt": "2026-12-12"
       },
       {
-        "employer": "RLE INTERNATIONAL Group",
+        "employer": "BWI GmbH",
         "market": "Germany",
-        "title": "Softwareentwickler (m/w/d) User Experience UX/UI (Softwareentwickler/in)",
-        "location": "Munich, Germany",
-        "url": "https://europa.eu/eures/portal/jv-se/jv-details/MTIyODgtNTAxODcyMzQ5Ni1TIDE?jvDisplayLanguage=de",
-        "postedDate": "2026-12-10",
+        "title": "Senior UX/UI Designer (m/w/d) (UX-Designer/in)",
+        "location": "Bavaria, Germany",
+        "url": "https://europa.eu/eures/portal/jv-se/jv-details/MTM1MDktMDAwMDIxMTE3ZjgwMDMtUyAx?jvDisplayLanguage=de",
+        "postedDate": "2026-12-11",
         "source": "makeitinmunich",
         "sources": [
           "makeitinmunich"
@@ -1154,7 +1053,7 @@
           "arbetsformedlingen"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-11"
+        "lastSeenAt": "2026-12-12"
       },
       {
         "employer": "12Build",
@@ -1166,6 +1065,20 @@
         "source": "welcometonl",
         "sources": [
           "welcometonl"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-12-12"
+      },
+      {
+        "employer": "RLE INTERNATIONAL Group",
+        "market": "Germany",
+        "title": "Softwareentwickler (m/w/d) User Experience UX/UI (Softwareentwickler/in)",
+        "location": "Munich, Germany",
+        "url": "https://europa.eu/eures/portal/jv-se/jv-details/MTIyODgtNTAxODcyMzQ5Ni1TIDE?jvDisplayLanguage=de",
+        "postedDate": "2026-12-10",
+        "source": "makeitinmunich",
+        "sources": [
+          "makeitinmunich"
         ],
         "sponsorshipSignal": [],
         "lastSeenAt": "2026-12-11"
@@ -1196,7 +1109,7 @@
           "arbetsformedlingen"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-11"
+        "lastSeenAt": "2026-12-12"
       },
       {
         "employer": "NaturalCycles Nordic AB",
@@ -1210,7 +1123,7 @@
           "arbetsformedlingen"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-11"
+        "lastSeenAt": "2026-12-12"
       },
       {
         "employer": "Eindhoven University of Technology",
@@ -1238,7 +1151,7 @@
           "workindenmark"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-11"
+        "lastSeenAt": "2026-12-12"
       },
       {
         "employer": "Publicis Media",
@@ -1252,7 +1165,7 @@
           "workforceaustralia"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-11"
+        "lastSeenAt": "2026-12-12"
       },
       {
         "employer": "Talentus",
@@ -1266,7 +1179,7 @@
           "vdab"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-11"
+        "lastSeenAt": "2026-12-12"
       },
       {
         "employer": "Trackman A/S",
@@ -1280,7 +1193,7 @@
           "workindenmark"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-11"
+        "lastSeenAt": "2026-12-12"
       },
       {
         "employer": "Trackman A/S",
@@ -1294,7 +1207,7 @@
           "workindenmark"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-11"
+        "lastSeenAt": "2026-12-12"
       },
       {
         "employer": "AgriPlace",
@@ -1308,7 +1221,7 @@
           "welcometonl"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-11"
+        "lastSeenAt": "2026-12-12"
       },
       {
         "employer": "Schibsted",
@@ -1322,7 +1235,7 @@
           "nav"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-11"
+        "lastSeenAt": "2026-12-12"
       },
       {
         "employer": "HousingAnywhere",
@@ -1337,7 +1250,7 @@
           "southholland"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-11"
+        "lastSeenAt": "2026-12-12"
       },
       {
         "employer": "Nearfield Instruments",
@@ -1352,21 +1265,21 @@
           "southholland"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-11"
+        "lastSeenAt": "2026-12-12"
       },
       {
         "employer": "Sherwood Industries Ltd.",
         "market": "Canada",
         "title": "product designer",
         "location": "Saanichton, Canada",
-        "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50855613;jsessionid=776A4AF9332E7741659C0BD2B606A4B5.jobsearch74",
+        "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50855613;jsessionid=C260692E8B1D7B33D30851694193BBC2.jobsearch75",
         "postedDate": "2026-12-03",
         "source": "jobbank",
         "sources": [
           "jobbank"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-11"
+        "lastSeenAt": "2026-12-12"
       },
       {
         "employer": "Incluso AB",
@@ -1394,7 +1307,7 @@
           "welcometonl"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-11"
+        "lastSeenAt": "2026-12-12"
       },
       {
         "employer": "Sellhelp AB",
@@ -1408,7 +1321,7 @@
           "arbetsformedlingen"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-11"
+        "lastSeenAt": "2026-12-12"
       },
       {
         "employer": "Coloplast A/S",
@@ -1422,7 +1335,7 @@
           "workindenmark"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-11"
+        "lastSeenAt": "2026-12-12"
       },
       {
         "employer": "genua GmbH",
@@ -2167,7 +2080,7 @@
           "workindenmark"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-11"
+        "lastSeenAt": "2026-12-12"
       },
       {
         "employer": "Signifly",
@@ -2181,7 +2094,7 @@
           "workindenmark"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-11"
+        "lastSeenAt": "2026-12-12"
       },
       {
         "employer": "Naya",
@@ -2195,7 +2108,7 @@
           "welcometonl"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-11"
+        "lastSeenAt": "2026-12-12"
       },
       {
         "employer": "University of Agder",
@@ -2209,7 +2122,7 @@
           "nav"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-11"
+        "lastSeenAt": "2026-12-12"
       },
       {
         "employer": "evondos",
@@ -2324,20 +2237,6 @@
         "lastSeenAt": "2026-11-28"
       },
       {
-        "employer": "Pharmatechnik KG 01",
-        "market": "Germany",
-        "title": "Product Owner Customer Service & Field Service (m/w/d) (Product Owner)",
-        "location": "Bavaria, Germany",
-        "url": "https://europa.eu/eures/portal/jv-se/jv-details/MTYyNjUtMDA2NzAyMTkwMC1TIDE?jvDisplayLanguage=de",
-        "postedDate": "2026-11-27",
-        "source": "makeitinmunich",
-        "sources": [
-          "makeitinmunich"
-        ],
-        "sponsorshipSignal": [],
-        "lastSeenAt": "2026-11-28"
-      },
-      {
         "employer": "Actief Interim Hoogstraten",
         "market": "Belgium",
         "title": "Senior product designer",
@@ -2349,7 +2248,7 @@
           "vdab"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-11"
+        "lastSeenAt": "2026-12-12"
       },
       {
         "employer": "Telenet",
@@ -2363,7 +2262,7 @@
           "vdab"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-11"
+        "lastSeenAt": "2026-12-12"
       },
       {
         "employer": "Legora AB",
@@ -2377,7 +2276,7 @@
           "arbetsformedlingen"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-11"
+        "lastSeenAt": "2026-12-12"
       },
       {
         "employer": "Telenet",
@@ -2478,62 +2377,6 @@
         "lastSeenAt": "2026-11-30"
       },
       {
-        "employer": "Quantum-Systems",
-        "market": "Germany",
-        "title": "Product Manager MISSION AIRCRAFT (m/f/d)",
-        "location": "Bavaria, Germany",
-        "url": "https://career.quantum-systems.com/l/en/o/product-manager-mission-aircraft-mfd?source=Indeed",
-        "postedDate": "2026-11-26",
-        "source": "makeitinmunich",
-        "sources": [
-          "makeitinmunich"
-        ],
-        "sponsorshipSignal": [],
-        "lastSeenAt": "2026-11-27"
-      },
-      {
-        "employer": "SAP IT Business Systeme",
-        "market": "Germany",
-        "title": "Product Manager (m/f/d) \u2013 Autonomous Asset Management | Asset Investment Planning",
-        "location": "Bavaria, Germany",
-        "url": "https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000158251769-product-manager-m-f-d-autonomous-asset-management-asset-investment-planning",
-        "postedDate": "2026-11-26",
-        "source": "makeitinmunich",
-        "sources": [
-          "makeitinmunich"
-        ],
-        "sponsorshipSignal": [],
-        "lastSeenAt": "2026-11-27"
-      },
-      {
-        "employer": "Bavarian Nordic GmbH",
-        "market": "Germany",
-        "title": "Senior Product Manager DACH (f/m/d) (Produktmanager/in)",
-        "location": "Bavaria, Germany",
-        "url": "https://europa.eu/eures/portal/jv-se/jv-details/MTAwMDEtMTAwMzkxNDcxNy1TIDE?jvDisplayLanguage=de",
-        "postedDate": "2026-11-26",
-        "source": "makeitinmunich",
-        "sources": [
-          "makeitinmunich"
-        ],
-        "sponsorshipSignal": [],
-        "lastSeenAt": "2026-11-27"
-      },
-      {
-        "employer": "MOTEL ONE HEAD OFFICE",
-        "market": "Germany",
-        "title": "Senior Manager E-Commerce \u2013 Business Product Owner Buchungsstrecke (w/m/d)",
-        "location": "Bavaria, Germany",
-        "url": "https://www.adzuna.de/details/5856649478",
-        "postedDate": "2026-11-26",
-        "source": "makeitinmunich",
-        "sources": [
-          "makeitinmunich"
-        ],
-        "sponsorshipSignal": [],
-        "lastSeenAt": "2026-11-27"
-      },
-      {
         "employer": "SocialbleTech",
         "market": "Australia",
         "title": "Senior Product Designer",
@@ -2545,7 +2388,7 @@
           "workforceaustralia"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-11"
+        "lastSeenAt": "2026-12-12"
       },
       {
         "employer": "Rambus",
@@ -2688,7 +2531,7 @@
           "arbetsformedlingen"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-11"
+        "lastSeenAt": "2026-12-12"
       },
       {
         "employer": "Erasmus MC",
@@ -2762,62 +2605,6 @@
         "lastSeenAt": "2026-11-28"
       },
       {
-        "employer": "Coosto",
-        "market": "Netherlands",
-        "title": "Product Management",
-        "location": "Eindhoven, Netherlands",
-        "url": "https://coosto.jobs.personio.com/job/2896219",
-        "postedDate": "2026-11-24",
-        "source": "welcometonl",
-        "sources": [
-          "welcometonl"
-        ],
-        "sponsorshipSignal": [],
-        "lastSeenAt": "2026-11-27"
-      },
-      {
-        "employer": "Avery Dennison",
-        "market": "Netherlands",
-        "title": "Director Business Strategy, MG-Global",
-        "location": "Oegstgeest, Netherlands",
-        "url": "https://jobs.smartrecruiters.com/AveryDennison/744000163239399",
-        "postedDate": "2026-11-24",
-        "source": "welcometonl",
-        "sources": [
-          "welcometonl"
-        ],
-        "sponsorshipSignal": [],
-        "lastSeenAt": "2026-11-27"
-      },
-      {
-        "employer": "Deploja AB",
-        "market": "Sweden",
-        "title": "Senior UX Designer",
-        "location": "Solna, Sweden",
-        "url": "https://arbetsformedlingen.se/platsbanken/annonser/31774017",
-        "postedDate": "2026-11-24",
-        "source": "arbetsformedlingen",
-        "sources": [
-          "arbetsformedlingen"
-        ],
-        "sponsorshipSignal": [],
-        "lastSeenAt": "2026-11-27"
-      },
-      {
-        "employer": "Incluso AB",
-        "market": "Sweden",
-        "title": "UI/UX Designer",
-        "location": "Lund, Sweden",
-        "url": "https://arbetsformedlingen.se/platsbanken/annonser/31774693",
-        "postedDate": "2026-11-24",
-        "source": "arbetsformedlingen",
-        "sources": [
-          "arbetsformedlingen"
-        ],
-        "sponsorshipSignal": [],
-        "lastSeenAt": "2026-11-27"
-      },
-      {
         "employer": "KU - SCIENCE - IGN frb campus omr. 3",
         "market": "Denmark",
         "title": "Research Assistant followed by a Double Degree PhD position in Urban Design and Pedestrian Experience with AI and VR",
@@ -2829,7 +2616,7 @@
           "workindenmark"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-11"
+        "lastSeenAt": "2026-12-12"
       },
       {
         "employer": "\u00d6BB-Infrastruktur AG",
@@ -3067,7 +2854,7 @@
           "talentberlin"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-11"
+        "lastSeenAt": "2026-12-12"
       },
       {
         "employer": "Lyko Operations AB",
@@ -3126,62 +2913,6 @@
         "lastSeenAt": "2026-11-28"
       },
       {
-        "employer": "Coloplast",
-        "market": "Denmark",
-        "title": "Senior Manager Group Development & Strategy",
-        "location": "Denmark",
-        "url": "https://dk.linkedin.com/jobs/view/senior-manager-group-development-strategy-at-coloplast-4480206657?refId=GA0Nw%2FvzmtoarpjBa8fv1g%3D%3D&trackingId=rWx%2FwlJsutVa7%2B6NJURZ9Q%3D%3D",
-        "postedDate": "2026-11-20",
-        "source": "workindenmark",
-        "sources": [
-          "workindenmark"
-        ],
-        "sponsorshipSignal": [],
-        "lastSeenAt": "2026-11-27"
-      },
-      {
-        "employer": "VELUX",
-        "market": "Denmark",
-        "title": "Technical Product Owner (Manufacturing Applications)",
-        "location": "Denmark",
-        "url": "https://dk.linkedin.com/jobs/view/technical-product-owner-manufacturing-applications-at-velux-4488439439?refId=6poHVMKmBYmvEEWiNkMVMA%3D%3D&trackingId=CHGi6drm%2Fa7IIKpKeBbP3A%3D%3D",
-        "postedDate": "2026-11-20",
-        "source": "workindenmark",
-        "sources": [
-          "workindenmark"
-        ],
-        "sponsorshipSignal": [],
-        "lastSeenAt": "2026-11-27"
-      },
-      {
-        "employer": "Saxo Bank",
-        "market": "Denmark",
-        "title": "Senior Product Owner (PO), Website Experience",
-        "location": "Denmark",
-        "url": "https://dk.linkedin.com/jobs/view/senior-product-owner-po-website-experience-at-saxo-bank-4484932831?refId=W01S5Io3KJ3PeIN7FZWW2w%3D%3D&trackingId=9R10mwmlALOGdoGvkprrcA%3D%3D",
-        "postedDate": "2026-11-20",
-        "source": "workindenmark",
-        "sources": [
-          "workindenmark"
-        ],
-        "sponsorshipSignal": [],
-        "lastSeenAt": "2026-11-27"
-      },
-      {
-        "employer": "Golar LNG",
-        "market": "Norway",
-        "title": "Maximo Product Manager \\| Golar LNG",
-        "location": "Oslo, Norway",
-        "url": "https://arbeidsplassen.nav.no/stillinger/stilling/2cfe0a50-9ff6-4f48-a6d4-19180cc36c61",
-        "postedDate": "2026-11-20",
-        "source": "nav",
-        "sources": [
-          "nav"
-        ],
-        "sponsorshipSignal": [],
-        "lastSeenAt": "2026-11-27"
-      },
-      {
         "employer": "H & M Hennes & Mauritz GBC AB",
         "market": "Sweden",
         "title": "Digital Design Lead - Digital Journey",
@@ -3195,7 +2926,7 @@
         "sponsorshipSignal": [
           "visa sponsorship"
         ],
-        "lastSeenAt": "2026-12-11"
+        "lastSeenAt": "2026-12-12"
       },
       {
         "employer": "STARRUS ECO HOLDINGS LIMITED",
@@ -3209,7 +2940,7 @@
           "jobsireland"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-11"
+        "lastSeenAt": "2026-12-12"
       },
       {
         "employer": "Tactile Games",
@@ -3336,20 +3067,6 @@
         ],
         "sponsorshipSignal": [],
         "lastSeenAt": "2026-11-28"
-      },
-      {
-        "employer": "CRH Denmark",
-        "market": "Denmark",
-        "title": "Senior Strategy & M&A Manager",
-        "location": "Denmark",
-        "url": "https://dk.linkedin.com/jobs/view/senior-strategy-m-a-manager-at-crh-denmark-4483450722?position=59&pageNum=0&refId=yVrCabLZiDYF8n6B5DmGVw%3D%3D&trackingId=UQn2fXKchLHkPO6vqWSmDw%3D%3D",
-        "postedDate": "2026-11-19",
-        "source": "workindenmark",
-        "sources": [
-          "workindenmark"
-        ],
-        "sponsorshipSignal": [],
-        "lastSeenAt": "2026-11-27"
       },
       {
         "employer": "Delft University of Technology (TU Delft)",
@@ -3578,20 +3295,6 @@
         "lastSeenAt": "2026-11-28"
       },
       {
-        "employer": "Johnson & Johnson",
-        "market": "Netherlands",
-        "title": "Product Quality Specialist",
-        "location": "Leiden, Netherlands",
-        "url": "https://jj.wd5.myworkdayjobs.com/JJ/job/Leiden-South-Holland-Netherlands/Product-Quality-Specialist_R-111793-1",
-        "postedDate": "2026-11-18",
-        "source": "welcometonl",
-        "sources": [
-          "welcometonl"
-        ],
-        "sponsorshipSignal": [],
-        "lastSeenAt": "2026-11-27"
-      },
-      {
         "employer": "IT-Planet",
         "market": "Belgium",
         "title": "UX Designer - Brussel",
@@ -3603,7 +3306,7 @@
           "vdab"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-11"
+        "lastSeenAt": "2026-12-12"
       },
       {
         "employer": "Optics11 Life",
@@ -3785,7 +3488,7 @@
           "welcometonl"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-11"
+        "lastSeenAt": "2026-12-12"
       },
       {
         "employer": "JOE & THE JUICE",
@@ -3813,7 +3516,7 @@
           "vdab"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-11"
+        "lastSeenAt": "2026-12-12"
       },
       {
         "employer": "KMD A/S",
@@ -3827,21 +3530,21 @@
           "workindenmark"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-11"
+        "lastSeenAt": "2026-12-12"
       },
       {
         "employer": "Kablamo Pty Ltd",
         "market": "Canada",
         "title": "product designer",
         "location": "Toronto, Canada",
-        "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50720755;jsessionid=497731B083342B4608CB192CEAAF1EB4.jobsearch75",
+        "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50720755;jsessionid=0936B0367EF163A51BABC8FB475EE773.jobsearch74",
         "postedDate": "2026-11-13",
         "source": "jobbank",
         "sources": [
           "jobbank"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-11"
+        "lastSeenAt": "2026-12-12"
       },
       {
         "employer": "European Space Agency",
@@ -3900,34 +3603,6 @@
         "lastSeenAt": "2026-11-30"
       },
       {
-        "employer": "Epiroc Rock Drills Aktiebolag",
-        "market": "Sweden",
-        "title": "Chief Product Owner",
-        "location": "\u00d6rebro, Sweden",
-        "url": "https://arbetsformedlingen.se/platsbanken/annonser/31729718",
-        "postedDate": "2026-11-13",
-        "source": "arbetsformedlingen",
-        "sources": [
-          "arbetsformedlingen"
-        ],
-        "sponsorshipSignal": [],
-        "lastSeenAt": "2026-11-27"
-      },
-      {
-        "employer": "Epiroc Rock Drills Aktiebolag",
-        "market": "Sweden",
-        "title": "Product Owner - Machine Foundation",
-        "location": "\u00d6rebro, Sweden",
-        "url": "https://arbetsformedlingen.se/platsbanken/annonser/31729716",
-        "postedDate": "2026-11-13",
-        "source": "arbetsformedlingen",
-        "sources": [
-          "arbetsformedlingen"
-        ],
-        "sponsorshipSignal": [],
-        "lastSeenAt": "2026-11-27"
-      },
-      {
         "employer": "Leiden University",
         "market": "Netherlands",
         "title": "PhD position: developing a genuine multi-scale rational design strategy for soft electronics",
@@ -3939,7 +3614,7 @@
           "southholland"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-11"
+        "lastSeenAt": "2026-12-12"
       },
       {
         "employer": "H & M Hennes & Mauritz GBC AB",
@@ -3955,7 +3630,7 @@
         "sponsorshipSignal": [
           "visa sponsorship"
         ],
-        "lastSeenAt": "2026-12-11"
+        "lastSeenAt": "2026-12-12"
       },
       {
         "employer": "Nordic Investin Group Aktiebolag",
@@ -3970,104 +3645,6 @@
         ],
         "sponsorshipSignal": [],
         "lastSeenAt": "2026-11-28"
-      },
-      {
-        "employer": "Nordic Investin Group Aktiebolag",
-        "market": "Sweden",
-        "title": "Lead Data Product Architect",
-        "location": "Stockholm, Sweden",
-        "url": "https://arbetsformedlingen.se/platsbanken/annonser/31724212",
-        "postedDate": "2026-11-12",
-        "source": "arbetsformedlingen",
-        "sources": [
-          "arbetsformedlingen"
-        ],
-        "sponsorshipSignal": [],
-        "lastSeenAt": "2026-11-27"
-      },
-      {
-        "employer": "Nordic Investin Group Aktiebolag",
-        "market": "Sweden",
-        "title": "Senior Product Designer Financial Tools",
-        "location": "Stockholm, Sweden",
-        "url": "https://arbetsformedlingen.se/platsbanken/annonser/31724406",
-        "postedDate": "2026-11-12",
-        "source": "arbetsformedlingen",
-        "sources": [
-          "arbetsformedlingen"
-        ],
-        "sponsorshipSignal": [],
-        "lastSeenAt": "2026-11-27"
-      },
-      {
-        "employer": "Nordic Investin Group Aktiebolag",
-        "market": "Sweden",
-        "title": "UX Analytics Specialist",
-        "location": "Stockholm, Sweden",
-        "url": "https://arbetsformedlingen.se/platsbanken/annonser/31724441",
-        "postedDate": "2026-11-12",
-        "source": "arbetsformedlingen",
-        "sources": [
-          "arbetsformedlingen"
-        ],
-        "sponsorshipSignal": [],
-        "lastSeenAt": "2026-11-27"
-      },
-      {
-        "employer": "Nordic Investin Group Aktiebolag",
-        "market": "Sweden",
-        "title": "UX Research Specialist Healthcare",
-        "location": "Stockholm, Sweden",
-        "url": "https://arbetsformedlingen.se/platsbanken/annonser/31724385",
-        "postedDate": "2026-11-12",
-        "source": "arbetsformedlingen",
-        "sources": [
-          "arbetsformedlingen"
-        ],
-        "sponsorshipSignal": [],
-        "lastSeenAt": "2026-11-27"
-      },
-      {
-        "employer": "Nordic Investin Group Aktiebolag",
-        "market": "Sweden",
-        "title": "UX Engineer Design Systems",
-        "location": "Stockholm, Sweden",
-        "url": "https://arbetsformedlingen.se/platsbanken/annonser/31724307",
-        "postedDate": "2026-11-12",
-        "source": "arbetsformedlingen",
-        "sources": [
-          "arbetsformedlingen"
-        ],
-        "sponsorshipSignal": [],
-        "lastSeenAt": "2026-11-27"
-      },
-      {
-        "employer": "Nordic Investin Group Aktiebolag",
-        "market": "Sweden",
-        "title": "UX Content Specialist Regulated Services",
-        "location": "Stockholm, Sweden",
-        "url": "https://arbetsformedlingen.se/platsbanken/annonser/31724428",
-        "postedDate": "2026-11-12",
-        "source": "arbetsformedlingen",
-        "sources": [
-          "arbetsformedlingen"
-        ],
-        "sponsorshipSignal": [],
-        "lastSeenAt": "2026-11-27"
-      },
-      {
-        "employer": "Nordic Investin Group Aktiebolag",
-        "market": "Sweden",
-        "title": "Senior UX Designer Industrial Software",
-        "location": "Stockholm, Sweden",
-        "url": "https://arbetsformedlingen.se/platsbanken/annonser/31724380",
-        "postedDate": "2026-11-12",
-        "source": "arbetsformedlingen",
-        "sources": [
-          "arbetsformedlingen"
-        ],
-        "sponsorshipSignal": [],
-        "lastSeenAt": "2026-11-27"
       },
       {
         "employer": "ISG Personalmanagement GmbH",
@@ -4151,7 +3728,7 @@
           "arbetsformedlingen"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-11"
+        "lastSeenAt": "2026-12-12"
       },
       {
         "employer": "Delft University of Technology (TU Delft)",
@@ -4754,7 +4331,7 @@
           "welcometonl"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-11"
+        "lastSeenAt": "2026-12-12"
       },
       {
         "employer": "Q Innovations Sweden AB",
@@ -4768,7 +4345,7 @@
           "arbetsformedlingen"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-11"
+        "lastSeenAt": "2026-12-12"
       },
       {
         "employer": "Nofence",
@@ -4782,7 +4359,7 @@
           "nav"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-11"
+        "lastSeenAt": "2026-12-12"
       },
       {
         "employer": "Factbird",
@@ -4827,20 +4404,6 @@
         ],
         "sponsorshipSignal": [],
         "lastSeenAt": "2026-11-29"
-      },
-      {
-        "employer": "Mover Systems",
-        "market": "Denmark",
-        "title": "Product Manager",
-        "location": "Denmark",
-        "url": "https://dk.linkedin.com/jobs/view/product-manager-at-mover-systems-4484734920?refId=3UY6DUkD21rWCbyfiZG28A%3D%3D&trackingId=aOubeAlhGyAIs6FFoZWDOA%3D%3D",
-        "postedDate": "2026-10-30",
-        "source": "workindenmark",
-        "sources": [
-          "workindenmark"
-        ],
-        "sponsorshipSignal": [],
-        "lastSeenAt": "2026-11-27"
       },
       {
         "employer": "IT-Planet",
@@ -4914,20 +4477,6 @@
         "lastSeenAt": "2026-11-28"
       },
       {
-        "employer": "GeneralMind",
-        "market": "Germany",
-        "title": "Senior Product Manager (all genders)",
-        "location": "Berlin, Germany",
-        "url": "https://talent.berlin/jobs/search-results/job-offer/job/ext/senior-product-manager-all-genders-16930",
-        "postedDate": "2026-10-29",
-        "source": "talentberlin",
-        "sources": [
-          "talentberlin"
-        ],
-        "sponsorshipSignal": [],
-        "lastSeenAt": "2026-11-27"
-      },
-      {
         "employer": "Unique Sint-Niklaas",
         "market": "Belgium",
         "title": "Product Designer",
@@ -4970,20 +4519,6 @@
         "lastSeenAt": "2026-11-30"
       },
       {
-        "employer": "Veritaz AB",
-        "market": "Sweden",
-        "title": "Product Designer - 20455",
-        "location": "Stockholm, Sweden",
-        "url": "https://arbetsformedlingen.se/platsbanken/annonser/31657908",
-        "postedDate": "2026-10-28",
-        "source": "arbetsformedlingen",
-        "sources": [
-          "arbetsformedlingen"
-        ],
-        "sponsorshipSignal": [],
-        "lastSeenAt": "2026-11-27"
-      },
-      {
         "employer": "FLSmidth",
         "market": "Denmark",
         "title": "Global Product Line Manager - Screens",
@@ -4996,48 +4531,6 @@
         ],
         "sponsorshipSignal": [],
         "lastSeenAt": "2026-11-30"
-      },
-      {
-        "employer": "Hykmann Global Business Solutions AB",
-        "market": "Sweden",
-        "title": "Product Cybersecurity Specialist Automotive, Embedded Systems & TARA",
-        "location": "Gothenburg, Sweden",
-        "url": "https://arbetsformedlingen.se/platsbanken/annonser/31652681",
-        "postedDate": "2026-10-27",
-        "source": "gothenburg",
-        "sources": [
-          "gothenburg"
-        ],
-        "sponsorshipSignal": [],
-        "lastSeenAt": "2026-11-27"
-      },
-      {
-        "employer": "Hykmann Global Business Solutions AB",
-        "market": "Sweden",
-        "title": "Digital Product Owner - Automotive",
-        "location": "Gothenburg, Sweden",
-        "url": "https://arbetsformedlingen.se/platsbanken/annonser/31652663",
-        "postedDate": "2026-10-27",
-        "source": "gothenburg",
-        "sources": [
-          "gothenburg"
-        ],
-        "sponsorshipSignal": [],
-        "lastSeenAt": "2026-11-27"
-      },
-      {
-        "employer": "\u00d8rsted",
-        "market": "Denmark",
-        "title": "Lead Trading Strategist",
-        "location": "Gentofte, Denmark",
-        "url": "https://dk.linkedin.com/jobs/view/lead-trading-strategist-at-%C3%B8rsted-4439179684?refId=aMIKaSbrZX7zEcihOn7V6A%3D%3D&trackingId=Vd6Dm1WsjcCXzrp2uA5Ikg%3D%3D",
-        "postedDate": "2026-10-26",
-        "source": "workindenmark",
-        "sources": [
-          "workindenmark"
-        ],
-        "sponsorshipSignal": [],
-        "lastSeenAt": "2026-11-27"
       },
       {
         "employer": "Tiqets",
@@ -5066,7 +4559,7 @@
           "southholland"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-11"
+        "lastSeenAt": "2026-12-12"
       },
       {
         "employer": "C Teleport",
@@ -5136,7 +4629,7 @@
           "welcometonl"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-11"
+        "lastSeenAt": "2026-12-12"
       },
       {
         "employer": "TopTalents",
@@ -5209,20 +4702,6 @@
         "lastSeenAt": "2026-11-30"
       },
       {
-        "employer": "Hitachi Energy Sweden AB",
-        "market": "Sweden",
-        "title": "Local Product Manager",
-        "location": "Ludvika, Sweden",
-        "url": "https://arbetsformedlingen.se/platsbanken/annonser/31600832",
-        "postedDate": "2026-10-15",
-        "source": "arbetsformedlingen",
-        "sources": [
-          "arbetsformedlingen"
-        ],
-        "sponsorshipSignal": [],
-        "lastSeenAt": "2026-11-27"
-      },
-      {
         "employer": "Handpicked",
         "market": "Netherlands",
         "title": "UX Designer",
@@ -5234,7 +4713,7 @@
           "welcometonl"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-11"
+        "lastSeenAt": "2026-12-12"
       },
       {
         "employer": "Conscia",
@@ -5262,7 +4741,7 @@
           "arbetsformedlingen"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-11"
+        "lastSeenAt": "2026-12-12"
       },
       {
         "employer": "ANTS Akademiskt N\u00e4tverk av Tekniska Studenter AB",
@@ -5346,21 +4825,7 @@
           "welcometonl"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-11"
-      },
-      {
-        "employer": "Palsgaard",
-        "market": "Denmark",
-        "title": "Head of Product Management \u2013 Ingredients",
-        "location": "Hedensted, Denmark",
-        "url": "https://foodcareer.dk/job/head-of-product-management-ingredients/",
-        "postedDate": "2026-10-08",
-        "source": "workindenmark",
-        "sources": [
-          "workindenmark"
-        ],
-        "sponsorshipSignal": [],
-        "lastSeenAt": "2026-11-27"
+        "lastSeenAt": "2026-12-12"
       },
       {
         "employer": "ROCK RECRUITMENT",
@@ -5374,21 +4839,7 @@
           "vdab"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-11"
-      },
-      {
-        "employer": "Norlys Energy Trading",
-        "market": "Denmark",
-        "title": "Senior Product Manager",
-        "location": "Aalborg, Denmark",
-        "url": "https://www.norlysenergytrading.com/career/jobs/senior-product-manager",
-        "postedDate": "2026-10-06",
-        "source": "workindenmark",
-        "sources": [
-          "workindenmark"
-        ],
-        "sponsorshipSignal": [],
-        "lastSeenAt": "2026-11-27"
+        "lastSeenAt": "2026-12-12"
       },
       {
         "employer": "ING Luxembourg Sa",
@@ -5430,7 +4881,7 @@
           "arbetsformedlingen"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-11"
+        "lastSeenAt": "2026-12-12"
       },
       {
         "employer": "Six Robotics",
@@ -5458,7 +4909,7 @@
           "welcometonl"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-11"
+        "lastSeenAt": "2026-12-12"
       },
       {
         "employer": "RebTel Networks AB",
@@ -5516,7 +4967,7 @@
           "arbetsformedlingen"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-11"
+        "lastSeenAt": "2026-12-12"
       },
       {
         "employer": "Miniclip Nederland",
@@ -5579,14 +5030,14 @@
         "market": "Canada",
         "title": "product designer",
         "location": "Wingham, Canada",
-        "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50307941;jsessionid=497731B083342B4608CB192CEAAF1EB4.jobsearch75",
+        "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50307941;jsessionid=0936B0367EF163A51BABC8FB475EE773.jobsearch74",
         "postedDate": "2026-09-17",
         "source": "jobbank",
         "sources": [
           "jobbank"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-11"
+        "lastSeenAt": "2026-12-12"
       },
       {
         "employer": "Sander",
@@ -5600,7 +5051,7 @@
           "vdab"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-11"
+        "lastSeenAt": "2026-12-12"
       },
       {
         "employer": "OJ Electronics A/S",
@@ -5661,20 +5112,6 @@
         "lastSeenAt": "2026-11-30"
       },
       {
-        "employer": "Kingfisher Recruitment",
-        "market": "Belgium",
-        "title": "Product Manager",
-        "location": "Assenede, Belgium",
-        "url": "https://www.vdab.be/vindeenjob/vacatures/74375243",
-        "postedDate": "2026-08-13",
-        "source": "vdab",
-        "sources": [
-          "vdab"
-        ],
-        "sponsorshipSignal": [],
-        "lastSeenAt": "2026-11-27"
-      },
-      {
         "employer": "Beyond Sports",
         "market": "Netherlands",
         "title": "Senior Product Designer",
@@ -5700,7 +5137,7 @@
           "arbetsformedlingen"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-11"
+        "lastSeenAt": "2026-12-12"
       },
       {
         "employer": "Flextronics International Sweden AB",
@@ -5742,7 +5179,7 @@
           "vdab"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-11"
+        "lastSeenAt": "2026-12-12"
       },
       {
         "employer": "Collaboration Betters The World",
@@ -5756,21 +5193,7 @@
           "vdab"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-11"
-      },
-      {
-        "employer": "NOEL FRANKLIN",
-        "market": "Belgium",
-        "title": "Product Manager",
-        "location": "Kortrijk, Belgium",
-        "url": "https://www.vdab.be/vindeenjob/vacatures/73750728",
-        "postedDate": "2026-05-20",
-        "source": "vdab",
-        "sources": [
-          "vdab"
-        ],
-        "sponsorshipSignal": [],
-        "lastSeenAt": "2026-11-27"
+        "lastSeenAt": "2026-12-12"
       },
       {
         "employer": "Commit Global",
@@ -5784,7 +5207,7 @@
           "southholland"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-11"
+        "lastSeenAt": "2026-12-12"
       },
       {
         "employer": "IDENTEC SOLUTIONS AG",
@@ -5812,7 +5235,7 @@
           "vdab"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-11"
+        "lastSeenAt": "2026-12-12"
       },
       {
         "employer": "\u00d6BB-BCC GmbH",
@@ -5841,7 +5264,7 @@
           "workinfinland"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-11"
+        "lastSeenAt": "2026-12-12"
       },
       {
         "employer": "Academic Work Finland Oy",
@@ -5856,7 +5279,7 @@
           "workinfinland"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-11"
+        "lastSeenAt": "2026-12-12"
       },
       {
         "employer": "ICEYE",
@@ -5871,7 +5294,7 @@
           "workinfinland"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-11"
+        "lastSeenAt": "2026-12-12"
       },
       {
         "employer": "ICEYE",
@@ -5886,7 +5309,7 @@
           "workinfinland"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-11"
+        "lastSeenAt": "2026-12-12"
       },
       {
         "employer": "Aalto University",
@@ -5901,7 +5324,7 @@
           "workinfinland"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-11"
+        "lastSeenAt": "2026-12-12"
       },
       {
         "employer": "Bolt",
@@ -5915,7 +5338,7 @@
           "workinestonia"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-11"
+        "lastSeenAt": "2026-12-12"
       },
       {
         "employer": "Bolt",
@@ -5929,7 +5352,7 @@
           "workinestonia"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-11"
+        "lastSeenAt": "2026-12-12"
       },
       {
         "employer": "TalTech (Tallinna Tehnika\u00fclikool)",
@@ -5943,7 +5366,7 @@
           "workinestonia"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-11"
+        "lastSeenAt": "2026-12-12"
       },
       {
         "employer": "Arc",
@@ -5957,7 +5380,7 @@
           "makeitinthenorth"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-11"
+        "lastSeenAt": "2026-12-12"
       },
       {
         "employer": "Aalto University",
@@ -5972,7 +5395,7 @@
           "workinfinland"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-11"
+        "lastSeenAt": "2026-12-12"
       },
       {
         "employer": "Verda",
@@ -5987,7 +5410,7 @@
           "workinfinland"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-11"
+        "lastSeenAt": "2026-12-12"
       },
       {
         "employer": "IF Vahinkovakuutus",
@@ -6002,7 +5425,7 @@
           "workinfinland"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-11"
+        "lastSeenAt": "2026-12-12"
       },
       {
         "employer": "Tampere University",
@@ -6016,7 +5439,7 @@
           "workinfinland"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-11"
+        "lastSeenAt": "2026-12-12"
       },
       {
         "employer": "Tampereen yliopisto",
@@ -6030,7 +5453,7 @@
           "workinfinland"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-11"
+        "lastSeenAt": "2026-12-12"
       },
       {
         "employer": "Tampere University",
@@ -6044,7 +5467,7 @@
           "workinfinland"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-11"
+        "lastSeenAt": "2026-12-12"
       },
       {
         "employer": "Tampereen yliopisto",
@@ -6058,7 +5481,7 @@
           "workinfinland"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-11"
+        "lastSeenAt": "2026-12-12"
       },
       {
         "employer": "Bolt",
@@ -6072,7 +5495,7 @@
           "workinestonia"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-11"
+        "lastSeenAt": "2026-12-12"
       },
       {
         "employer": "Bolt",
@@ -6086,7 +5509,7 @@
           "workinestonia"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-11"
+        "lastSeenAt": "2026-12-12"
       },
       {
         "employer": "Menzis",
@@ -6100,7 +5523,7 @@
           "twente"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-11"
+        "lastSeenAt": "2026-12-12"
       },
       {
         "employer": "Aqqo",
@@ -6114,7 +5537,7 @@
           "twente"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-11"
+        "lastSeenAt": "2026-12-12"
       },
       {
         "employer": "Hippo Digital",
@@ -6130,7 +5553,7 @@
         "sponsorshipSignal": [
           "relocation support"
         ],
-        "lastSeenAt": "2026-12-11"
+        "lastSeenAt": "2026-12-12"
       },
       {
         "employer": "I Net Software Solutions",
@@ -6146,7 +5569,7 @@
         "sponsorshipSignal": [
           "visa sponsorship"
         ],
-        "lastSeenAt": "2026-12-11"
+        "lastSeenAt": "2026-12-12"
       },
       {
         "employer": "LOCAL JACK LTD",
@@ -6162,7 +5585,91 @@
         "sponsorshipSignal": [
           "visa sponsorship"
         ],
-        "lastSeenAt": "2026-12-11"
+        "lastSeenAt": "2026-12-12"
+      },
+      {
+        "employer": "Mott MacDonald",
+        "market": "United Kingdom",
+        "title": "Design Lead",
+        "location": "Durham, United Kingdom",
+        "url": "https://www.jobs.service.gov.uk/jobs/6b05e1924560216823853f23",
+        "postedDate": null,
+        "source": "findajob",
+        "sources": [
+          "findajob"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-12-12"
+      },
+      {
+        "employer": "Web Recruit Ltd",
+        "market": "United Kingdom",
+        "title": "Technical Product Designer",
+        "location": "G75 0TD, United Kingdom",
+        "url": "https://www.jobs.service.gov.uk/jobs/6b16a543bd563bc116f0166d",
+        "postedDate": null,
+        "source": "findajob",
+        "sources": [
+          "findajob"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-12-12"
+      },
+      {
+        "employer": "Bupa",
+        "market": "United Kingdom",
+        "title": "Lead Product Designer",
+        "location": "Salford, England, United Kingdom",
+        "url": "https://www.jobs.service.gov.uk/jobs/6b12d4fbe312fcc9e0049e5b",
+        "postedDate": null,
+        "source": "findajob",
+        "sources": [
+          "findajob"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-12-12"
+      },
+      {
+        "employer": "Oxford Brookes University",
+        "market": "United Kingdom",
+        "title": "User Experience Manager",
+        "location": "Oxford, United Kingdom",
+        "url": "https://www.jobs.service.gov.uk/jobs/6b1975f3bd563bc1162fa5ab",
+        "postedDate": null,
+        "source": "findajob",
+        "sources": [
+          "findajob"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-12-12"
+      },
+      {
+        "employer": "Teaching Vacancies",
+        "market": "United Kingdom",
+        "title": "Head of Design Technology",
+        "location": "Gravesend, Kent, United Kingdom",
+        "url": "https://www.jobs.service.gov.uk/jobs/6b18930f992c2b7d1937962b",
+        "postedDate": null,
+        "source": "findajob",
+        "sources": [
+          "findajob"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-12-12"
+      },
+      {
+        "employer": "GoodPeople",
+        "market": "United Kingdom",
+        "title": "Head of Design & Coordination (PAS 2035 Retrofit",
+        "location": "Rossendale, Lancashire, United Kingdom",
+        "url": "https://www.jobs.service.gov.uk/jobs/6b18232d992c2b7d192dd18b",
+        "postedDate": null,
+        "source": "findajob",
+        "sources": [
+          "findajob"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-12-12"
       },
       {
         "employer": "Tesco",
@@ -6179,95 +5686,11 @@
         "lastSeenAt": "2026-12-11"
       },
       {
-        "employer": "Mott MacDonald",
-        "market": "United Kingdom",
-        "title": "Design Lead",
-        "location": "Durham, United Kingdom",
-        "url": "https://www.jobs.service.gov.uk/jobs/6b05e1924560216823853f23",
-        "postedDate": null,
-        "source": "findajob",
-        "sources": [
-          "findajob"
-        ],
-        "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-11"
-      },
-      {
-        "employer": "Web Recruit Ltd",
-        "market": "United Kingdom",
-        "title": "Technical Product Designer",
-        "location": "G75 0TD, United Kingdom",
-        "url": "https://www.jobs.service.gov.uk/jobs/6b16a543bd563bc116f0166d",
-        "postedDate": null,
-        "source": "findajob",
-        "sources": [
-          "findajob"
-        ],
-        "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-11"
-      },
-      {
-        "employer": "Bupa",
-        "market": "United Kingdom",
-        "title": "Lead Product Designer",
-        "location": "Salford, England, United Kingdom",
-        "url": "https://www.jobs.service.gov.uk/jobs/6b12d4fbe312fcc9e0049e5b",
-        "postedDate": null,
-        "source": "findajob",
-        "sources": [
-          "findajob"
-        ],
-        "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-11"
-      },
-      {
-        "employer": "Oxford Brookes University",
-        "market": "United Kingdom",
-        "title": "User Experience Manager",
-        "location": "Oxford, United Kingdom",
-        "url": "https://www.jobs.service.gov.uk/jobs/6b1975f3bd563bc1162fa5ab",
-        "postedDate": null,
-        "source": "findajob",
-        "sources": [
-          "findajob"
-        ],
-        "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-11"
-      },
-      {
         "employer": "Impact Futures",
         "market": "United Kingdom",
         "title": "Digital Content Design Lead",
         "location": "England, United Kingdom",
         "url": "https://www.jobs.service.gov.uk/jobs/6a84dd32de4d32c2a343330c",
-        "postedDate": null,
-        "source": "findajob",
-        "sources": [
-          "findajob"
-        ],
-        "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-11"
-      },
-      {
-        "employer": "Teaching Vacancies",
-        "market": "United Kingdom",
-        "title": "Head of Design Technology",
-        "location": "Gravesend, Kent, United Kingdom",
-        "url": "https://www.jobs.service.gov.uk/jobs/6b18930f992c2b7d1937962b",
-        "postedDate": null,
-        "source": "findajob",
-        "sources": [
-          "findajob"
-        ],
-        "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-11"
-      },
-      {
-        "employer": "GoodPeople",
-        "market": "United Kingdom",
-        "title": "Head of Design & Coordination (PAS 2035 Retrofit",
-        "location": "Rossendale, Lancashire, United Kingdom",
-        "url": "https://www.jobs.service.gov.uk/jobs/6b18232d992c2b7d192dd18b",
         "postedDate": null,
         "source": "findajob",
         "sources": [
@@ -6588,34 +6011,6 @@
         ],
         "sponsorshipSignal": [],
         "lastSeenAt": "2026-11-28"
-      },
-      {
-        "employer": "Veikkaus",
-        "market": "Finland",
-        "title": "Senior Product Owner, Sports",
-        "location": "Helsinki, Finland",
-        "url": "https://www.jobly.fi/en/job/senior-product-owner-sports-2793516",
-        "postedDate": null,
-        "source": "hirehelsinki",
-        "sources": [
-          "hirehelsinki"
-        ],
-        "sponsorshipSignal": [],
-        "lastSeenAt": "2026-11-27"
-      },
-      {
-        "employer": "ICEYE",
-        "market": "Finland",
-        "title": "Director, Supply Chain Strategy",
-        "location": "Espoo, Finland",
-        "url": "https://thehub.fi/jobs/6adf4955562af2d21e7aa947",
-        "postedDate": null,
-        "source": "hirehelsinki",
-        "sources": [
-          "hirehelsinki"
-        ],
-        "sponsorshipSignal": [],
-        "lastSeenAt": "2026-11-27"
       }
     ],
     "talentHubs": [
@@ -6624,7 +6019,7 @@
         "name": "Welcome to NL",
         "country": "Netherlands",
         "url": "https://www.welcome-to-nl.nl/jobs/",
-        "rows": 342,
+        "rows": 337,
         "pages": 36,
         "total": null,
         "error": null
@@ -6634,7 +6029,7 @@
         "name": "Work in South Holland",
         "country": "Netherlands",
         "url": "https://jobs.workinsouthholland.nl/jobs",
-        "rows": 602,
+        "rows": 606,
         "pages": 47,
         "total": null,
         "error": null
@@ -6654,7 +6049,7 @@
         "name": "Make it in the North",
         "country": "Netherlands",
         "url": "https://www.makeitinthenorth.nl/jobs/",
-        "rows": 128,
+        "rows": 127,
         "pages": 12,
         "total": null,
         "error": null
@@ -6664,9 +6059,9 @@
         "name": "Twente Jobportal",
         "country": "Netherlands",
         "url": "https://twente.com/en/job-portal/",
-        "rows": 3693,
-        "pages": 39,
-        "total": 3693,
+        "rows": 3639,
+        "pages": 38,
+        "total": 3639,
         "error": null
       },
       {
@@ -6674,7 +6069,7 @@
         "name": "Talent Berlin",
         "country": "Germany",
         "url": "https://talent.berlin/jobs",
-        "rows": 22,
+        "rows": 20,
         "pages": 6,
         "total": null,
         "error": null
@@ -6684,7 +6079,7 @@
         "name": "Make it in Munich",
         "country": "Germany",
         "url": "https://www.make-it-in-munich.com/munich-job-board/",
-        "rows": 255,
+        "rows": 251,
         "pages": 6,
         "total": null,
         "error": null
@@ -6694,7 +6089,7 @@
         "name": "VDAB",
         "country": "Belgium",
         "url": "https://www.vdab.be/vindeenjob/jobs/jobs-in-belgium",
-        "rows": 190,
+        "rows": 189,
         "pages": 15,
         "total": null,
         "error": null
@@ -6704,9 +6099,9 @@
         "name": "Work in Luxembourg",
         "country": "Luxembourg",
         "url": "https://jobs.workinluxembourg.com/offers",
-        "rows": 620,
+        "rows": 613,
         "pages": 62,
-        "total": 620,
+        "total": 613,
         "error": null
       },
       {
@@ -6724,9 +6119,9 @@
         "name": "Workindenmark",
         "country": "Denmark",
         "url": "https://workindenmark.jobnet.dk/find-job",
-        "rows": 1685,
+        "rows": 1674,
         "pages": 17,
-        "total": 1687,
+        "total": 1674,
         "error": null
       },
       {
@@ -6734,7 +6129,7 @@
         "name": "Arbetsf\u00f6rmedlingen",
         "country": "Sweden",
         "url": "https://arbetsformedlingen.se/platsbanken",
-        "rows": 372,
+        "rows": 369,
         "pages": 10,
         "total": null,
         "error": null
@@ -6744,9 +6139,9 @@
         "name": "Sk\u00e5ne STEM jobs",
         "country": "Sweden",
         "url": "https://skane.com/live-work/international-house/stem-jobportal/",
-        "rows": 218,
+        "rows": 222,
         "pages": 23,
-        "total": 196,
+        "total": 220,
         "error": null
       },
       {
@@ -6754,8 +6149,8 @@
         "name": "Careers in Gothenburg",
         "country": "Sweden",
         "url": "https://careersingothenburg.com/",
-        "rows": 83,
-        "pages": 7,
+        "rows": 93,
+        "pages": 8,
         "total": null,
         "error": null
       },
@@ -6764,7 +6159,7 @@
         "name": "NAV arbeidsplassen",
         "country": "Norway",
         "url": "https://arbeidsplassen.nav.no/stillinger?v=6&workLanguage=Engelsk",
-        "rows": 302,
+        "rows": 306,
         "pages": 21,
         "total": null,
         "error": null
@@ -6774,9 +6169,9 @@
         "name": "Hire Helsinki",
         "country": "Finland",
         "url": "https://www.myhelsinki.fi/hire-helsinki/",
-        "rows": 696,
+        "rows": 691,
         "pages": 14,
-        "total": 696,
+        "total": 691,
         "error": null
       },
       {
@@ -6784,9 +6179,9 @@
         "name": "Work in Finland",
         "country": "Finland",
         "url": "https://www.workinfinland.com/en/jobs",
-        "rows": 1230,
+        "rows": 1218,
         "pages": 13,
-        "total": 1230,
+        "total": 1218,
         "error": null
       },
       {
@@ -6794,8 +6189,8 @@
         "name": "Work in Estonia",
         "country": "Estonia",
         "url": "https://workinestonia.com/job/",
-        "rows": 314,
-        "pages": 28,
+        "rows": 289,
+        "pages": 26,
         "total": null,
         "error": null
       },
@@ -6804,9 +6199,9 @@
         "name": "Work in Lithuania",
         "country": "Lithuania",
         "url": "https://jobs.workinlithuania.com/",
-        "rows": 250,
+        "rows": 242,
         "pages": 21,
-        "total": 250,
+        "total": 242,
         "error": null
       },
       {
@@ -6824,7 +6219,7 @@
         "name": "Workforce Australia",
         "country": "Australia",
         "url": "https://www.workforceaustralia.gov.au/individuals/jobs/search",
-        "rows": 774,
+        "rows": 760,
         "pages": 12,
         "total": null,
         "error": null
@@ -6834,7 +6229,7 @@
         "name": "Job Bank",
         "country": "Canada",
         "url": "https://www.jobbank.gc.ca/jobsearch/jobsearch",
-        "rows": 60,
+        "rows": 59,
         "pages": 8,
         "total": null,
         "error": null
@@ -6844,9 +6239,9 @@
         "name": "JobsIreland",
         "country": "Ireland",
         "url": "https://jobsireland.ie/search-jobs",
-        "rows": 4267,
+        "rows": 4101,
         "pages": 5,
-        "total": 4267,
+        "total": 4101,
         "error": null
       },
       {
@@ -6854,7 +6249,7 @@
         "name": "GOV.UK Find a job",
         "country": "United Kingdom",
         "url": "https://www.jobs.service.gov.uk/jobs",
-        "rows": 223,
+        "rows": 219,
         "pages": 14,
         "total": null,
         "error": null
@@ -6884,5 +6279,5 @@
       "Bulgaria"
     ]
   },
-  "checkedAt": "2026-12-11T20:19:10Z"
+  "checkedAt": "2026-12-12T10:40:02Z"
 }
