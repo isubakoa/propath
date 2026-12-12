@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T21:05:46.564Z",
+  "generatedAt": "2026-12-12T11:24:20.199Z",
   "companies": {
     "adyen": {
       "ok": true,
@@ -13,7 +13,7 @@
     },
     "atlassian": {
       "ok": true,
-      "found": 207,
+      "found": 202,
       "roles": [
         {
           "title": "Principal Product Designer, Jira",
@@ -120,12 +120,6 @@
           "title": "Senior Manager, Design Operations – Workshop Facilitation & Enablement",
           "url": "https://careers.americanexpress.com/en/sites/CX_1/job/26016816/?keyword=design",
           "location": "New York, NY, United States",
-          "postedDate": null
-        },
-        {
-          "title": "Creative Director, Card Design",
-          "url": "https://careers.americanexpress.com/en/sites/CX_1/job/26013970/?keyword=design",
-          "location": "Atlanta, GA, United States",
           "postedDate": null
         }
       ]
@@ -297,27 +291,15 @@
           "postedDate": null
         },
         {
-          "title": "New Grad-Mechanical Design-Material",
-          "url": "https://jobs.ericsson.com/careers/job/563121777171640?domain=ericsson.com",
-          "location": "Beijing, China",
-          "postedDate": null
-        },
-        {
-          "title": "New Grad-Board Power Design-BJ",
-          "url": "https://jobs.ericsson.com/careers/job/563121777172791?domain=ericsson.com",
-          "location": "Beijing, China",
+          "title": "Mobile Networks E2E Design and Optimization RAN Core Specialist",
+          "url": "https://jobs.ericsson.com/careers/job/563121777570604?domain=ericsson.com",
+          "location": "Madrid, Spain",
           "postedDate": null
         },
         {
           "title": "Radio HW Design Power Amplifier",
           "url": "https://jobs.ericsson.com/careers/job/563121777705308?domain=ericsson.com",
           "location": "Yokohama, Japan",
-          "postedDate": null
-        },
-        {
-          "title": "Mobile Networks E2E Design and Optimization RAN Core Specialist",
-          "url": "https://jobs.ericsson.com/careers/job/563121777570604?domain=ericsson.com",
-          "location": "Madrid, Spain",
           "postedDate": null
         },
         {
@@ -330,6 +312,18 @@
           "title": "Manager of System Design Team 1",
           "url": "https://jobs.ericsson.com/careers/job/563121777152655?domain=ericsson.com",
           "location": "Yokohama, Japan",
+          "postedDate": null
+        },
+        {
+          "title": "New Grad-Mechanical Design-Material",
+          "url": "https://jobs.ericsson.com/careers/job/563121777171640?domain=ericsson.com",
+          "location": "Beijing, China",
+          "postedDate": null
+        },
+        {
+          "title": "New Grad-Board Power Design-BJ",
+          "url": "https://jobs.ericsson.com/careers/job/563121777172791?domain=ericsson.com",
+          "location": "Beijing, China",
           "postedDate": null
         }
       ]
@@ -351,9 +345,21 @@
           "postedDate": null
         },
         {
-          "title": "Secure by Design Ops (Network Security Risk Management)",
-          "url": "https://jobs.vodafone.com/careers/job/563018698419262?domain=vodafone.com",
-          "location": "Pune, India",
+          "title": "VodafoneThree - Organisation Design and Transformation Manager",
+          "url": "https://jobs.vodafone.com/careers/job/563018698507620?domain=vodafone.com",
+          "location": "London, United Kingdom; Newbury, United Kingdom",
+          "postedDate": null
+        },
+        {
+          "title": "Secure by Design Manager Telecom Networks",
+          "url": "https://jobs.vodafone.com/careers/job/563018698373038?domain=vodafone.com",
+          "location": "Lisbon, Portugal",
+          "postedDate": null
+        },
+        {
+          "title": "Secure by Design Manager, Satellite Networks",
+          "url": "https://jobs.vodafone.com/careers/job/563018698377633?domain=vodafone.com",
+          "location": "Lisbon, Portugal",
           "postedDate": null
         },
         {
@@ -369,15 +375,9 @@
           "postedDate": null
         },
         {
-          "title": "VodafoneThree - Organisation Design and Transformation Manager",
-          "url": "https://jobs.vodafone.com/careers/job/563018698507620?domain=vodafone.com",
-          "location": "London, United Kingdom; Newbury, United Kingdom",
-          "postedDate": null
-        },
-        {
-          "title": "Secure by Design Manager Telecom Networks",
-          "url": "https://jobs.vodafone.com/careers/job/563018698373038?domain=vodafone.com",
-          "location": "Lisbon, Portugal",
+          "title": "VodafoneThree - Solution Design Authority (SD-WAN)",
+          "url": "https://jobs.vodafone.com/careers/job/563018698091320?domain=vodafone.com",
+          "location": "",
           "postedDate": null
         }
       ]
@@ -426,7 +426,7 @@
     },
     "citibank": {
       "ok": true,
-      "found": 15,
+      "found": 14,
       "roles": [
         {
           "title": "UX/Product Designer (AI-Enabled Design & Prototyping)",
@@ -463,18 +463,12 @@
           "url": "https://citi.eightfold.ai/careers/job/859039294827?domain=citi.com",
           "location": "London, United Kingdom",
           "postedDate": null
-        },
-        {
-          "title": "Banamex AI Product Designer",
-          "url": "https://citi.eightfold.ai/careers/job/859039034225?domain=citi.com",
-          "location": "México D.F., Mexico",
-          "postedDate": null
         }
       ]
     },
     "heineken": {
       "ok": true,
-      "found": 14,
+      "found": 13,
       "roles": []
     },
     "telenor": {
@@ -509,12 +503,12 @@
     },
     "hexagon": {
       "ok": true,
-      "found": 82,
+      "found": 84,
       "roles": []
     },
     "natwest-group": {
       "ok": true,
-      "found": 25,
+      "found": 2,
       "roles": []
     },
     "klm": {
@@ -523,7 +517,7 @@
     },
     "goldman-sachs": {
       "ok": true,
-      "found": 58,
+      "found": 60,
       "roles": [
         {
           "title": "GBM - Public Dept-London-Vice President-UX Designer – Design the Future of Operations Internal Workflow Platforms",
@@ -538,15 +532,15 @@
       "found": 19,
       "roles": [
         {
-          "title": "Client Segment Risk Conduct, Controls & Governance - Control Design - Vice President",
-          "url": "https://morganstanley.eightfold.ai/careers/job/549799090035?domain=morganstanley.com",
-          "location": "Harrison, United States",
-          "postedDate": null
-        },
-        {
           "title": "Senior UX Design Lead - Advisory - Vice President",
           "url": "https://morganstanley.eightfold.ai/careers/job/549800099839?domain=morganstanley.com",
           "location": "New York, United States",
+          "postedDate": null
+        },
+        {
+          "title": "Client Segment Risk Conduct, Controls & Governance - Control Design - Vice President",
+          "url": "https://morganstanley.eightfold.ai/careers/job/549799090035?domain=morganstanley.com",
+          "location": "Harrison, United States",
           "postedDate": null
         },
         {
@@ -569,7 +563,7 @@
     },
     "vanderlande": {
       "ok": true,
-      "found": 215,
+      "found": 216,
       "roles": []
     },
     "tomtom": {
@@ -606,7 +600,7 @@
     },
     "sky": {
       "ok": true,
-      "found": 13,
+      "found": 15,
       "roles": [
         {
           "title": "Senior Product Designer",
@@ -705,12 +699,18 @@
     },
     "siemens": {
       "ok": true,
-      "found": 17,
+      "found": 18,
       "roles": [
         {
-          "title": "Teknisk Designer",
-          "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/524537",
-          "location": "Odense, Syddanmark, Denmark",
+          "title": "Electronics Design Summer Placement (3 months)",
+          "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/529191",
+          "location": "Congleton, Cheshire East, UNITED KINGDOM OF GREAT BRITAIN AND NORTHERN IRELAND",
+          "postedDate": null
+        },
+        {
+          "title": "AI Process Designer / Use Case Manager (w/m/d)",
+          "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/529658",
+          "location": "Munich, Bayern, Germany",
           "postedDate": null
         },
         {
