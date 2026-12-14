@@ -1,4 +1,5 @@
 import json
+from datetime import date
 import os
 import sys
 
@@ -26,6 +27,7 @@ import skane
 import south_holland
 import talent_berlin
 import twente
+import uxwork
 import vdab
 import welcome_to_nl
 import work_in_austria
@@ -359,7 +361,7 @@ rows, health = gothenburg.read(sleep=NO_SLEEP, search=no_answer)
 check("missing search answer reported", health["error"], "'product manager' page 1: Timeout 30000ms exceeded")
 
 print("-- registry, switches, markets --")
-check("24 hubs", len(HUB_IDS), 24)
+check("25 hubs", len(HUB_IDS), 25)
 check("every hub's country is a market", all(h["country"] in CANONICAL_MARKETS for h in HUBS), True)
 HUB_ONLY = ("Finland", "Estonia", "Austria", "Denmark", "Sweden", "Norway", "Belgium", "Luxembourg", "Lithuania", "Malta",
             "France", "Spain", "Portugal", "Switzerland", "Cyprus", "Latvia", "Hungary", "Bulgaria")
@@ -782,6 +784,55 @@ check("refused directly (403) -> read through Chrome from the jobs page",
       ([find_a_job.START_PAGE], len(find_a_job.QUERIES), 1, "https://www.jobs.service.gov.uk/jobs/c1", None))
 check("other direct failure reported", find_a_job.read(http=FakeHttp(lambda m, u, k: Resp(500)), sleep=NO_SLEEP)[1]["error"],
       "'ux designer' page 1: HTTP 500")
+
+print("-- UX Work --")
+UX_TODAY = date(2026, 12, 14)
+
+
+def ux_item(i, title="Senior Product Designer at Acme", company="Acme", where="Amsterdam", kind="Full-time", lang="English", new="New", **extra):
+    pin = '<svg class="bi bi-geo-alt"><path d="M8 16"/></svg> '
+    item = {"titel": title, "bedrijfsnaam": company, "intro": pin + where, "sec_text": f"Product Design &bull; {kind} &bull; {lang}",
+            "url": f"https://uxwork.nl/en/job/x_{i}/", "promoted": "", "closed": "", "new": new, "ad": ""}
+    item.update(extra)
+    return item
+
+
+UX_PAGE_1 = [ux_item(1), ux_item(2, new="3d", where="Amsterdam, Zwolle"), ux_item(3, lang="Dutch"), ux_item(4, lang="Dutch, English"),
+             ux_item(5, kind="Freelance"), ux_item(6, where="Remote"), ux_item(7, closed="closed"), ux_item(8, ad="ad", sec_text="<b>Sponsored</b>"),
+             ux_item(9, title="UX Lead", company="Bol", lang="Engels", new='<span class="badge">New</span>')]
+
+
+def ux_answer(method, url, kw):
+    return Resp(200, {1: UX_PAGE_1, 2: [ux_item(10, new="12d", where="Den Haag")], 3: [ux_item(11, closed="closed")], 4: [ux_item(12)]}.get(kw["params"]["page"], []))
+
+
+http = FakeHttp(ux_answer)
+rows, health = uxwork.read(http=http, sleep=NO_SLEEP, today=UX_TODAY)
+check("pages until one with only closed listings (the old ones that follow)", [c[2]["params"]["page"] for c in http.calls], [1, 2, 3])
+check("English only; freelance, remote, closed and sponsored skipped",
+      [r["job_url"].rsplit("_", 1)[1] for r in rows], ["1/", "2/", "9/", "10/"])
+check("row: title without 'at company', first city, today for New",
+      (rows[0]["title"], rows[0]["company"], rows[0]["location"], rows[0]["date_posted"]), ("Senior Product Designer", "Acme", "Amsterdam, Netherlands", "2026-12-14"))
+check("'3d' and '12d' are days before today", [rows[1]["date_posted"], rows[1]["location"], rows[3]["date_posted"]], ["2026-12-11", "Amsterdam, Netherlands", "2026-12-02"])
+check("health", (health["rows"], health["error"]), (4, None))
+
+
+class UxPage:
+    def __init__(self):
+        self.visited = []
+
+    def goto(self, url, **kw):
+        self.visited.append(url)
+
+    def evaluate(self, js, url):
+        return {"status": 200, "text": json.dumps(UX_PAGE_1 if "page=1" in url else [])}
+
+
+ux_page = UxPage()
+rows, health = uxwork.read(http=FakeHttp(lambda m, u, k: Resp(200, text="<html>Checking your browser</html>")), sleep=NO_SLEEP, today=UX_TODAY,
+                           browser_runner=lambda c, read_with: read_with(type("B", (), {"page": ux_page})()))
+check("blocked directly (challenge page) -> read through Chrome from the jobs page", (ux_page.visited, len(rows), health["error"]),
+      ([uxwork.START_PAGE], 3, None))
 
 print("-- Brainport (browser answers faked) --")
 bp_calls = []
