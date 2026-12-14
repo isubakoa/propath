@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T17:17:15.743Z",
+  "generatedAt": "2026-12-14T07:27:34.191Z",
   "companies": {
     "adyen": {
       "ok": true,
@@ -91,7 +91,7 @@
     },
     "kiwibank": {
       "ok": true,
-      "found": 5,
+      "found": 8,
       "roles": []
     },
     "american-express": {
@@ -114,12 +114,6 @@
           "title": "Senior Product Designer, Venues - Resy",
           "url": "https://careers.americanexpress.com/en/sites/CX_1/job/26010340/?keyword=design",
           "location": "Chicago, IL, United States",
-          "postedDate": null
-        },
-        {
-          "title": "Senior Manager, Design Operations – Workshop Facilitation & Enablement",
-          "url": "https://careers.americanexpress.com/en/sites/CX_1/job/26016816/?keyword=design",
-          "location": "New York, NY, United States",
           "postedDate": null
         }
       ]
@@ -282,7 +276,7 @@
     },
     "ericsson": {
       "ok": true,
-      "found": 18,
+      "found": 15,
       "roles": [
         {
           "title": "Radio Hardware Digital Design",
@@ -306,12 +300,6 @@
           "title": "New Grad-Mechanical Design-Material",
           "url": "https://jobs.ericsson.com/careers/job/563121777171640?domain=ericsson.com",
           "location": "Beijing, China",
-          "postedDate": null
-        },
-        {
-          "title": "CAD Design Enablement TPM",
-          "url": "https://jobs.ericsson.com/careers/job/563121777484574?domain=ericsson.com",
-          "location": "Austin, United States",
           "postedDate": null
         },
         {
@@ -345,21 +333,9 @@
           "postedDate": null
         },
         {
-          "title": "Senior Manager - Secure by Design - CIS - VOIS",
-          "url": "https://jobs.vodafone.com/careers/job/563018698178807?domain=vodafone.com",
-          "location": "Pune, India",
-          "postedDate": null
-        },
-        {
-          "title": "VodafoneThree - Solution Design Authority (SD-WAN)",
-          "url": "https://jobs.vodafone.com/careers/job/563018698091320?domain=vodafone.com",
-          "location": "",
-          "postedDate": null
-        },
-        {
-          "title": "Secure by Design Solution Expert",
-          "url": "https://jobs.vodafone.com/careers/job/563018698421674?domain=vodafone.com",
-          "location": "Pune, India",
+          "title": "Senior Digital & OSS E2E Solution Design Authority",
+          "url": "https://jobs.vodafone.com/careers/job/563018695387687?domain=vodafone.com",
+          "location": "Lisbon, Portugal",
           "postedDate": null
         },
         {
@@ -369,8 +345,8 @@
           "postedDate": null
         },
         {
-          "title": "Secure by Design Manager, Satellite Networks",
-          "url": "https://jobs.vodafone.com/careers/job/563018698377633?domain=vodafone.com",
+          "title": "Secure by Design Manager Telecom Networks",
+          "url": "https://jobs.vodafone.com/careers/job/563018698373038?domain=vodafone.com",
           "location": "Lisbon, Portugal",
           "postedDate": null
         },
@@ -381,14 +357,26 @@
           "postedDate": null
         },
         {
-          "title": "Secure by Design Manager Telecom Networks",
-          "url": "https://jobs.vodafone.com/careers/job/563018698373038?domain=vodafone.com",
-          "location": "Lisbon, Portugal",
+          "title": "Secure by Design Solution Expert",
+          "url": "https://jobs.vodafone.com/careers/job/563018698421674?domain=vodafone.com",
+          "location": "Pune, India",
           "postedDate": null
         },
         {
           "title": "Secure by Design Ops (Network Security Risk Management)",
           "url": "https://jobs.vodafone.com/careers/job/563018698419262?domain=vodafone.com",
+          "location": "Pune, India",
+          "postedDate": null
+        },
+        {
+          "title": "Secure by Design Manager, Satellite Networks",
+          "url": "https://jobs.vodafone.com/careers/job/563018698377633?domain=vodafone.com",
+          "location": "Lisbon, Portugal",
+          "postedDate": null
+        },
+        {
+          "title": "Senior Manager - Secure by Design - CIS - VOIS",
+          "url": "https://jobs.vodafone.com/careers/job/563018698178807?domain=vodafone.com",
           "location": "Pune, India",
           "postedDate": null
         }
@@ -485,7 +473,7 @@
     },
     "telenor": {
       "ok": true,
-      "found": 41,
+      "found": 39,
       "roles": []
     },
     "triodos-bank": {
@@ -520,7 +508,7 @@
     },
     "natwest-group": {
       "ok": true,
-      "found": 47,
+      "found": 67,
       "roles": []
     },
     "klm": {
@@ -529,7 +517,7 @@
     },
     "goldman-sachs": {
       "ok": true,
-      "found": 59,
+      "found": 60,
       "roles": [
         {
           "title": "GBM - Public Dept-London-Vice President-UX Designer – Design the Future of Operations Internal Workflow Platforms",
@@ -544,21 +532,15 @@
       "found": 19,
       "roles": [
         {
-          "title": "Client Segment Risk Conduct, Controls & Governance - Control Design - Vice President",
-          "url": "https://morganstanley.eightfold.ai/careers/job/549799090035?domain=morganstanley.com",
-          "location": "Harrison, United States",
-          "postedDate": null
-        },
-        {
           "title": "Senior UX Design Lead - Advisory - Vice President",
           "url": "https://morganstanley.eightfold.ai/careers/job/549800099839?domain=morganstanley.com",
           "location": "New York, United States",
           "postedDate": null
         },
         {
-          "title": "Instructional Designer, Client Segments, Director, Wealth Management",
-          "url": "https://morganstanley.eightfold.ai/careers/job/549801500409?domain=morganstanley.com",
-          "location": "Mumbai, India",
+          "title": "Client Segment Risk Conduct, Controls & Governance - Control Design - Vice President",
+          "url": "https://morganstanley.eightfold.ai/careers/job/549799090035?domain=morganstanley.com",
+          "location": "Harrison, United States",
           "postedDate": null
         }
       ]
@@ -575,7 +557,7 @@
     },
     "vanderlande": {
       "ok": true,
-      "found": 216,
+      "found": 215,
       "roles": []
     },
     "tomtom": {
@@ -595,7 +577,7 @@
     },
     "vodafoneziggo": {
       "ok": true,
-      "found": 38,
+      "found": 37,
       "roles": [
         {
           "title": "Medior UX Designer",
@@ -677,12 +659,12 @@
     },
     "rabobank": {
       "ok": true,
-      "found": 3,
+      "found": 4,
       "roles": [
         {
-          "title": "Strategic Service Designer – Business Lending",
-          "url": "https://rabobank.jobs/en/job/strategic-service-designer-business-lending/JR_00147942/?",
-          "location": "Utrecht, nl",
+          "title": "Design Lead - Online Banking",
+          "url": "https://rabobank.jobs/en/job/design-lead-online-banking/JR_00146837/?",
+          "location": "Sydney, au",
           "postedDate": null
         },
         {
@@ -692,9 +674,9 @@
           "postedDate": null
         },
         {
-          "title": "Design Lead - Online Banking",
-          "url": "https://rabobank.jobs/en/job/design-lead-online-banking/JR_00146837/?",
-          "location": "Sydney, au",
+          "title": "Strategic Service Designer – Business Lending",
+          "url": "https://rabobank.jobs/en/job/strategic-service-designer-business-lending/JR_00147942/?",
+          "location": "Utrecht, nl",
           "postedDate": null
         }
       ]
@@ -711,24 +693,18 @@
     },
     "siemens": {
       "ok": true,
-      "found": 17,
+      "found": 18,
       "roles": [
         {
-          "title": "Electronics Design Summer Placement (3 months)",
-          "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/529191",
-          "location": "Congleton, Cheshire East, UNITED KINGDOM OF GREAT BRITAIN AND NORTHERN IRELAND",
+          "title": "Design Manager (Traction Power Systems)",
+          "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/505111",
+          "location": "Singapore, Central Singapore, Singapore",
           "postedDate": null
         },
         {
           "title": "Senior UX Designer",
           "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/532403",
           "location": "Chennai, Tamil Nadu, India",
-          "postedDate": null
-        },
-        {
-          "title": "AI Process Designer / Use Case Manager (w/m/d)",
-          "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/529658",
-          "location": "Munich, Bayern, Germany",
           "postedDate": null
         },
         {
@@ -751,7 +727,7 @@
     },
     "lebara": {
       "ok": true,
-      "found": 2,
+      "found": 0,
       "roles": []
     },
     "revolut": {
