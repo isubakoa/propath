@@ -25,7 +25,7 @@ ATS_REQUIRED = {
     "bamboohr": {"slug"}, "workday": {"slug"},
     "oraclecloud": {"host", "site"}, "html": {"url", "linkPattern"},
     "hibob": {"host"}, "eightfold": {"host", "domain"}, "revolutpeople": {"slug"}, "phenom": {"url"},
-    "taleo": {"host", "section", "portal"}, "mokahr": {"orgId", "siteId"}, "jibe": {"host", "locations"}, "brassring": {"host", "partnerId", "siteId"},
+    "taleo": {"host", "section", "portal"}, "mokahr": {"orgId", "siteId"}, "jibe": {"host"}, "brassring": {"host", "partnerId", "siteId"},
     "snapshot": {"slug"},
     "unknown": set(), "other": set(),
     "nordea": set(), "dassault": set(), "amazon": set(),

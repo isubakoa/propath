@@ -10633,6 +10633,33 @@
         "type": "greenhouse",
         "slug": "akqa"
       }
+    },
+    {
+      "region": "Europe/UK",
+      "name": "HERE Technologies",
+      "slug": "here-technologies",
+      "category": "Navigation & Location Technology",
+      "hq": "Amsterdam, Netherlands",
+      "founded": 1985,
+      "asia": "some",
+      "asiaNote": "Offices in Mumbai and other Indian cities, China and Yokohama had open roles on 2026-12-14; India and China are outside the target markets.",
+      "sponsorship": "likely",
+      "sponsorshipNote": "Established employer — the UK Skilled Worker visa or an EU Blue Card / national work-permit route (e.g. the Dutch kennismigrant route) is the standard path for specialist design hires at firms this size. Not individually checked against an official sponsor registry.",
+      "note": "Mapping and location-data platform for automotive, logistics and enterprise; HQ in Amsterdam.",
+      "url": "https://careers.here.com/jobs",
+      "openStatus": "none",
+      "openRoles": [],
+      "openNote": "iCIMS careers site with a public Jibe job API (careers.here.com/api/jobs), read whole: 54 roles on 2026-12-14 (US 18, India 11, Netherlands 9, Poland 6), no design roles that day. Checked live by ProPath (see ats). Added by Isu, 2026-12-14.",
+      "ats": {
+        "type": "jibe",
+        "host": "careers.here.com"
+      },
+      "match": {
+        "aliases": [
+          "HERE Global",
+          "HERE Europe"
+        ]
+      }
     }
   ]
 }
