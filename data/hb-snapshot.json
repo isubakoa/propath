@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T10:27:13Z",
+  "generatedAt": "2026-12-16T20:14:03Z",
   "companies": {
     "adyen": {
       "roles": [
@@ -39,6 +39,18 @@
           ],
           "sponsorshipSignal": [],
           "lastSeenAt": "2026-12-15"
+        },
+        {
+          "title": "Product Design Manager, Unified Platform",
+          "location": "Amsterdam, Netherlands",
+          "url": "https://uxwork.nl/en/job/productdesignmanagerunifiedplatform-adyen_4456/",
+          "postedDate": "2026-12-15",
+          "source": "uxwork",
+          "sources": [
+            "uxwork"
+          ],
+          "sponsorshipSignal": [],
+          "lastSeenAt": "2026-12-16"
         }
       ]
     },
@@ -82,7 +94,7 @@
             "uxwork"
           ],
           "sponsorshipSignal": [],
-          "lastSeenAt": "2026-12-15"
+          "lastSeenAt": "2026-12-16"
         }
       ]
     },
@@ -424,7 +436,7 @@
             "uxwork"
           ],
           "sponsorshipSignal": [],
-          "lastSeenAt": "2026-12-15"
+          "lastSeenAt": "2026-12-16"
         },
         {
           "title": "Lead UX Writer",
@@ -436,7 +448,7 @@
             "uxwork"
           ],
           "sponsorshipSignal": [],
-          "lastSeenAt": "2026-12-15"
+          "lastSeenAt": "2026-12-16"
         }
       ]
     },
@@ -452,7 +464,7 @@
             "uxwork"
           ],
           "sponsorshipSignal": [],
-          "lastSeenAt": "2026-12-15"
+          "lastSeenAt": "2026-12-16"
         }
       ]
     },
@@ -468,7 +480,7 @@
             "uxwork"
           ],
           "sponsorshipSignal": [],
-          "lastSeenAt": "2026-12-15"
+          "lastSeenAt": "2026-12-16"
         }
       ]
     },
@@ -484,7 +496,7 @@
             "uxwork"
           ],
           "sponsorshipSignal": [],
-          "lastSeenAt": "2026-12-15"
+          "lastSeenAt": "2026-12-16"
         }
       ]
     },
@@ -500,7 +512,7 @@
             "uxwork"
           ],
           "sponsorshipSignal": [],
-          "lastSeenAt": "2026-12-15"
+          "lastSeenAt": "2026-12-16"
         }
       ]
     },
@@ -846,6 +858,62 @@
         "lastSeenAt": "2026-12-16"
       },
       {
+        "employer": "Codekeeper",
+        "market": "Netherlands",
+        "title": "Product Designer (Figma)",
+        "location": "Den Haag, Netherlands",
+        "url": "https://uxwork.nl/en/job/productdesignerfigma-codekeeper_4474/",
+        "postedDate": "2026-12-16",
+        "source": "uxwork",
+        "sources": [
+          "uxwork"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-12-16"
+      },
+      {
+        "employer": "adidas",
+        "market": "Netherlands",
+        "title": "UX Researcher",
+        "location": "Amsterdam, Netherlands",
+        "url": "https://uxwork.nl/en/job/uxresearcher-adidas_4473/",
+        "postedDate": "2026-12-16",
+        "source": "uxwork",
+        "sources": [
+          "uxwork"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-12-16"
+      },
+      {
+        "employer": "Catalyzed",
+        "market": "Netherlands",
+        "title": "UX Designer",
+        "location": "Rotterdam, Netherlands",
+        "url": "https://uxwork.nl/en/job/uxdesigner-catalyzed_4472/",
+        "postedDate": "2026-12-16",
+        "source": "uxwork",
+        "sources": [
+          "uxwork"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-12-16"
+      },
+      {
+        "employer": "Technical Sciences - Center for the Theory of Inte",
+        "market": "Denmark",
+        "title": "3-year part-time position as Special consultant in an Interdisciplinary Research Center on Computational Thinking and Design at Computer Science, Aarhus University",
+        "location": "Aarhus, Denmark",
+        "url": "https://workindenmark.jobnet.dk/find-job/5cb285b0-2ffc-49a1-884a-fa6284a59742",
+        "postedDate": "2026-12-16",
+        "source": "workindenmark",
+        "sources": [
+          "workindenmark"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-12-16"
+      },
+      {
         "employer": "AFA Dispensing",
         "market": "Netherlands",
         "title": "Senior Product Designer",
@@ -1084,7 +1152,7 @@
           "uxwork"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-15"
+        "lastSeenAt": "2026-12-16"
       },
       {
         "employer": "Brivo",
@@ -1098,7 +1166,7 @@
           "uxwork"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-15"
+        "lastSeenAt": "2026-12-16"
       },
       {
         "employer": "Loop Earplugs",
@@ -1112,7 +1180,7 @@
           "uxwork"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-15"
+        "lastSeenAt": "2026-12-16"
       },
       {
         "employer": "RLE INTERNATIONAL Group",
@@ -1266,7 +1334,7 @@
           "uxwork"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-15"
+        "lastSeenAt": "2026-12-16"
       },
       {
         "employer": "AgriPlace",
@@ -1308,7 +1376,7 @@
           "uxwork"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-15"
+        "lastSeenAt": "2026-12-16"
       },
       {
         "employer": "TUI",
@@ -1322,7 +1390,7 @@
           "uxwork"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-15"
+        "lastSeenAt": "2026-12-16"
       },
       {
         "employer": "All Your BI",
@@ -1336,7 +1404,7 @@
           "uxwork"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-15"
+        "lastSeenAt": "2026-12-16"
       },
       {
         "employer": "HousingAnywhere",
@@ -1368,22 +1436,6 @@
         "lastSeenAt": "2026-12-16"
       },
       {
-        "employer": "Nearfield Instruments",
-        "market": "Netherlands",
-        "title": "Senior UX/UI Designer",
-        "location": "Rotterdam, Netherlands",
-        "url": "https://careers.nearfieldinstruments.com/o/senior-uxui-designer",
-        "postedDate": "2026-12-03",
-        "source": "welcometonl",
-        "sources": [
-          "welcometonl",
-          "southholland",
-          "uxwork"
-        ],
-        "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-16"
-      },
-      {
         "employer": "Tebi",
         "market": "Netherlands",
         "title": "Senior Product Designer - AI Team",
@@ -1395,7 +1447,7 @@
           "uxwork"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-15"
+        "lastSeenAt": "2026-12-16"
       },
       {
         "employer": "Tebi",
@@ -1409,7 +1461,7 @@
           "uxwork"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-15"
+        "lastSeenAt": "2026-12-16"
       },
       {
         "employer": "Incluso AB",
@@ -1437,7 +1489,23 @@
           "uxwork"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-15"
+        "lastSeenAt": "2026-12-16"
+      },
+      {
+        "employer": "Nearfield Instruments",
+        "market": "Netherlands",
+        "title": "Senior UX/UI Designer",
+        "location": "Rotterdam, Netherlands",
+        "url": "https://careers.nearfieldinstruments.com/o/senior-uxui-designer",
+        "postedDate": "2026-12-01",
+        "source": "welcometonl",
+        "sources": [
+          "welcometonl",
+          "southholland",
+          "uxwork"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-12-16"
       },
       {
         "employer": "Tellow",
@@ -1465,7 +1533,7 @@
           "uxwork"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-15"
+        "lastSeenAt": "2026-12-16"
       },
       {
         "employer": "Sellhelp AB",
@@ -1521,7 +1589,7 @@
           "uxwork"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-15"
+        "lastSeenAt": "2026-12-16"
       },
       {
         "employer": "KU - SCIENCE - IGN frb campus omr. 3",
@@ -1591,7 +1659,7 @@
           "uxwork"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-15"
+        "lastSeenAt": "2026-12-16"
       },
       {
         "employer": "Designit",
@@ -1605,7 +1673,7 @@
           "uxwork"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-15"
+        "lastSeenAt": "2026-12-16"
       },
       {
         "employer": "Actief Interim Hoogstraten",
@@ -1689,7 +1757,7 @@
           "uxwork"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-15"
+        "lastSeenAt": "2026-12-16"
       },
       {
         "employer": "KU - SCIENCE - IGN frb campus omr. 3",
@@ -1717,7 +1785,7 @@
           "uxwork"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-15"
+        "lastSeenAt": "2026-12-16"
       },
       {
         "employer": "SkyCell AG",
@@ -1731,7 +1799,7 @@
           "uxwork"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-15"
+        "lastSeenAt": "2026-12-16"
       },
       {
         "employer": "Yacht Audio AVIT GmbH",
@@ -1759,7 +1827,22 @@
           "uxwork"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-15"
+        "lastSeenAt": "2026-12-16"
+      },
+      {
+        "employer": "Picnic",
+        "market": "Netherlands",
+        "title": "Early career Product Designer - Mobile App",
+        "location": "Amsterdam, Netherlands",
+        "url": "https://jobs.picnic.app/en/vacancies/JH3JLP3F/consumer/early-career-product-designer-mobile-app/amsterdam/north-holland/netherlands",
+        "postedDate": "2026-11-20",
+        "source": "welcometonl",
+        "sources": [
+          "welcometonl",
+          "uxwork"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-12-16"
       },
       {
         "employer": "H & M Hennes & Mauritz GBC AB",
@@ -1817,7 +1900,7 @@
           "uxwork"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-15"
+        "lastSeenAt": "2026-12-16"
       },
       {
         "employer": "SendCloud",
@@ -1932,7 +2015,7 @@
           "uxwork"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-15"
+        "lastSeenAt": "2026-12-16"
       },
       {
         "employer": "ParkBee",
@@ -1988,7 +2071,7 @@
           "uxwork"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-15"
+        "lastSeenAt": "2026-12-16"
       },
       {
         "employer": "Mendix",
@@ -2018,7 +2101,7 @@
           "uxwork"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-15"
+        "lastSeenAt": "2026-12-16"
       },
       {
         "employer": "Booking Experts",
@@ -2032,7 +2115,7 @@
           "uxwork"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-15"
+        "lastSeenAt": "2026-12-16"
       },
       {
         "employer": "Picnic",
@@ -2043,21 +2126,6 @@
         "postedDate": "2026-10-21",
         "source": "uxwork",
         "sources": [
-          "uxwork"
-        ],
-        "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-15"
-      },
-      {
-        "employer": "Picnic",
-        "market": "Netherlands",
-        "title": "Early career Product Designer - Mobile App",
-        "location": "Amsterdam, Netherlands",
-        "url": "https://jobs.picnic.app/en/vacancies/JH3JLP3F/consumer/early-career-product-designer-mobile-app/amsterdam/north-holland/netherlands",
-        "postedDate": "2026-10-16",
-        "source": "welcometonl",
-        "sources": [
-          "welcometonl",
           "uxwork"
         ],
         "sponsorshipSignal": [],
@@ -2117,7 +2185,7 @@
           "uxwork"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-15"
+        "lastSeenAt": "2026-12-16"
       },
       {
         "employer": "ROCK RECRUITMENT",
@@ -2145,7 +2213,7 @@
           "uxwork"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-15"
+        "lastSeenAt": "2026-12-16"
       },
       {
         "employer": "Snowprint Studios AB",
@@ -2243,7 +2311,7 @@
           "uxwork"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-15"
+        "lastSeenAt": "2026-12-16"
       },
       {
         "employer": "Beyond Sports",
@@ -2271,7 +2339,7 @@
           "uxwork"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-15"
+        "lastSeenAt": "2026-12-16"
       },
       {
         "employer": "Hitachi Energy Sweden AB",
@@ -2299,7 +2367,7 @@
           "uxwork"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-15"
+        "lastSeenAt": "2026-12-16"
       },
       {
         "employer": "Sopra Steria",
@@ -2369,7 +2437,7 @@
           "uxwork"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-15"
+        "lastSeenAt": "2026-12-16"
       },
       {
         "employer": "XABLU",
@@ -2383,7 +2451,7 @@
           "uxwork"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-15"
+        "lastSeenAt": "2026-12-16"
       },
       {
         "employer": "Canonical",
@@ -2397,7 +2465,7 @@
           "uxwork"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-15"
+        "lastSeenAt": "2026-12-16"
       },
       {
         "employer": "Academic Work",
@@ -2663,20 +2731,6 @@
         "lastSeenAt": "2026-12-16"
       },
       {
-        "employer": "Mott MacDonald",
-        "market": "United Kingdom",
-        "title": "Design Lead",
-        "location": "Durham, United Kingdom",
-        "url": "https://www.jobs.service.gov.uk/jobs/6b05e1924560216823853f23",
-        "postedDate": null,
-        "source": "findajob",
-        "sources": [
-          "findajob"
-        ],
-        "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-16"
-      },
-      {
         "employer": "Web Recruit Ltd",
         "market": "United Kingdom",
         "title": "Technical Product Designer",
@@ -2738,6 +2792,34 @@
         "title": "Designer / Design Researcher",
         "location": "Cardiff, United Kingdom",
         "url": "https://www.jobs.service.gov.uk/jobs/6b2149f9bd563bc116fbb5b6",
+        "postedDate": null,
+        "source": "findajob",
+        "sources": [
+          "findajob"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-12-16"
+      },
+      {
+        "employer": "Arc",
+        "market": "Netherlands",
+        "title": "CMF & Product Experience Designer",
+        "location": "Groningen, Netherlands",
+        "url": "https://vacancies.recruitee.com/o/cmf-product-experience-designer",
+        "postedDate": null,
+        "source": "makeitinthenorth",
+        "sources": [
+          "makeitinthenorth"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-12-16"
+      },
+      {
+        "employer": "Mott MacDonald",
+        "market": "United Kingdom",
+        "title": "Design Lead",
+        "location": "Leeds, United Kingdom",
+        "url": "https://www.jobs.service.gov.uk/jobs/6b0814bb3940099fbb593a10",
         "postedDate": null,
         "source": "findajob",
         "sources": [
@@ -2878,7 +2960,7 @@
         "name": "Work in South Holland",
         "country": "Netherlands",
         "url": "https://jobs.workinsouthholland.nl/jobs",
-        "rows": 620,
+        "rows": 607,
         "pages": 48,
         "total": null,
         "error": null
@@ -2898,10 +2980,10 @@
         "name": "Make it in the North",
         "country": "Netherlands",
         "url": "https://www.makeitinthenorth.nl/jobs/",
-        "rows": 0,
-        "pages": 0,
+        "rows": 124,
+        "pages": 12,
         "total": null,
-        "error": "page 1: HTTP 403"
+        "error": null
       },
       {
         "id": "twente",
@@ -2918,10 +3000,10 @@
         "name": "UX Work",
         "country": "Netherlands",
         "url": "https://uxwork.nl/en/jobs/",
-        "rows": 0,
-        "pages": 0,
+        "rows": 80,
+        "pages": 15,
         "total": null,
-        "error": "page 1: Page.evaluate: Execution context was destroyed, most likely because of a navigation"
+        "error": null
       },
       {
         "id": "talentberlin",
@@ -2968,9 +3050,9 @@
         "name": "Work in Austria",
         "country": "Austria",
         "url": "https://www.workinaustria.com/en/employees/jobs",
-        "rows": 696,
+        "rows": 691,
         "pages": 7,
-        "total": 696,
+        "total": 691,
         "error": null
       },
       {
@@ -2978,9 +3060,9 @@
         "name": "Workindenmark",
         "country": "Denmark",
         "url": "https://workindenmark.jobnet.dk/find-job",
-        "rows": 1680,
+        "rows": 1672,
         "pages": 17,
-        "total": 1680,
+        "total": 1672,
         "error": null
       },
       {
@@ -2988,7 +3070,7 @@
         "name": "Arbetsf\u00f6rmedlingen",
         "country": "Sweden",
         "url": "https://arbetsformedlingen.se/platsbanken",
-        "rows": 366,
+        "rows": 368,
         "pages": 10,
         "total": null,
         "error": null
@@ -2998,9 +3080,9 @@
         "name": "Sk\u00e5ne STEM jobs",
         "country": "Sweden",
         "url": "https://skane.com/live-work/international-house/stem-jobportal/",
-        "rows": 213,
+        "rows": 219,
         "pages": 22,
-        "total": 213,
+        "total": 219,
         "error": null
       },
       {
@@ -3028,9 +3110,9 @@
         "name": "Hire Helsinki",
         "country": "Finland",
         "url": "https://www.myhelsinki.fi/hire-helsinki/",
-        "rows": 654,
+        "rows": 660,
         "pages": 14,
-        "total": 654,
+        "total": 660,
         "error": null
       },
       {
@@ -3038,9 +3120,9 @@
         "name": "Work in Finland",
         "country": "Finland",
         "url": "https://www.workinfinland.com/en/jobs",
-        "rows": 1165,
+        "rows": 1189,
         "pages": 12,
-        "total": 1165,
+        "total": 1189,
         "error": null
       },
       {
@@ -3048,7 +3130,7 @@
         "name": "Work in Estonia",
         "country": "Estonia",
         "url": "https://workinestonia.com/job/",
-        "rows": 278,
+        "rows": 279,
         "pages": 25,
         "total": null,
         "error": null
@@ -3058,9 +3140,9 @@
         "name": "Work in Lithuania",
         "country": "Lithuania",
         "url": "https://jobs.workinlithuania.com/",
-        "rows": 249,
-        "pages": 21,
-        "total": 249,
+        "rows": 256,
+        "pages": 22,
+        "total": 256,
         "error": null
       },
       {
@@ -3068,7 +3150,7 @@
         "name": "Jobsplus",
         "country": "Malta",
         "url": "https://jobsplus.gov.mt/vacancy",
-        "rows": 18,
+        "rows": 19,
         "pages": 4,
         "total": null,
         "error": null
@@ -3078,7 +3160,7 @@
         "name": "Workforce Australia",
         "country": "Australia",
         "url": "https://www.workforceaustralia.gov.au/individuals/jobs/search",
-        "rows": 769,
+        "rows": 770,
         "pages": 12,
         "total": null,
         "error": null
@@ -3088,19 +3170,19 @@
         "name": "Job Bank",
         "country": "Canada",
         "url": "https://www.jobbank.gc.ca/jobsearch/jobsearch",
-        "rows": 60,
-        "pages": 8,
+        "rows": 0,
+        "pages": 0,
         "total": null,
-        "error": null
+        "error": "'product manager' page 1: HTTPSConnectionPool(host='www.jobbank.gc.ca', port=443): Max retries exceeded with url: /jobsearch/jobsearch?searchstring=product+manager&sort=M&page=1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.jobbank.gc.ca', port=443) at 0x784a5453d650>, 'Connection to www.jobbank.gc.ca timed out. (connect timeout=25)'))"
       },
       {
         "id": "jobsireland",
         "name": "JobsIreland",
         "country": "Ireland",
         "url": "https://jobsireland.ie/search-jobs",
-        "rows": 4372,
+        "rows": 4505,
         "pages": 5,
-        "total": 4372,
+        "total": 4505,
         "error": null
       },
       {
@@ -3108,7 +3190,7 @@
         "name": "GOV.UK Find a job",
         "country": "United Kingdom",
         "url": "https://www.jobs.service.gov.uk/jobs",
-        "rows": 222,
+        "rows": 218,
         "pages": 14,
         "total": null,
         "error": null
@@ -3138,5 +3220,5 @@
       "Bulgaria"
     ]
   },
-  "checkedAt": "2026-12-16T10:11:20Z"
+  "checkedAt": "2026-12-16T19:58:54Z"
 }
