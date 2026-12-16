@@ -69,6 +69,8 @@ TRICKLE_PAUSE_MINUTES = 60
 TRICKLE_LOG_KEEP = 200
 TRICKLE_RESET_HOURS = 3
 TRICKLE_CARRY_OVER_HOURS = 24
+TRICKLE_PRIORITY_MARKET = LOCATIONS[0]
+TRICKLE_PRIORITY_MAX_HOURS = 6
 
 
 class ErrorLogCount(logging.Handler):
@@ -324,7 +326,8 @@ def trickle_round_hours():
 def trickle_settings():
     return {"paceMinutes": list(TRICKLE_PACE_MINUTES), "pauseMinutes": TRICKLE_PAUSE_MINUTES,
             "searches": len(li_searches()), "roundHours": trickle_round_hours(), "resetHours": TRICKLE_RESET_HOURS, "resetAtMidnight": True,
-            "order": list(LOCATIONS), "groups": [[p.strip('"') for p in g.split(" OR ")] for g in li_keyword_groups()]}
+            "priority": TRICKLE_PRIORITY_MARKET, "priorityMaxHours": TRICKLE_PRIORITY_MAX_HOURS,
+            "groups": [[p.strip('"') for p in g.split(" OR ")] for g in li_keyword_groups()]}
 
 
 def run_indeed_all(every_hours, debug=False, scrape=None):
@@ -378,16 +381,37 @@ def save_trickle_state(path, state):
     os.replace(tmp, path)
 
 
-def pick_trickle_search(searches, state, now_epoch):
+def is_priority_key(key):
+    return key.startswith(f"{TRICKLE_PRIORITY_MARKET}|")
+
+
+def trickle_round(keys, coverage):
+    first = [k for k in keys if is_priority_key(k)]
+    rest = [k for k in keys if not is_priority_key(k)]
+    return first + sorted(rest, key=lambda k: _epoch(coverage.get(k)) or 0)
+
+
+def pick_trickle_search(searches, state, coverage, now_epoch):
     keys = [li_key(*s) for s in searches]
     log = state.get("log") or []
     last = log[-1] if log else {}
     last_at = _epoch(last.get("at"))
     new_day = bool(last_at) and datetime.fromtimestamp(last_at).date() != datetime.fromtimestamp(now_epoch).date()
-    if not last_at or new_day or now_epoch - last_at >= TRICKLE_RESET_HOURS * 3600 or last.get("key") not in keys:
-        return searches[0], True
-    i = keys.index(last["key"])
-    return searches[(i + 1) % len(searches) if last.get("status") == "ok" else i], False
+    restarted = not last_at or new_day or now_epoch - last_at >= TRICKLE_RESET_HOURS * 3600 or last.get("key") not in keys
+    queue = [] if restarted else list(dict.fromkeys(k for k in state.get("queue") or [] if k in keys))
+    if not queue:
+        queue = trickle_round(keys, coverage)
+    stale = [k for k in keys if is_priority_key(k)
+             and now_epoch - (_epoch(coverage.get(k)) or 0) >= TRICKLE_PRIORITY_MAX_HOURS * 3600]
+    queue = stale + [k for k in queue if k not in stale]
+    return searches[keys.index(queue[0])], restarted, queue
+
+
+def requeue_after(queue, status):
+    key, rest = queue[0], queue[1:]
+    if status == "ok":
+        return rest
+    return queue if is_priority_key(key) else rest + [key]
 
 
 def carried_over_since(location, coverage, now_epoch):
@@ -438,7 +462,7 @@ def run_li_trickle_step(force=False, state_path=TRICKLE_STATE_PATH, get=None, no
     existing = load_snapshot(OUTPUT_PATH)
     all_coverage = existing.get("liCoverage") or {}
     coverage = {k: v for k, v in all_coverage.items() if k in {li_key(*s) for s in searches}}
-    (location, keywords), restarted = pick_trickle_search(searches, state, t)
+    (location, keywords), restarted, queue = pick_trickle_search(searches, state, coverage, t)
     last = _epoch(coverage.get(li_key(location, keywords))) or carried_over_since(location, all_coverage, t)
     window = (LI_FIRST_WINDOW_SECONDS if last is None
               else min(max(t - last + LI_WINDOW_MARGIN_SECONDS, LI_MIN_WINDOW_SECONDS), LI_MAX_WINDOW_SECONDS))
@@ -469,6 +493,7 @@ def run_li_trickle_step(force=False, state_path=TRICKLE_STATE_PATH, get=None, no
     else:
         state["nextAt"] = _iso_utc(t + rand.uniform(*TRICKLE_PACE_MINUTES) * 60)
     state.pop("round", None)
+    state["queue"] = requeue_after(queue, entry["status"])
     state["lastAt"] = entry["at"]
     state["log"] = ((state.get("log") or []) + [entry])[-TRICKLE_LOG_KEEP:]
 
@@ -496,7 +521,7 @@ def run_li_trickle_step(force=False, state_path=TRICKLE_STATE_PATH, get=None, no
 
     if restarted:
         print(f"[li-trickle] new day, or no search for {TRICKLE_RESET_HOURS} h or more, or the searches changed: "
-              f"starting again from the top of the order")
+              f"starting again with {TRICKLE_PRIORITY_MARKET}, then the longest waiting")
     where = f"{location} (keyword group {entry['g'] + 1} of {len(groups)})"
     if entry["status"] == "ok":
         print(f"[li-trickle] {where}: {entry['cards']} found, {entry['relevant']} relevant, {entry['new']} new to the list "

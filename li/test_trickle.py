@@ -88,9 +88,9 @@ check("existing keys kept (liHistory)", snap().get("liHistory"), [{"at": "x"}])
 check("Indeed health kept", snap()["openMarket"]["sourceHealth"]["indeed"], {"searches": 340})
 check("trickle health written", snap()["openMarket"]["sourceHealth"]["li"]["mode"], "trickle")
 check("trickle settings written", snap()["openMarket"]["liTrickle"]["searches"], len(searches))
-check("settings carry the order and the title groups", (snap()["openMarket"]["liTrickle"]["order"], snap()["openMarket"]["liTrickle"]["groups"][0][0],
+check("settings carry the title groups and the restart gap", (snap()["openMarket"]["liTrickle"]["groups"][0][0],
       snap()["openMarket"]["liTrickle"]["groups"][-1][-1], snap()["openMarket"]["liTrickle"]["resetHours"]),
-      (LOCATIONS, "senior product designer", scrape.li_keyword_groups()[-1].split(" OR ")[-1].strip('"'), 3))
+      ("senior product designer", scrape.li_keyword_groups()[-1].split(" OR ")[-1].strip('"'), 3))
 check("settings say the order restarts at midnight", snap()["openMarket"]["liTrickle"]["resetAtMidnight"], True)
 check("roles merged into the open market", len(snap()["openMarket"]["roles"]) > 0, True)
 first = state()["log"][0]
@@ -112,33 +112,70 @@ n = len(calls)
 check("Run now doesn't override the pause", step(t2 + 600, force=True), "paused")
 check("no search made while paused", len(calls), n)
 check("refusal counted in health", snap()["openMarket"]["sourceHealth"]["li"]["refusedToday"] >= 1, True)
+refused_key = state()["log"][-1]["key"]
+check("refused search waits at the end of the round (or first, if Singapore)",
+      state()["queue"].index(refused_key), 0 if refused_key.startswith("Singapore|") else len(state()["queue"]) - 1)
 check("searches again after the pause", step(t2 + 3600 + 1), "ok")
+check("settings carry the Singapore rules", {x: snap()["openMarket"]["liTrickle"][x] for x in ("priority", "priorityMaxHours")},
+      {"priority": "Singapore", "priorityMaxHours": 6})
 
-print("-- fixed order: design groups for every market first, then the next group --")
-from scrape import pick_trickle_search, carried_over_since
-check("order is group by group, markets in order", [(loc, kw == searches[0][1]) for loc, kw in searches],
+print("-- order: Singapore first, then the rest group by group --")
+from scrape import pick_trickle_search, carried_over_since, requeue_after, trickle_round
+check("search list is group by group, markets in order", [(loc, kw == searches[0][1]) for loc, kw in searches],
       [(loc, True) for loc in LOCATIONS] + [(loc, False) for loc in LOCATIONS] * (len(searches) // len(LOCATIONS) - 1))
-check("round order follows the list", [c[0] for c in calls[:len(searches)]], [s[0] for s in searches])
+sg_first = [s for s in searches if s[0] == LOCATIONS[0]] + [s for s in searches if s[0] != LOCATIONS[0]]
+check("first round: Singapore groups 1 and 2, then the list", calls[:len(searches)], sg_first)
 k = [li_key(*s) for s in searches]
 iso = scrape._iso_utc
-check("after a success: the next one", pick_trickle_search(searches, {"log": [{"key": k[2], "status": "ok", "at": iso(T0 - 600)}]}, T0),
-      (searches[3], False))
-check("after a refusal: the same one again", pick_trickle_search(searches, {"log": [{"key": k[2], "status": "refused", "at": iso(T0 - 3600)}]}, T0),
-      (searches[2], False))
-check("after the last one: back to the first", pick_trickle_search(searches, {"log": [{"key": k[-1], "status": "ok", "at": iso(T0 - 600)}]}, T0),
-      (searches[0], False))
-check("3 h or more without a search: start again from the top",
-      pick_trickle_search(searches, {"log": [{"key": k[4], "status": "ok", "at": iso(T0 - 3 * 3600)}]}, T0), (searches[0], True))
-check("searches changed (unknown key): start from the top",
-      pick_trickle_search(searches, {"log": [{"key": "Singapore|old", "status": "ok", "at": iso(T0 - 600)}]}, T0), (searches[0], True))
-check("no history: start from the top", pick_trickle_search(searches, {}, T0), (searches[0], True))
+sg = [x for x in k if x.startswith("Singapore|")]
+others = [x for x in k if x not in sg]
+fresh = {x: iso(T0 - 600) for x in k}
+
+
+def pick(last_key, status, ago, queue=None, coverage=None, now=T0):
+    st = {"log": [{"key": last_key, "status": status, "at": iso(now - ago)}]}
+    if queue is not None:
+        st["queue"] = queue
+    return pick_trickle_search(searches, st, {x: iso(now - 600) for x in k} if coverage is None else coverage, now)
+
+
+check("carries on with the queue", pick(k[2], "ok", 600, queue=k[3:])[:2], (searches[3], False))
+check("queue empty: a new round, Singapore first", pick(k[-1], "ok", 600, queue=[])[2][:len(sg)], sg)
+check("3 h or more without a search: restart", pick(k[4], "ok", 3 * 3600, queue=k[5:])[1], True)
+check("searches changed (unknown key): restart", pick("Singapore|old", "ok", 600, queue=k[5:])[1], True)
+check("no history: restart with Singapore group 1", pick_trickle_search(searches, {}, {}, T0)[:2], (searches[0], True))
 from datetime import datetime, timedelta
 midnight = datetime.fromtimestamp(T0).replace(hour=0, minute=0, second=0, microsecond=0) + timedelta(days=1)
 before, after = (midnight - timedelta(minutes=10)).timestamp(), (midnight + timedelta(minutes=10)).timestamp()
-check("first search after midnight: start from the top",
-      pick_trickle_search(searches, {"log": [{"key": k[4], "status": "ok", "at": iso(before)}]}, after), (searches[0], True))
-check("same day, 20 min later: carry on",
-      pick_trickle_search(searches, {"log": [{"key": k[4], "status": "ok", "at": iso(before - 1200)}]}, before), (searches[5], False))
+check("first search after midnight: restart", pick(k[4], "ok", after - before, queue=k[5:], now=after)[1], True)
+check("same day, 20 min later: carry on", pick(k[4], "ok", 1200, queue=k[5:], now=before)[:2], (searches[5], False))
+
+print("-- restarts: Singapore first, then the longest waiting --")
+waits = {x: iso(T0 - h * 3600) for x, h in zip(others, [2, 30, 5, 1, 20, 3, 12, 4])}
+waits.update({x: iso(T0 - 600) for x in sg})
+order = pick(k[4], "ok", 4 * 3600, coverage=waits)[2]
+check("Singapore group 1, then group 2", order[:2], sg)
+check("then oldest success first", order[2:], sorted(others, key=lambda x: scrape._epoch(waits[x])))
+never = dict(waits)
+del never[others[3]]
+check("a search never done goes before the rest", pick(k[4], "ok", 4 * 3600, coverage=never)[2][2], others[3])
+check("trickle_round on its own", trickle_round(k, waits), order)
+
+print("-- after a refusal: move on --")
+check("ok: off the queue", requeue_after(others[:3], "ok"), others[1:3])
+check("refused: to the end of the round", requeue_after(others[:3], "refused"), others[1:3] + [others[0]])
+check("error: to the end of the round", requeue_after(others[:3], "error"), others[1:3] + [others[0]])
+check("Singapore refused: stays first, tried again after the hour off", requeue_after([sg[0]] + others[:2], "refused"), [sg[0]] + others[:2])
+check("next pick after a refusal is the next search", pick(others[0], "refused", 3600, queue=others[1:3] + [others[0]])[0],
+      searches[k.index(others[1])])
+
+print("-- Singapore never waits more than 6 hours --")
+stale = dict(fresh)
+stale[sg[1]] = iso(T0 - 6 * 3600)
+check("6 h without a success: jumps the queue", pick(others[0], "ok", 900, queue=others[1:4], coverage=stale)[2][:2], [sg[1], others[1]])
+stale[sg[1]] = iso(T0 - 5 * 3600)
+check("under 6 h: waits its turn", pick(others[0], "ok", 900, queue=others[1:4], coverage=stale)[2], others[1:4])
+check("no duplicates in the queue", len(set(pick(others[0], "ok", 900, queue=others[1:4] + [others[1]])[2])), 3)
 cov = {"Germany|old group 1": iso(T0 - 20 * 3600), "Germany|old group 2": iso(T0 - 5 * 3600),
        "Germany|ancient": iso(T0 - 50 * 3600), "Singapore|x": iso(T0 - 2 * 3600)}
 check("a new search looks back to the market's oldest search in the last day", carried_over_since("Germany", cov, T0), T0 - 20 * 3600)
@@ -146,7 +183,7 @@ check("nothing recent for the market: none", carried_over_since("Netherlands", c
 t3 = t2 + 3600 + 1 + 10 * 3600
 step(t3)
 check("each search records its key", "key" in state()["log"][-1], True)
-check("a long gap is marked as a restart from the top", (state()["log"][-1].get("restart"), state()["log"][-1]["key"]), (True, k[0]))
+check("a long gap is marked as a restart with Singapore first", (state()["log"][-1].get("restart"), state()["log"][-1]["key"]), (True, k[0]))
 check("full pages today counted", "fullPagesToday" in snap()["openMarket"]["sourceHealth"]["li"], True)
 
 print("-- errors don't pause --")
