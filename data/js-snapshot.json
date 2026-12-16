@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T10:59:03.452Z",
+  "generatedAt": "2026-12-16T20:42:30.063Z",
   "companies": {
     "adyen": {
       "ok": true,
@@ -8,19 +8,13 @@
     },
     "klarna": {
       "ok": true,
-      "found": 92,
+      "found": 95,
       "roles": []
     },
     "atlassian": {
       "ok": true,
-      "found": 212,
+      "found": 210,
       "roles": [
-        {
-          "title": "Lead Product Designer, Jira",
-          "url": "https://www.atlassian.com/company/careers/details/27324",
-          "location": "San Francisco or Remote",
-          "postedDate": null
-        },
         {
           "title": "Principal Product Designer, Jira",
           "url": "https://www.atlassian.com/company/careers/details/27322",
@@ -98,13 +92,19 @@
     },
     "kiwibank": {
       "ok": true,
-      "found": 8,
+      "found": 6,
       "roles": []
     },
     "american-express": {
       "ok": true,
       "found": 10,
       "roles": [
+        {
+          "title": "Senior Product Designer",
+          "url": "https://careers.americanexpress.com/en/sites/CX_1/job/26017899/?keyword=design",
+          "location": "New York, NY, United States",
+          "postedDate": null
+        },
         {
           "title": "Director-Product Design",
           "url": "https://careers.americanexpress.com/en/sites/CX_1/job/26017783/?keyword=design",
@@ -114,6 +114,18 @@
         {
           "title": "Senior Product Designer",
           "url": "https://careers.americanexpress.com/en/sites/CX_1/job/26016135/?keyword=design",
+          "location": "New York, NY, United States",
+          "postedDate": null
+        },
+        {
+          "title": "Senior Service Designer",
+          "url": "https://careers.americanexpress.com/en/sites/CX_1/job/26018020/?keyword=design",
+          "location": "New York, NY, United States",
+          "postedDate": null
+        },
+        {
+          "title": "Senior Design Technologist",
+          "url": "https://careers.americanexpress.com/en/sites/CX_1/job/26018179/?keyword=design",
           "location": "New York, NY, United States",
           "postedDate": null
         },
@@ -295,7 +307,7 @@
     },
     "ericsson": {
       "ok": true,
-      "found": 16,
+      "found": 20,
       "roles": [
         {
           "title": "Radio Hardware Digital Design",
@@ -307,6 +319,18 @@
           "title": "CAD Design Enablement TPM",
           "url": "https://jobs.ericsson.com/careers/job/563121777484574?domain=ericsson.com",
           "location": "Austin, United States",
+          "postedDate": null
+        },
+        {
+          "title": "Radio Unit Design Lead",
+          "url": "https://jobs.ericsson.com/careers/job/563121777152640?domain=ericsson.com",
+          "location": "Yokohama, Japan",
+          "postedDate": null
+        },
+        {
+          "title": "New Grad-Board Power Design-BJ",
+          "url": "https://jobs.ericsson.com/careers/job/563121777172791?domain=ericsson.com",
+          "location": "Beijing, China",
           "postedDate": null
         },
         {
@@ -326,25 +350,13 @@
           "url": "https://jobs.ericsson.com/careers/job/563121777152655?domain=ericsson.com",
           "location": "Yokohama, Japan",
           "postedDate": null
-        },
-        {
-          "title": "Radio Unit Design Lead",
-          "url": "https://jobs.ericsson.com/careers/job/563121777152640?domain=ericsson.com",
-          "location": "Yokohama, Japan",
-          "postedDate": null
         }
       ]
     },
     "vodafone": {
       "ok": true,
-      "found": 16,
+      "found": 19,
       "roles": [
-        {
-          "title": "Secure by Design Manager",
-          "url": "https://jobs.vodafone.com/careers/job/563018698117127?domain=vodafone.com",
-          "location": "Lisbon, Portugal",
-          "postedDate": null
-        },
         {
           "title": "Praktikant Innovation Garage mit Schwerpunkt IoT Backend Development & Design (m/w/d) in Düsseldorf",
           "url": "https://jobs.vodafone.com/careers/job/563018687652949?domain=vodafone.com",
@@ -352,15 +364,15 @@
           "postedDate": null
         },
         {
-          "title": "Senior Manager - Secure by Design - CIS - VOIS",
-          "url": "https://jobs.vodafone.com/careers/job/563018698178807?domain=vodafone.com",
-          "location": "Pune, India",
+          "title": "Secure by Design Manager",
+          "url": "https://jobs.vodafone.com/careers/job/563018698117127?domain=vodafone.com",
+          "location": "Lisbon, Portugal",
           "postedDate": null
         },
         {
-          "title": "Secure by Design Ops (Network Security Risk Management)",
-          "url": "https://jobs.vodafone.com/careers/job/563018698419262?domain=vodafone.com",
-          "location": "Pune, India",
+          "title": "VodafoneThree - Technical Design Authority",
+          "url": "https://jobs.vodafone.com/careers/job/563018698560523?domain=vodafone.com",
+          "location": "Farnborough, United Kingdom; Newbury, United Kingdom",
           "postedDate": null
         },
         {
@@ -370,21 +382,21 @@
           "postedDate": null
         },
         {
-          "title": "Secure by Design Solution Expert",
-          "url": "https://jobs.vodafone.com/careers/job/563018698421674?domain=vodafone.com",
+          "title": "Secure by Design Ops (Network Security Risk Management)",
+          "url": "https://jobs.vodafone.com/careers/job/563018698419262?domain=vodafone.com",
           "location": "Pune, India",
-          "postedDate": null
-        },
-        {
-          "title": "Secure by Design Manager, Satellite Networks",
-          "url": "https://jobs.vodafone.com/careers/job/563018698377633?domain=vodafone.com",
-          "location": "Lisbon, Portugal",
           "postedDate": null
         },
         {
           "title": "GTM Design Manager",
           "url": "https://jobs.vodafone.com/careers/job/563018697959954?domain=vodafone.com",
           "location": "Madrid, Spain",
+          "postedDate": null
+        },
+        {
+          "title": "Senior Manager - Secure by Design - CIS - VOIS",
+          "url": "https://jobs.vodafone.com/careers/job/563018698178807?domain=vodafone.com",
+          "location": "Pune, India",
           "postedDate": null
         },
         {
@@ -399,6 +411,12 @@
       "ok": true,
       "found": 10,
       "roles": [
+        {
+          "title": "Product Designer, Design Tools",
+          "url": "https://www.metacareers.com/profile/job_details/1518844336827534",
+          "location": "Menlo Park, United States; New York, United States; San Francisco, United States",
+          "postedDate": null
+        },
         {
           "title": "Product Designer, Design Systems",
           "url": "https://www.metacareers.com/profile/job_details/1019587750697118",
@@ -445,7 +463,7 @@
     },
     "citibank": {
       "ok": true,
-      "found": 14,
+      "found": 16,
       "roles": [
         {
           "title": "UX/Product Designer (AI-Enabled Design & Prototyping)",
@@ -454,15 +472,27 @@
           "postedDate": null
         },
         {
-          "title": "Design Lead: Multimedia",
-          "url": "https://citi.eightfold.ai/careers/job/859037414561?domain=citi.com",
-          "location": "Schaumburg, United States; Irving, United States; New Castle, United States",
+          "title": "Head of Design for Wealth",
+          "url": "https://citi.eightfold.ai/careers/job/859039537323?domain=citi.com",
+          "location": "New York, United States",
+          "postedDate": null
+        },
+        {
+          "title": "Head of Design for US Credit Cards",
+          "url": "https://citi.eightfold.ai/careers/job/859039537308?domain=citi.com",
+          "location": "New York, United States; Irving, United States",
           "postedDate": null
         },
         {
           "title": "International Office Design & Utility Lead - Vice President",
           "url": "https://citi.eightfold.ai/careers/job/859038663684?domain=citi.com",
           "location": "Mumbai, India",
+          "postedDate": null
+        },
+        {
+          "title": "Design Lead: Multimedia",
+          "url": "https://citi.eightfold.ai/careers/job/859037414561?domain=citi.com",
+          "location": "Schaumburg, United States; Irving, United States; New Castle, United States",
           "postedDate": null
         },
         {
@@ -492,22 +522,22 @@
     },
     "telenor": {
       "ok": true,
-      "found": 43,
+      "found": 44,
       "roles": []
     },
     "triodos-bank": {
       "ok": true,
-      "found": 8,
+      "found": 9,
       "roles": []
     },
     "backbase": {
       "ok": true,
-      "found": 45,
+      "found": 46,
       "roles": []
     },
     "euronext": {
       "ok": true,
-      "found": 101,
+      "found": 102,
       "roles": []
     },
     "nn-group": {
@@ -550,15 +580,15 @@
       "found": 19,
       "roles": [
         {
-          "title": "Client Segment Risk Conduct, Controls & Governance - Control Design - Vice President",
-          "url": "https://morganstanley.eightfold.ai/careers/job/549799090035?domain=morganstanley.com",
-          "location": "Harrison, United States",
-          "postedDate": null
-        },
-        {
           "title": "Senior UX Design Lead - Advisory - Vice President",
           "url": "https://morganstanley.eightfold.ai/careers/job/549800099839?domain=morganstanley.com",
           "location": "New York, United States",
+          "postedDate": null
+        },
+        {
+          "title": "Client Segment Risk Conduct, Controls & Governance - Control Design - Vice President",
+          "url": "https://morganstanley.eightfold.ai/careers/job/549799090035?domain=morganstanley.com",
+          "location": "Harrison, United States",
           "postedDate": null
         }
       ]
@@ -570,12 +600,12 @@
     },
     "transavia": {
       "ok": true,
-      "found": 17,
+      "found": 18,
       "roles": []
     },
     "vanderlande": {
       "ok": true,
-      "found": 229,
+      "found": 227,
       "roles": []
     },
     "tomtom": {
@@ -605,7 +635,7 @@
     },
     "sky": {
       "ok": true,
-      "found": 15,
+      "found": 16,
       "roles": [
         {
           "title": "Senior Product Designer",
@@ -676,12 +706,12 @@
     },
     "rabobank": {
       "ok": true,
-      "found": 5,
+      "found": 4,
       "roles": [
         {
-          "title": "Design Lead - Online Banking",
-          "url": "https://rabobank.jobs/en/job/design-lead-online-banking/JR_00146837/?",
-          "location": "Sydney, au",
+          "title": "Strategic Service Designer – Business Lending",
+          "url": "https://rabobank.jobs/en/job/strategic-service-designer-business-lending/JR_00147942/?",
+          "location": "Utrecht, nl",
           "postedDate": null
         },
         {
@@ -691,16 +721,16 @@
           "postedDate": null
         },
         {
-          "title": "Strategic Service Designer – Business Lending",
-          "url": "https://rabobank.jobs/en/job/strategic-service-designer-business-lending/JR_00147942/?",
-          "location": "Utrecht, nl",
+          "title": "Design Lead - Online Banking",
+          "url": "https://rabobank.jobs/en/job/design-lead-online-banking/JR_00146837/?",
+          "location": "Sydney, au",
           "postedDate": null
         }
       ]
     },
     "optus": {
       "ok": true,
-      "found": 65,
+      "found": 61,
       "roles": []
     },
     "lloyds-banking-group": {
@@ -710,12 +740,12 @@
     },
     "siemens": {
       "ok": true,
-      "found": 16,
+      "found": 18,
       "roles": [
         {
-          "title": "UX Designer",
-          "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/532941",
-          "location": "Chennai, Tamil Nadu, India",
+          "title": "Senior Fire Alarm Systems Design Lead",
+          "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/522889",
+          "location": "",
           "postedDate": null
         },
         {
@@ -725,9 +755,9 @@
           "postedDate": null
         },
         {
-          "title": "DFMA Project Manager (w/m/d) Design for Manufacturing and Automation",
-          "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/513714",
-          "location": "Berlin, Berlin, Germany",
+          "title": "UX Designer",
+          "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/532941",
+          "location": "Chennai, Tamil Nadu, India",
           "postedDate": null
         },
         {
@@ -745,7 +775,7 @@
     },
     "viasat": {
       "ok": true,
-      "found": 24,
+      "found": 26,
       "roles": []
     },
     "lebara": {
@@ -759,7 +789,7 @@
     },
     "hyperoptic": {
       "ok": true,
-      "found": 5,
+      "found": 6,
       "roles": []
     },
     "mercari": {
