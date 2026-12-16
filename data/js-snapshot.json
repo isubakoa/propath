@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T03:50:49.443Z",
+  "generatedAt": "2026-12-16T00:29:13.994Z",
   "companies": {
     "adyen": {
       "ok": true,
@@ -13,7 +13,7 @@
     },
     "atlassian": {
       "ok": true,
-      "found": 196,
+      "found": 212,
       "roles": [
         {
           "title": "Lead Product Designer, Jira",
@@ -57,7 +57,7 @@
     },
     "national-australia-bank-nab": {
       "ok": true,
-      "found": 17,
+      "found": 18,
       "roles": []
     },
     "abn-amro": {
@@ -106,6 +106,18 @@
       "found": 10,
       "roles": [
         {
+          "title": "Director-Product Design",
+          "url": "https://careers.americanexpress.com/en/sites/CX_1/job/26017783/?keyword=design",
+          "location": "New York, NY, United States",
+          "postedDate": null
+        },
+        {
+          "title": "Senior Product Designer",
+          "url": "https://careers.americanexpress.com/en/sites/CX_1/job/26016135/?keyword=design",
+          "location": "New York, NY, United States",
+          "postedDate": null
+        },
+        {
           "title": "Director, Design Strategy",
           "url": "https://careers.americanexpress.com/en/sites/CX_1/job/26013330/?keyword=design",
           "location": "New York, NY, United States",
@@ -121,12 +133,6 @@
           "title": "Senior Manager, Design Operations – Workshop Facilitation & Enablement",
           "url": "https://careers.americanexpress.com/en/sites/CX_1/job/26016816/?keyword=design",
           "location": "New York, NY, United States",
-          "postedDate": null
-        },
-        {
-          "title": "Senior Product Designer, Venues - Resy",
-          "url": "https://careers.americanexpress.com/en/sites/CX_1/job/26010340/?keyword=design",
-          "location": "Chicago, IL, United States",
           "postedDate": null
         },
         {
@@ -250,6 +256,12 @@
           "postedDate": null
         },
         {
+          "title": "Staff UX Designer, Search AI, Search Verticals",
+          "url": "https://www.google.com/about/careers/applications/jobs/results/141027765116641990-staff-ux-designer-search-ai-search-verticals?q=UX",
+          "location": "",
+          "postedDate": null
+        },
+        {
           "title": "UX Researcher, Accounts and Ecosystem",
           "url": "https://www.google.com/about/careers/applications/jobs/results/125801809699578566-ux-researcher-accounts-and-ecosystem?q=UX",
           "location": "",
@@ -278,22 +290,22 @@
           "url": "https://www.google.com/about/careers/applications/jobs/results/139610822119695046-senior-ux-designer-agentic-seller-experiences?q=UX",
           "location": "",
           "postedDate": null
-        },
-        {
-          "title": "Senior Staff UX Designer, Search Personalization",
-          "url": "https://www.google.com/about/careers/applications/jobs/results/108458766118068934-senior-staff-ux-designer-search-personalization?q=UX",
-          "location": "",
-          "postedDate": null
         }
       ]
     },
     "ericsson": {
       "ok": true,
-      "found": 16,
+      "found": 18,
       "roles": [
         {
           "title": "Radio Hardware Digital Design",
           "url": "https://jobs.ericsson.com/careers/job/563121777705345?domain=ericsson.com",
+          "location": "Yokohama, Japan",
+          "postedDate": null
+        },
+        {
+          "title": "Radio Unit Design Lead",
+          "url": "https://jobs.ericsson.com/careers/job/563121777152640?domain=ericsson.com",
           "location": "Yokohama, Japan",
           "postedDate": null
         },
@@ -304,15 +316,9 @@
           "postedDate": null
         },
         {
-          "title": "Radio Unit Design Lead",
-          "url": "https://jobs.ericsson.com/careers/job/563121777152640?domain=ericsson.com",
-          "location": "Yokohama, Japan",
-          "postedDate": null
-        },
-        {
-          "title": "Mobile Networks E2E Design and Optimization RAN Core Specialist",
-          "url": "https://jobs.ericsson.com/careers/job/563121777570604?domain=ericsson.com",
-          "location": "Madrid, Spain",
+          "title": "CAD Design Enablement TPM",
+          "url": "https://jobs.ericsson.com/careers/job/563121777484574?domain=ericsson.com",
+          "location": "Austin, United States",
           "postedDate": null
         },
         {
@@ -322,8 +328,8 @@
           "postedDate": null
         },
         {
-          "title": "Radio HW Design Power Amplifier",
-          "url": "https://jobs.ericsson.com/careers/job/563121777705308?domain=ericsson.com",
+          "title": "Manager of System Design Team 1",
+          "url": "https://jobs.ericsson.com/careers/job/563121777152655?domain=ericsson.com",
           "location": "Yokohama, Japan",
           "postedDate": null
         }
@@ -331,14 +337,8 @@
     },
     "vodafone": {
       "ok": true,
-      "found": 20,
+      "found": 16,
       "roles": [
-        {
-          "title": "Praktikant Innovation Garage mit Schwerpunkt IoT Backend Development & Design (m/w/d) in Düsseldorf",
-          "url": "https://jobs.vodafone.com/careers/job/563018687652949?domain=vodafone.com",
-          "location": "Düsseldorf, Germany",
-          "postedDate": null
-        },
         {
           "title": "Secure by Design Manager",
           "url": "https://jobs.vodafone.com/careers/job/563018698117127?domain=vodafone.com",
@@ -346,15 +346,15 @@
           "postedDate": null
         },
         {
-          "title": "VodafoneThree - Technical Design Authority",
-          "url": "https://jobs.vodafone.com/careers/job/563018698560523?domain=vodafone.com",
-          "location": "Farnborough, United Kingdom",
+          "title": "Praktikant Innovation Garage mit Schwerpunkt IoT Backend Development & Design (m/w/d) in Düsseldorf",
+          "url": "https://jobs.vodafone.com/careers/job/563018687652949?domain=vodafone.com",
+          "location": "Düsseldorf, Germany",
           "postedDate": null
         },
         {
-          "title": "Secure by Design Manager Telecom Networks",
-          "url": "https://jobs.vodafone.com/careers/job/563018698373038?domain=vodafone.com",
-          "location": "Lisbon, Portugal",
+          "title": "Secure by Design Solution Expert",
+          "url": "https://jobs.vodafone.com/careers/job/563018698421674?domain=vodafone.com",
+          "location": "Pune, India",
           "postedDate": null
         },
         {
@@ -370,15 +370,27 @@
           "postedDate": null
         },
         {
-          "title": "GTM Design Manager",
-          "url": "https://jobs.vodafone.com/careers/job/563018697959954?domain=vodafone.com",
-          "location": "Madrid, Spain",
+          "title": "Senior Digital & OSS E2E Solution Design Authority",
+          "url": "https://jobs.vodafone.com/careers/job/563018695387687?domain=vodafone.com",
+          "location": "Lisbon, Portugal",
           "postedDate": null
         },
         {
-          "title": "Praktikant IoT Solution Development & Design (m/w/d) in Düsseldorf",
-          "url": "https://jobs.vodafone.com/careers/job/563018675572200?domain=vodafone.com",
-          "location": "Düsseldorf, Germany",
+          "title": "VodafoneThree - Technical Design Authority",
+          "url": "https://jobs.vodafone.com/careers/job/563018698560523?domain=vodafone.com",
+          "location": "Farnborough, United Kingdom",
+          "postedDate": null
+        },
+        {
+          "title": "Secure by Design Manager, Satellite Networks",
+          "url": "https://jobs.vodafone.com/careers/job/563018698377633?domain=vodafone.com",
+          "location": "Lisbon, Portugal",
+          "postedDate": null
+        },
+        {
+          "title": "Secure by Design Manager Telecom Networks",
+          "url": "https://jobs.vodafone.com/careers/job/563018698373038?domain=vodafone.com",
+          "location": "Lisbon, Portugal",
           "postedDate": null
         }
       ]
@@ -387,18 +399,6 @@
       "ok": true,
       "found": 10,
       "roles": [
-        {
-          "title": "Design Producer, Wearables Devices",
-          "url": "https://www.metacareers.com/profile/job_details/1809148017043209",
-          "location": "Burlingame, United States; New York, United States; San Francisco, United States",
-          "postedDate": null
-        },
-        {
-          "title": "Studio Operations Producer - Industrial Design",
-          "url": "https://www.metacareers.com/profile/job_details/1826397528687194",
-          "location": "Seattle, United States",
-          "postedDate": null
-        },
         {
           "title": "Director, Product Design",
           "url": "https://www.metacareers.com/profile/job_details/1590981789387161",
@@ -409,6 +409,18 @@
           "title": "Product Design Prototyper, Human Interface",
           "url": "https://www.metacareers.com/profile/job_details/29440839905500455",
           "location": "Burlingame, United States; New York, United States; Seattle, United States",
+          "postedDate": null
+        },
+        {
+          "title": "Design Producer, Wearables Devices",
+          "url": "https://www.metacareers.com/profile/job_details/1809148017043209",
+          "location": "Burlingame, United States; New York, United States; San Francisco, United States",
+          "postedDate": null
+        },
+        {
+          "title": "Studio Operations Producer - Industrial Design",
+          "url": "https://www.metacareers.com/profile/job_details/1826397528687194",
+          "location": "Seattle, United States",
           "postedDate": null
         },
         {
@@ -436,15 +448,15 @@
           "postedDate": null
         },
         {
-          "title": "International Office Design & Utility Lead - Vice President",
-          "url": "https://citi.eightfold.ai/careers/job/859038663684?domain=citi.com",
-          "location": "Mumbai, India",
-          "postedDate": null
-        },
-        {
           "title": "Design Lead: Multimedia",
           "url": "https://citi.eightfold.ai/careers/job/859037414561?domain=citi.com",
           "location": "Schaumburg, United States; Irving, United States; New Castle, United States",
+          "postedDate": null
+        },
+        {
+          "title": "International Office Design & Utility Lead - Vice President",
+          "url": "https://citi.eightfold.ai/careers/job/859038663684?domain=citi.com",
+          "location": "Mumbai, India",
           "postedDate": null
         },
         {
@@ -474,22 +486,22 @@
     },
     "telenor": {
       "ok": true,
-      "found": 39,
+      "found": 40,
       "roles": []
     },
     "triodos-bank": {
       "ok": true,
-      "found": 9,
+      "found": 8,
       "roles": []
     },
     "backbase": {
       "ok": true,
-      "found": 46,
+      "found": 45,
       "roles": []
     },
     "euronext": {
       "ok": true,
-      "found": 102,
+      "found": 101,
       "roles": []
     },
     "nn-group": {
@@ -504,13 +516,12 @@
     },
     "hexagon": {
       "ok": true,
-      "found": 84,
+      "found": 81,
       "roles": []
     },
     "natwest-group": {
-      "ok": true,
-      "found": 25,
-      "roles": []
+      "ok": false,
+      "error": "all 6 pages on jobs.natwestgroup.com: page blocked or unavailable (HTTP 403, page \"Just a moment...\")"
     },
     "klm": {
       "ok": false,
@@ -518,7 +529,7 @@
     },
     "goldman-sachs": {
       "ok": true,
-      "found": 59,
+      "found": 60,
       "roles": [
         {
           "title": "GBM - Public Dept-London-Vice President-UX Designer – Design the Future of Operations Internal Workflow Platforms",
@@ -558,7 +569,7 @@
     },
     "vanderlande": {
       "ok": true,
-      "found": 217,
+      "found": 230,
       "roles": []
     },
     "tomtom": {
@@ -568,7 +579,7 @@
     },
     "kpmg": {
       "ok": true,
-      "found": 20,
+      "found": 18,
       "roles": []
     },
     "bunq": {
@@ -577,18 +588,17 @@
       "roles": []
     },
     "vodafoneziggo": {
-      "ok": true,
-      "found": 32,
-      "roles": []
+      "ok": false,
+      "error": "all 6 pages on careers.vodafoneziggo.com: page.evaluate: Execution context was destroyed, most likely because of a navigation"
     },
     "odido": {
       "ok": true,
-      "found": 21,
+      "found": 22,
       "roles": []
     },
     "sky": {
       "ok": true,
-      "found": 14,
+      "found": 15,
       "roles": [
         {
           "title": "Senior Product Designer",
@@ -603,14 +613,14 @@
           "postedDate": null
         },
         {
-          "title": "Senior Content Designer, AI-First (FTC)",
-          "url": "https://careers.sky.com/jobs/t-R0061207",
+          "title": "Senior Product Designer, AI-First (FTC)",
+          "url": "https://careers.sky.com/jobs/t-R0061205",
           "location": "London",
           "postedDate": null
         },
         {
-          "title": "Senior Product Designer, AI-First (FTC)",
-          "url": "https://careers.sky.com/jobs/t-R0061205",
+          "title": "Senior Content Designer, AI-First (FTC)",
+          "url": "https://careers.sky.com/jobs/t-R0061207",
           "location": "London",
           "postedDate": null
         },
@@ -662,9 +672,9 @@
       "found": 4,
       "roles": [
         {
-          "title": "Design Lead - Online Banking",
-          "url": "https://rabobank.jobs/en/job/design-lead-online-banking/JR_00146837/?",
-          "location": "Sydney, au",
+          "title": "Strategic Service Designer – Business Lending",
+          "url": "https://rabobank.jobs/en/job/strategic-service-designer-business-lending/JR_00147942/?",
+          "location": "Utrecht, nl",
           "postedDate": null
         },
         {
@@ -674,16 +684,16 @@
           "postedDate": null
         },
         {
-          "title": "Strategic Service Designer – Business Lending",
-          "url": "https://rabobank.jobs/en/job/strategic-service-designer-business-lending/JR_00147942/?",
-          "location": "Utrecht, nl",
+          "title": "Design Lead - Online Banking",
+          "url": "https://rabobank.jobs/en/job/design-lead-online-banking/JR_00146837/?",
+          "location": "Sydney, au",
           "postedDate": null
         }
       ]
     },
     "optus": {
       "ok": true,
-      "found": 57,
+      "found": 50,
       "roles": []
     },
     "lloyds-banking-group": {
@@ -693,8 +703,20 @@
     },
     "siemens": {
       "ok": true,
-      "found": 17,
+      "found": 18,
       "roles": [
+        {
+          "title": "Electrical Designer(Draftsman)",
+          "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/532397",
+          "location": "Gurugram, Haryana, India",
+          "postedDate": null
+        },
+        {
+          "title": "Account Technology Manager (ATM) - IC Design & Verification",
+          "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/532528",
+          "location": "",
+          "postedDate": null
+        },
         {
           "title": "UX Designer",
           "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/513629",
@@ -702,14 +724,14 @@
           "postedDate": null
         },
         {
-          "title": "AI Process Designer / Use Case Manager (w/m/d)",
-          "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/529658",
-          "location": "Munich, Bayern, Germany",
+          "title": "Senior UX Designer",
+          "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/532403",
+          "location": "Chennai, Tamil Nadu, India",
           "postedDate": null
         },
         {
-          "title": "Senior UX Designer",
-          "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/532403",
+          "title": "UX Designer",
+          "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/532941",
           "location": "Chennai, Tamil Nadu, India",
           "postedDate": null
         }
@@ -722,7 +744,7 @@
     },
     "viasat": {
       "ok": true,
-      "found": 25,
+      "found": 24,
       "roles": []
     },
     "lebara": {
@@ -731,8 +753,9 @@
       "roles": []
     },
     "revolut": {
-      "ok": false,
-      "error": "https://www.revolut.com/careers/: page blocked or unavailable (HTTP 403, page \"Just a moment...\")"
+      "ok": true,
+      "found": 198,
+      "roles": []
     },
     "hyperoptic": {
       "ok": true,
