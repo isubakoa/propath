@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T01:10:36Z",
+  "generatedAt": "2026-12-17T07:34:49Z",
   "companies": {
     "google": {
       "roles": [
@@ -250,21 +250,22 @@
           "lastSeenAt": "2026-12-15"
         },
         {
-          "title": "UX Designer - FTC",
-          "location": "Edinburgh, SCT, UK",
-          "url": "https://uk.indeed.com/viewjob?jk=f13c0c1ff4fb0b95",
+          "title": "Senior UX Designer - FTC",
+          "location": "Edinburgh, Scotland, United Kingdom",
+          "url": "https://www.linkedin.com/jobs/view/4502172090",
           "postedDate": "2026-12-16",
-          "source": "indeed",
+          "source": "li",
           "sources": [
+            "li",
             "indeed"
           ],
           "sponsorshipSignal": [],
           "lastSeenAt": "2026-12-17"
         },
         {
-          "title": "Senior UX Designer - FTC",
-          "location": "Manchester, England, United Kingdom",
-          "url": "https://www.linkedin.com/jobs/view/4502172095",
+          "title": "UX Designer - FTC",
+          "location": "Edinburgh, Scotland, United Kingdom",
+          "url": "https://www.linkedin.com/jobs/view/4502149986",
           "postedDate": "2026-12-16",
           "source": "li",
           "sources": [
@@ -1610,14 +1611,14 @@
           "title": "System Designer - Corporate MEGA",
           "location": "Northampton, England, United Kingdom",
           "url": "https://www.linkedin.com/jobs/view/4500376223",
-          "postedDate": "2026-12-15",
+          "postedDate": "2026-12-16",
           "source": "li",
           "sources": [
             "li",
             "indeed"
           ],
           "sponsorshipSignal": [],
-          "lastSeenAt": "2026-12-16"
+          "lastSeenAt": "2026-12-17"
         }
       ]
     },
@@ -2108,15 +2109,15 @@
         {
           "title": "Senior Staff UX Designer for User-Centered Design Excellence (w/m/d)",
           "location": "Forchheim, Bavaria, Germany",
-          "url": "https://www.linkedin.com/jobs/view/4487497765",
-          "postedDate": "2026-12-04",
+          "url": "https://www.linkedin.com/jobs/view/4501651270",
+          "postedDate": "2026-12-17",
           "source": "li",
           "sources": [
             "li",
             "indeed"
           ],
           "sponsorshipSignal": [],
-          "lastSeenAt": "2026-12-05"
+          "lastSeenAt": "2026-12-17"
         },
         {
           "title": "Teamlead UX Research (w/m/d)",
@@ -2153,7 +2154,7 @@
             "li"
           ],
           "sponsorshipSignal": [],
-          "lastSeenAt": "2026-12-16"
+          "lastSeenAt": "2026-12-17"
         }
       ]
     },
@@ -2221,6 +2222,42 @@
           ],
           "sponsorshipSignal": [],
           "lastSeenAt": "2026-12-13"
+        },
+        {
+          "title": "Usability Designer",
+          "location": "Eindhoven, NB, Netherlands",
+          "url": "https://nl.indeed.com/viewjob?jk=e15eff4fad5972e1",
+          "postedDate": "2026-12-17",
+          "source": "indeed",
+          "sources": [
+            "indeed"
+          ],
+          "sponsorshipSignal": [],
+          "lastSeenAt": "2026-12-17"
+        },
+        {
+          "title": "Senior Usability Designer",
+          "location": "Eindhoven, NB, Netherlands",
+          "url": "https://nl.indeed.com/viewjob?jk=569ae1eb94b02879",
+          "postedDate": "2026-12-17",
+          "source": "indeed",
+          "sources": [
+            "indeed"
+          ],
+          "sponsorshipSignal": [],
+          "lastSeenAt": "2026-12-17"
+        },
+        {
+          "title": "Senior Usability Designer- Inovation Projects",
+          "location": "Eindhoven, NB, Netherlands",
+          "url": "https://nl.indeed.com/viewjob?jk=6ed37f9758ffe360",
+          "postedDate": "2026-12-17",
+          "source": "indeed",
+          "sources": [
+            "indeed"
+          ],
+          "sponsorshipSignal": [],
+          "lastSeenAt": "2026-12-17"
         }
       ]
     },
@@ -2953,10 +2990,11 @@
           "title": "User Interface/User Experience Principal",
           "location": "London, England, United Kingdom",
           "url": "https://www.linkedin.com/jobs/view/4503272633",
-          "postedDate": "2026-12-16",
+          "postedDate": "2026-12-17",
           "source": "li",
           "sources": [
-            "li"
+            "li",
+            "indeed"
           ],
           "sponsorshipSignal": [],
           "lastSeenAt": "2026-12-17"
@@ -2965,10 +3003,11 @@
           "title": "User Interface/User Experience Lead",
           "location": "London, England, United Kingdom",
           "url": "https://www.linkedin.com/jobs/view/4503265844",
-          "postedDate": "2026-12-16",
+          "postedDate": "2026-12-17",
           "source": "li",
           "sources": [
-            "li"
+            "li",
+            "indeed"
           ],
           "sponsorshipSignal": [],
           "lastSeenAt": "2026-12-17"
@@ -3468,7 +3507,7 @@
             "li"
           ],
           "sponsorshipSignal": [],
-          "lastSeenAt": "2026-12-16"
+          "lastSeenAt": "2026-12-17"
         },
         {
           "title": "Senior Product Designer",
@@ -3496,7 +3535,7 @@
             "li"
           ],
           "sponsorshipSignal": [],
-          "lastSeenAt": "2026-12-16"
+          "lastSeenAt": "2026-12-17"
         },
         {
           "title": "Senior Product Designer",
@@ -3543,10 +3582,96 @@
           "lastSeenAt": "2026-12-17"
         }
       ]
+    },
+    "clearscore": {
+      "roles": [
+        {
+          "title": "Product Designer - Marketplace",
+          "location": "London, England, United Kingdom",
+          "url": "https://www.linkedin.com/jobs/view/4503236513",
+          "postedDate": "2026-12-16",
+          "source": "li",
+          "sources": [
+            "li"
+          ],
+          "sponsorshipSignal": [],
+          "lastSeenAt": "2026-12-17"
+        }
+      ]
     }
   },
   "openMarket": {
     "roles": [
+      {
+        "employer": "Netrolynx AI",
+        "market": "United Kingdom",
+        "title": "UX Designer",
+        "location": "United Kingdom",
+        "url": "https://www.linkedin.com/jobs/view/4501654435",
+        "postedDate": "2026-12-17",
+        "source": "li",
+        "sources": [
+          "li"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-12-17"
+      },
+      {
+        "employer": "Referment",
+        "market": "United Kingdom",
+        "title": "Design Director (B48602D)",
+        "location": "Guildford, England, United Kingdom",
+        "url": "https://www.linkedin.com/jobs/view/4503414173",
+        "postedDate": "2026-12-17",
+        "source": "li",
+        "sources": [
+          "li"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-12-17"
+      },
+      {
+        "employer": "HP",
+        "market": "Singapore",
+        "title": "User Experience Designer, Intelligent Experiences",
+        "location": "Singapore, Singapore",
+        "url": "https://www.linkedin.com/jobs/view/4503439290",
+        "postedDate": "2026-12-17",
+        "source": "li",
+        "sources": [
+          "li"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-12-17"
+      },
+      {
+        "employer": "PSYKHE",
+        "market": "Singapore",
+        "title": "User Experience Researcher",
+        "location": "Singapore, Singapore",
+        "url": "https://www.linkedin.com/jobs/view/4502342016",
+        "postedDate": "2026-12-17",
+        "source": "li",
+        "sources": [
+          "li"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-12-17"
+      },
+      {
+        "employer": "Referral By NK",
+        "market": "United Kingdom",
+        "title": "Product Designer",
+        "location": "United Kingdom",
+        "url": "https://www.linkedin.com/jobs/view/4501659285",
+        "postedDate": "2026-12-17",
+        "source": "li",
+        "sources": [
+          "li"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-12-17"
+      },
       {
         "employer": "Banyan Software",
         "market": "Netherlands",
@@ -3782,7 +3907,7 @@
         "market": "United Kingdom",
         "title": "Product Designer",
         "location": "Warwick, ENG, UK",
-        "url": "https://uk.indeed.com/viewjob?jk=736bdc909b014dbf",
+        "url": "https://uk.indeed.com/viewjob?jk=4fcdb850fa2333ed",
         "postedDate": "2026-12-16",
         "source": "indeed",
         "sources": [
@@ -3953,7 +4078,7 @@
         "market": "United Kingdom",
         "title": "Lead/Staff Product Designer",
         "location": "United Kingdom",
-        "url": "https://www.linkedin.com/jobs/view/4503230045",
+        "url": "https://www.linkedin.com/jobs/view/4503218612",
         "postedDate": "2026-12-16",
         "source": "li",
         "sources": [
@@ -4187,7 +4312,7 @@
           "indeed"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-16"
+        "lastSeenAt": "2026-12-17"
       },
       {
         "employer": "Speexx",
@@ -4202,7 +4327,7 @@
           "indeed"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-16"
+        "lastSeenAt": "2026-12-17"
       },
       {
         "employer": "Walter Tools",
@@ -4216,7 +4341,7 @@
           "li"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-16"
+        "lastSeenAt": "2026-12-17"
       },
       {
         "employer": "gameXcite GmbH",
@@ -4230,7 +4355,7 @@
           "li"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-16"
+        "lastSeenAt": "2026-12-17"
       },
       {
         "employer": "STREIT Software",
@@ -4244,7 +4369,7 @@
           "li"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-16"
+        "lastSeenAt": "2026-12-17"
       },
       {
         "employer": "veSync (EU)",
@@ -4258,7 +4383,7 @@
           "li"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-16"
+        "lastSeenAt": "2026-12-17"
       },
       {
         "employer": "Randstad Deutschland",
@@ -4272,7 +4397,7 @@
           "li"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-16"
+        "lastSeenAt": "2026-12-17"
       },
       {
         "employer": "Yatta",
@@ -4286,7 +4411,105 @@
           "li"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-16"
+        "lastSeenAt": "2026-12-17"
+      },
+      {
+        "employer": "42watt",
+        "market": "Germany",
+        "title": "Product Designer / UX/UI Designer (gn)",
+        "location": "Greater Munich Metropolitan Area",
+        "url": "https://www.linkedin.com/jobs/view/4501133351",
+        "postedDate": "2026-12-16",
+        "source": "li",
+        "sources": [
+          "li"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-12-17"
+      },
+      {
+        "employer": "Atlas Copco Group",
+        "market": "Germany",
+        "title": "UX Specialist (1-2 years contract)",
+        "location": "Dresden, Saxony, Germany",
+        "url": "https://www.linkedin.com/jobs/view/4502111776",
+        "postedDate": "2026-12-16",
+        "source": "li",
+        "sources": [
+          "li"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-12-17"
+      },
+      {
+        "employer": "OTTO",
+        "market": "Germany",
+        "title": "Praktikum User Experience Design B2B (w/m/d)",
+        "location": "Hamburg, Hamburg, Germany",
+        "url": "https://www.linkedin.com/jobs/view/4503209916",
+        "postedDate": "2026-12-16",
+        "source": "li",
+        "sources": [
+          "li"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-12-17"
+      },
+      {
+        "employer": "CGI",
+        "market": "United Kingdom",
+        "title": "Human Centered Design - User Researcher",
+        "location": "United Kingdom",
+        "url": "https://www.linkedin.com/jobs/view/4478734887",
+        "postedDate": "2026-12-16",
+        "source": "li",
+        "sources": [
+          "li"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-12-17"
+      },
+      {
+        "employer": "Fresha",
+        "market": "United Kingdom",
+        "title": "Product Designer (London)",
+        "location": "London Area, United Kingdom",
+        "url": "https://www.linkedin.com/jobs/view/4486809733",
+        "postedDate": "2026-12-16",
+        "source": "li",
+        "sources": [
+          "li"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-12-17"
+      },
+      {
+        "employer": "Russell Tobin",
+        "market": "United Kingdom",
+        "title": "Associate Creative Director (Product Design)",
+        "location": "London Area, United Kingdom",
+        "url": "https://www.linkedin.com/jobs/view/4501146537",
+        "postedDate": "2026-12-16",
+        "source": "li",
+        "sources": [
+          "li"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-12-17"
+      },
+      {
+        "employer": "SMS Intermediair - Recruitment Specialist",
+        "market": "Netherlands",
+        "title": "Product Designer",
+        "location": "Amsterdam, North Holland, Netherlands",
+        "url": "https://www.linkedin.com/jobs/view/4503077325",
+        "postedDate": "2026-12-16",
+        "source": "li",
+        "sources": [
+          "li"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-12-17"
       },
       {
         "employer": "Zurich Insurance",
@@ -4511,20 +4734,6 @@
         "source": "li",
         "sources": [
           "li"
-        ],
-        "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-17"
-      },
-      {
-        "employer": "Kenniscentrum Sociaal Domein",
-        "market": "Netherlands",
-        "title": "UX Researcher (36 hours)",
-        "location": "Utrecht, UT, Netherlands",
-        "url": "https://nl.indeed.com/viewjob?jk=6210bfd62fec4e63",
-        "postedDate": "2026-12-15",
-        "source": "indeed",
-        "sources": [
-          "indeed"
         ],
         "sponsorshipSignal": [],
         "lastSeenAt": "2026-12-17"
@@ -4759,6 +4968,174 @@
         "lastSeenAt": "2026-12-17"
       },
       {
+        "employer": "n8n",
+        "market": "Germany",
+        "title": "Product Design Manager",
+        "location": "Germany",
+        "url": "https://www.linkedin.com/jobs/view/4491659865",
+        "postedDate": "2026-12-15",
+        "source": "li",
+        "sources": [
+          "li"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-12-17"
+      },
+      {
+        "employer": "Cordes & Graefe KG",
+        "market": "Germany",
+        "title": "UX Lead (m/w/d) E-Commerce",
+        "location": "Stuhr, Lower Saxony, Germany",
+        "url": "https://www.linkedin.com/jobs/view/4491626350",
+        "postedDate": "2026-12-15",
+        "source": "li",
+        "sources": [
+          "li"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-12-17"
+      },
+      {
+        "employer": "Liebherr Group",
+        "market": "Germany",
+        "title": "Senior UX Designer (m/f/d)",
+        "location": "Ulm, Baden-W\u00fcrttemberg, Germany",
+        "url": "https://www.linkedin.com/jobs/view/4485765055",
+        "postedDate": "2026-12-15",
+        "source": "li",
+        "sources": [
+          "li"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-12-17"
+      },
+      {
+        "employer": "Randstad Deutschland",
+        "market": "Germany",
+        "title": "UX/Usability Designer u.a. Webanwendungen, Figma, Sketch, Corporate-Design-Richtlinien, etc. (w/m/d)",
+        "location": "Frankfurt, Hesse, Germany",
+        "url": "https://www.linkedin.com/jobs/view/4502688897",
+        "postedDate": "2026-12-15",
+        "source": "li",
+        "sources": [
+          "li"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-12-17"
+      },
+      {
+        "employer": "Jobgether",
+        "market": "Germany",
+        "title": "Product Designer (UX/UI)",
+        "location": "Germany",
+        "url": "https://www.linkedin.com/jobs/view/4501468744",
+        "postedDate": "2026-12-15",
+        "source": "li",
+        "sources": [
+          "li"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-12-17"
+      },
+      {
+        "employer": "AMBESSA",
+        "market": "Germany",
+        "title": "UI / UX Designer (all genders)",
+        "location": "Frankfurt, Hesse, Germany",
+        "url": "https://www.linkedin.com/jobs/view/4501495235",
+        "postedDate": "2026-12-15",
+        "source": "li",
+        "sources": [
+          "li"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-12-17"
+      },
+      {
+        "employer": "webnetz",
+        "market": "Germany",
+        "title": "User Experience Manager (m/w/d)",
+        "location": "Lunenburg, Lower Saxony, Germany",
+        "url": "https://www.linkedin.com/jobs/view/4485104691",
+        "postedDate": "2026-12-15",
+        "source": "li",
+        "sources": [
+          "li"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-12-17"
+      },
+      {
+        "employer": "German Aerospace Center (DLR)",
+        "market": "Germany",
+        "title": "Projektleitung und Umsetzung UI/UX Design im innovativen Umfeld (w/m/d)",
+        "location": "Cologne, North Rhine-Westphalia, Germany",
+        "url": "https://www.linkedin.com/jobs/view/4502700658",
+        "postedDate": "2026-12-15",
+        "source": "li",
+        "sources": [
+          "li"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-12-17"
+      },
+      {
+        "employer": "DIAL",
+        "market": "Germany",
+        "title": "UI/UX Designer (m/w/d)",
+        "location": "L\u00fcdenscheid, North Rhine-Westphalia, Germany",
+        "url": "https://www.linkedin.com/jobs/view/4501821092",
+        "postedDate": "2026-12-15",
+        "source": "li",
+        "sources": [
+          "li"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-12-17"
+      },
+      {
+        "employer": "STARK",
+        "market": "Germany",
+        "title": "UX/UI Designer (All Genders)",
+        "location": "Berlin, Berlin, Germany",
+        "url": "https://www.linkedin.com/jobs/view/4477274933",
+        "postedDate": "2026-12-15",
+        "source": "li",
+        "sources": [
+          "li"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-12-17"
+      },
+      {
+        "employer": "Titanom Solutions",
+        "market": "Germany",
+        "title": "UX / UI Designer (all genders)",
+        "location": "Munich, Bavaria, Germany",
+        "url": "https://www.linkedin.com/jobs/view/4502717936",
+        "postedDate": "2026-12-15",
+        "source": "li",
+        "sources": [
+          "li"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-12-17"
+      },
+      {
+        "employer": "Kenniscentrum Sociaal Domein",
+        "market": "Netherlands",
+        "title": "UX Researcher (36 hours)",
+        "location": "Amsterdam, NH, Netherlands",
+        "url": "https://nl.indeed.com/viewjob?jk=e555a979017b219b",
+        "postedDate": "2026-12-15",
+        "source": "indeed",
+        "sources": [
+          "indeed"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-12-17"
+      },
+      {
         "employer": "SEDHA CONSULTING PTE. LTD.",
         "market": "Singapore",
         "title": "UI/UX Designer",
@@ -4815,165 +5192,11 @@
         "lastSeenAt": "2026-12-16"
       },
       {
-        "employer": "n8n",
-        "market": "Germany",
-        "title": "Product Design Manager",
-        "location": "Germany",
-        "url": "https://www.linkedin.com/jobs/view/4491659865",
-        "postedDate": "2026-12-15",
-        "source": "li",
-        "sources": [
-          "li"
-        ],
-        "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-16"
-      },
-      {
         "employer": "Cartrack",
         "market": "Singapore",
         "title": "Product Designer & Builder",
         "location": "Singapore, Singapore",
         "url": "https://www.linkedin.com/jobs/view/4501432598",
-        "postedDate": "2026-12-15",
-        "source": "li",
-        "sources": [
-          "li"
-        ],
-        "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-16"
-      },
-      {
-        "employer": "Cordes & Graefe KG",
-        "market": "Germany",
-        "title": "UX Lead (m/w/d) E-Commerce",
-        "location": "Stuhr, Lower Saxony, Germany",
-        "url": "https://www.linkedin.com/jobs/view/4491626350",
-        "postedDate": "2026-12-15",
-        "source": "li",
-        "sources": [
-          "li"
-        ],
-        "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-16"
-      },
-      {
-        "employer": "Liebherr Group",
-        "market": "Germany",
-        "title": "Senior UX Designer (m/f/d)",
-        "location": "Ulm, Baden-W\u00fcrttemberg, Germany",
-        "url": "https://www.linkedin.com/jobs/view/4485765055",
-        "postedDate": "2026-12-15",
-        "source": "li",
-        "sources": [
-          "li"
-        ],
-        "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-16"
-      },
-      {
-        "employer": "Randstad Deutschland",
-        "market": "Germany",
-        "title": "UX/Usability Designer u.a. Webanwendungen, Figma, Sketch, Corporate-Design-Richtlinien, etc. (w/m/d)",
-        "location": "Frankfurt, Hesse, Germany",
-        "url": "https://www.linkedin.com/jobs/view/4502688897",
-        "postedDate": "2026-12-15",
-        "source": "li",
-        "sources": [
-          "li"
-        ],
-        "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-16"
-      },
-      {
-        "employer": "Jobgether",
-        "market": "Germany",
-        "title": "Product Designer (UX/UI)",
-        "location": "Germany",
-        "url": "https://www.linkedin.com/jobs/view/4501468744",
-        "postedDate": "2026-12-15",
-        "source": "li",
-        "sources": [
-          "li"
-        ],
-        "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-16"
-      },
-      {
-        "employer": "AMBESSA",
-        "market": "Germany",
-        "title": "UI / UX Designer (all genders)",
-        "location": "Frankfurt, Hesse, Germany",
-        "url": "https://www.linkedin.com/jobs/view/4501495235",
-        "postedDate": "2026-12-15",
-        "source": "li",
-        "sources": [
-          "li"
-        ],
-        "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-16"
-      },
-      {
-        "employer": "webnetz",
-        "market": "Germany",
-        "title": "User Experience Manager (m/w/d)",
-        "location": "Lunenburg, Lower Saxony, Germany",
-        "url": "https://www.linkedin.com/jobs/view/4485104691",
-        "postedDate": "2026-12-15",
-        "source": "li",
-        "sources": [
-          "li"
-        ],
-        "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-16"
-      },
-      {
-        "employer": "German Aerospace Center (DLR)",
-        "market": "Germany",
-        "title": "Projektleitung und Umsetzung UI/UX Design im innovativen Umfeld (w/m/d)",
-        "location": "Cologne, North Rhine-Westphalia, Germany",
-        "url": "https://www.linkedin.com/jobs/view/4502700658",
-        "postedDate": "2026-12-15",
-        "source": "li",
-        "sources": [
-          "li"
-        ],
-        "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-16"
-      },
-      {
-        "employer": "DIAL",
-        "market": "Germany",
-        "title": "UI/UX Designer (m/w/d)",
-        "location": "L\u00fcdenscheid, North Rhine-Westphalia, Germany",
-        "url": "https://www.linkedin.com/jobs/view/4501821092",
-        "postedDate": "2026-12-15",
-        "source": "li",
-        "sources": [
-          "li"
-        ],
-        "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-16"
-      },
-      {
-        "employer": "STARK",
-        "market": "Germany",
-        "title": "UX/UI Designer (All Genders)",
-        "location": "Berlin, Berlin, Germany",
-        "url": "https://www.linkedin.com/jobs/view/4477274933",
-        "postedDate": "2026-12-15",
-        "source": "li",
-        "sources": [
-          "li"
-        ],
-        "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-16"
-      },
-      {
-        "employer": "Titanom Solutions",
-        "market": "Germany",
-        "title": "UX / UI Designer (all genders)",
-        "location": "Munich, Bavaria, Germany",
-        "url": "https://www.linkedin.com/jobs/view/4502717936",
         "postedDate": "2026-12-15",
         "source": "li",
         "sources": [
@@ -7498,20 +7721,6 @@
         "title": "Senior UI/UX - Designer | Webprojekte, Screendesign, Webflow, WordPress | Inhouse (mwd)",
         "location": "Munich, Bavaria, Germany",
         "url": "https://www.linkedin.com/jobs/view/4483019913",
-        "postedDate": "2026-12-10",
-        "source": "li",
-        "sources": [
-          "li"
-        ],
-        "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-11"
-      },
-      {
-        "employer": "42watt",
-        "market": "Germany",
-        "title": "Product Designer / UX/UI Designer (gn)",
-        "location": "Munich, Bavaria, Germany",
-        "url": "https://www.linkedin.com/jobs/view/4499685710",
         "postedDate": "2026-12-10",
         "source": "li",
         "sources": [
@@ -18071,20 +18280,6 @@
         "lastSeenAt": "2026-12-04"
       },
       {
-        "employer": "Netrolynx AI",
-        "market": "United Kingdom",
-        "title": "UX Designer",
-        "location": "United Kingdom",
-        "url": "https://www.linkedin.com/jobs/view/4495786212",
-        "postedDate": "2026-12-04",
-        "source": "li",
-        "sources": [
-          "li"
-        ],
-        "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-04"
-      },
-      {
         "employer": "Archer",
         "market": "United Kingdom",
         "title": "Product and Proposition Manager",
@@ -19545,20 +19740,6 @@
         "title": "UI/UX Engineer",
         "location": "Seri Kembangan, Malaysia",
         "url": "https://www.linkedin.com/jobs/view/4473071450",
-        "postedDate": "2026-12-03",
-        "source": "li",
-        "sources": [
-          "li"
-        ],
-        "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-04"
-      },
-      {
-        "employer": "FrieslandCampina",
-        "market": "Malaysia",
-        "title": "Content & Product Experience Platform Lead",
-        "location": "Petaling Jaya, Selangor, Malaysia",
-        "url": "https://www.linkedin.com/jobs/view/4498108320",
         "postedDate": "2026-12-03",
         "source": "li",
         "sources": [
@@ -22375,54 +22556,54 @@
     "runEveryHours": 10.1,
     "liEveryHours": 10,
     "sourceHealth": {
-      "checkedAt": "2026-12-17T00:51:39Z",
+      "checkedAt": "2026-12-17T07:03:09Z",
       "li": {
         "variant": "requests",
         "searches": 10,
-        "done": 3,
-        "requests": 6,
-        "blocked": 3,
-        "stoppedEarly": true,
-        "rows": 102,
-        "capped": 1,
-        "stalestHours": 49.4,
+        "done": 9,
+        "requests": 13,
+        "blocked": 4,
+        "stoppedEarly": false,
+        "rows": 155,
+        "capped": 2,
+        "stalestHours": 6.6,
         "firstBlockRequest": 1,
         "firstBlockSecs": 0,
-        "minutes": 18.9
+        "minutes": 31.7
       },
       "indeed": {
         "searches": 90,
         "failed": 0,
-        "rows": 1000,
+        "rows": 928,
         "resultsCap": 50,
         "hoursOld": 36,
-        "capped": 9,
+        "capped": 8,
         "cappedByMarket": {
-          "Singapore": 1,
-          "United Kingdom": 5,
-          "Germany": 3
+          "Singapore": 2,
+          "United Kingdom": 4,
+          "Germany": 2
         }
       }
     }
   },
   "liCoverage": {
-    "Singapore|\"senior product designer\" OR \"lead product designer\" OR \"principal product designer\" OR \"staff product designer\" OR \"design director\" OR \"senior ux designer\" OR \"senior ux/ui designer\" OR \"experience designer\" OR \"design lead\" OR \"ux lead\"": "2026-12-16T23:00:11Z",
-    "Netherlands|\"senior product designer\" OR \"lead product designer\" OR \"principal product designer\" OR \"staff product designer\" OR \"design director\" OR \"senior ux designer\" OR \"senior ux/ui designer\" OR \"experience designer\" OR \"design lead\" OR \"ux lead\"": "2026-12-16T07:59:59Z",
-    "United Kingdom|\"senior product designer\" OR \"lead product designer\" OR \"principal product designer\" OR \"staff product designer\" OR \"design director\" OR \"senior ux designer\" OR \"senior ux/ui designer\" OR \"experience designer\" OR \"design lead\" OR \"ux lead\"": "2026-12-17T00:51:39Z",
-    "Germany|\"senior product designer\" OR \"lead product designer\" OR \"principal product designer\" OR \"staff product designer\" OR \"design director\" OR \"senior ux designer\" OR \"senior ux/ui designer\" OR \"experience designer\" OR \"design lead\" OR \"ux lead\"": "2026-12-16T22:58:45Z",
+    "Singapore|\"senior product designer\" OR \"lead product designer\" OR \"principal product designer\" OR \"staff product designer\" OR \"design director\" OR \"senior ux designer\" OR \"senior ux/ui designer\" OR \"experience designer\" OR \"design lead\" OR \"ux lead\"": "2026-12-17T07:14:13Z",
+    "Netherlands|\"senior product designer\" OR \"lead product designer\" OR \"principal product designer\" OR \"staff product designer\" OR \"design director\" OR \"senior ux designer\" OR \"senior ux/ui designer\" OR \"experience designer\" OR \"design lead\" OR \"ux lead\"": "2026-12-17T07:11:42Z",
+    "United Kingdom|\"senior product designer\" OR \"lead product designer\" OR \"principal product designer\" OR \"staff product designer\" OR \"design director\" OR \"senior ux designer\" OR \"senior ux/ui designer\" OR \"experience designer\" OR \"design lead\" OR \"ux lead\"": "2026-12-17T07:17:05Z",
+    "Germany|\"senior product designer\" OR \"lead product designer\" OR \"principal product designer\" OR \"staff product designer\" OR \"design director\" OR \"senior ux designer\" OR \"senior ux/ui designer\" OR \"experience designer\" OR \"design lead\" OR \"ux lead\"": "2026-12-17T07:12:52Z",
     "Kuala Lumpur, Malaysia|\"senior product designer\" OR \"lead product designer\" OR \"principal product designer\" OR \"staff product designer\" OR \"design director\" OR \"senior ux designer\" OR \"senior ux/ui designer\" OR \"experience designer\" OR \"design lead\" OR \"ux lead\"": "2026-12-17T00:59:20Z",
-    "Singapore|\"ux specialist\" OR \"design technologist\" OR \"creative technologist\" OR \"head of product design\" OR \"head of design\"": "2026-12-16T23:01:27Z",
-    "Netherlands|\"ux specialist\" OR \"design technologist\" OR \"creative technologist\" OR \"head of product design\" OR \"head of design\"": "2026-12-17T00:57:53Z",
-    "United Kingdom|\"ux specialist\" OR \"design technologist\" OR \"creative technologist\" OR \"head of product design\" OR \"head of design\"": "2026-12-15T17:11:51Z",
-    "Germany|\"ux specialist\" OR \"design technologist\" OR \"creative technologist\" OR \"head of product design\" OR \"head of design\"": "2026-12-14T23:44:16Z",
-    "Kuala Lumpur, Malaysia|\"ux specialist\" OR \"design technologist\" OR \"creative technologist\" OR \"head of product design\" OR \"head of design\"": "2026-12-16T07:58:52Z"
+    "Singapore|\"ux specialist\" OR \"design technologist\" OR \"creative technologist\" OR \"head of product design\" OR \"head of design\"": "2026-12-17T07:15:36Z",
+    "Netherlands|\"ux specialist\" OR \"design technologist\" OR \"creative technologist\" OR \"head of product design\" OR \"head of design\"": "2026-12-17T07:23:29Z",
+    "United Kingdom|\"ux specialist\" OR \"design technologist\" OR \"creative technologist\" OR \"head of product design\" OR \"head of design\"": "2026-12-17T07:09:23Z",
+    "Germany|\"ux specialist\" OR \"design technologist\" OR \"creative technologist\" OR \"head of product design\" OR \"head of design\"": "2026-12-17T07:03:09Z",
+    "Kuala Lumpur, Malaysia|\"ux specialist\" OR \"design technologist\" OR \"creative technologist\" OR \"head of product design\" OR \"head of design\"": "2026-12-17T07:10:42Z"
   },
   "liLastRun": [
     {
       "s": 0,
-      "loc": "United Kingdom",
-      "g": 0,
-      "windowH": 56.1,
+      "loc": "Germany",
+      "g": 1,
+      "windowH": 56.3,
       "status": 429,
       "blocked": true,
       "title": "",
@@ -22430,46 +22611,110 @@
     },
     {
       "s": 300,
-      "loc": "United Kingdom",
-      "g": 0,
-      "windowH": 56.1,
+      "loc": "Germany",
+      "g": 1,
+      "windowH": 56.3,
       "status": 200,
       "cards": 60,
-      "bytes": 309390
+      "bytes": 308503
     },
     {
       "s": 373,
-      "loc": "Netherlands",
+      "loc": "United Kingdom",
       "g": 1,
-      "windowH": 50.3,
+      "windowH": 39.0,
       "status": 200,
-      "cards": 32,
-      "bytes": 213335
+      "cards": 60,
+      "bytes": 305897
     },
     {
-      "s": 460,
+      "s": 452,
       "loc": "Kuala Lumpur, Malaysia",
+      "g": 1,
+      "windowH": 24.2,
+      "status": 200,
+      "cards": 8,
+      "bytes": 137563
+    },
+    {
+      "s": 513,
+      "loc": "Netherlands",
       "g": 0,
-      "windowH": 50.3,
+      "windowH": 24.2,
       "status": 200,
       "cards": 10,
-      "bytes": 148820
+      "bytes": 145600
     },
     {
-      "s": 537,
+      "s": 583,
       "loc": "Germany",
+      "g": 0,
+      "windowH": 9.2,
+      "status": 200,
+      "cards": 3,
+      "bytes": 122533
+    },
+    {
+      "s": 663,
+      "loc": "Singapore",
+      "g": 0,
+      "windowH": 9.2,
+      "status": 200,
+      "cards": 2,
+      "bytes": 118687
+    },
+    {
+      "s": 747,
+      "loc": "Singapore",
       "g": 1,
-      "windowH": 50.3,
+      "windowH": 9.2,
+      "status": 200,
+      "cards": 3,
+      "bytes": 118087
+    },
+    {
+      "s": 836,
+      "loc": "United Kingdom",
+      "g": 0,
+      "windowH": 7.4,
       "status": 429,
       "blocked": true,
       "title": "",
       "bytes": 24633
     },
     {
-      "s": 837,
-      "loc": "Germany",
+      "s": 1136,
+      "loc": "United Kingdom",
+      "g": 0,
+      "windowH": 7.4,
+      "status": 200,
+      "cards": 8,
+      "bytes": 139423
+    },
+    {
+      "s": 1219,
+      "loc": "Netherlands",
       "g": 1,
-      "windowH": 50.3,
+      "windowH": 7.4,
+      "status": 200,
+      "cards": 1,
+      "bytes": 110619
+    },
+    {
+      "s": 1300,
+      "loc": "Kuala Lumpur, Malaysia",
+      "g": 0,
+      "windowH": 7.4,
+      "status": 429,
+      "blocked": true,
+      "title": "",
+      "bytes": 24633
+    },
+    {
+      "s": 1600,
+      "loc": "Kuala Lumpur, Malaysia",
+      "g": 0,
+      "windowH": 7.4,
       "status": 429,
       "blocked": true,
       "title": "",
@@ -22477,21 +22722,6 @@
     }
   ],
   "liHistory": [
-    {
-      "at": "2026-11-07T18:40:05Z",
-      "variant": "chrome",
-      "searches": 33,
-      "done": 3,
-      "requests": 7,
-      "blocked": 4,
-      "stoppedEarly": true,
-      "rows": 3,
-      "capped": 0,
-      "stalestHours": 5.1,
-      "firstBlockRequest": 3,
-      "firstBlockSecs": 135,
-      "minutes": 24.7
-    },
     {
       "at": "2026-11-07T22:21:53Z",
       "variant": "requests",
@@ -24276,6 +24506,21 @@
       "firstBlockRequest": 1,
       "firstBlockSecs": 0,
       "minutes": 18.9
+    },
+    {
+      "at": "2026-12-17T07:03:09Z",
+      "variant": "requests",
+      "searches": 10,
+      "done": 9,
+      "requests": 13,
+      "blocked": 4,
+      "stoppedEarly": false,
+      "rows": 155,
+      "capped": 2,
+      "stalestHours": 6.6,
+      "firstBlockRequest": 1,
+      "firstBlockSecs": 0,
+      "minutes": 31.7
     }
   ]
 }
