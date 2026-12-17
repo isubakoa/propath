@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T19:23:56Z",
+  "generatedAt": "2026-12-17T23:08:28Z",
   "companies": {
     "google": {
       "roles": [
@@ -270,6 +270,42 @@
           "source": "li",
           "sources": [
             "li",
+            "indeed"
+          ],
+          "sponsorshipSignal": [],
+          "lastSeenAt": "2026-12-17"
+        },
+        {
+          "title": "Experience Designer (6 month FTC)",
+          "location": "Birmingham, ENG, UK",
+          "url": "https://uk.indeed.com/viewjob?jk=f4a50178bdc9adf9",
+          "postedDate": "2026-12-17",
+          "source": "indeed",
+          "sources": [
+            "indeed"
+          ],
+          "sponsorshipSignal": [],
+          "lastSeenAt": "2026-12-17"
+        },
+        {
+          "title": "Senior Content & Conversation Designer (6 month FTC)",
+          "location": "Birmingham, ENG, UK",
+          "url": "https://uk.indeed.com/viewjob?jk=8b25e1358b96bca9",
+          "postedDate": "2026-12-17",
+          "source": "indeed",
+          "sources": [
+            "indeed"
+          ],
+          "sponsorshipSignal": [],
+          "lastSeenAt": "2026-12-17"
+        },
+        {
+          "title": "Senior Design Researcher (6 month FTC)",
+          "location": "Birmingham, ENG, UK",
+          "url": "https://uk.indeed.com/viewjob?jk=642e09ddec4ef1dd",
+          "postedDate": "2026-12-17",
+          "source": "indeed",
+          "sources": [
             "indeed"
           ],
           "sponsorshipSignal": [],
@@ -4277,20 +4313,6 @@
         "lastSeenAt": "2026-12-17"
       },
       {
-        "employer": "Activate Interactive Pte Ltd",
-        "market": "Singapore",
-        "title": "UX Researcher and Service Designer - A26499",
-        "location": "Singapore, S00, Singapore",
-        "url": "https://sg.indeed.com/viewjob?jk=18b2cfa7907b88a2",
-        "postedDate": "2026-12-17",
-        "source": "indeed",
-        "sources": [
-          "indeed"
-        ],
-        "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-17"
-      },
-      {
         "employer": "Our Future Health",
         "market": "United Kingdom",
         "title": "Senior Product Designer",
@@ -4338,6 +4360,63 @@
         "title": "UI/UX & Communication Designer (AI-Native, Design & Code) (m/f/d)",
         "location": "Berlin, BE, Germany",
         "url": "https://de.indeed.com/viewjob?jk=99fd93dd578a8c1f",
+        "postedDate": "2026-12-17",
+        "source": "indeed",
+        "sources": [
+          "indeed"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-12-17"
+      },
+      {
+        "employer": "Institute of Technical Education",
+        "market": "Singapore",
+        "title": "UX & UI Designer - Product Management [ITE Headquarters] \u2013 2 Yr Cr",
+        "location": "Singapore, Singapore",
+        "url": "https://www.linkedin.com/jobs/view/4503476789",
+        "postedDate": "2026-12-17",
+        "source": "li",
+        "sources": [
+          "li"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-12-17"
+      },
+      {
+        "employer": "Activate Interactive",
+        "market": "Singapore",
+        "title": "UX Researcher and Service Designer - A26499",
+        "location": "Singapore, Singapore",
+        "url": "https://www.linkedin.com/jobs/view/4503710529",
+        "postedDate": "2026-12-17",
+        "source": "li",
+        "sources": [
+          "li",
+          "indeed"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-12-17"
+      },
+      {
+        "employer": "Notewise",
+        "market": "Singapore",
+        "title": "Product & UX Researcher",
+        "location": "Singapore, Singapore",
+        "url": "https://www.linkedin.com/jobs/view/4490727716",
+        "postedDate": "2026-12-17",
+        "source": "li",
+        "sources": [
+          "li"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-12-17"
+      },
+      {
+        "employer": "Civil Works Alliance",
+        "market": "United Kingdom",
+        "title": "Design Lead",
+        "location": "Ipswich, ENG, UK",
+        "url": "https://uk.indeed.com/viewjob?jk=f696f7ef73d4ba77",
         "postedDate": "2026-12-17",
         "source": "indeed",
         "sources": [
@@ -23113,33 +23192,33 @@
       "Head of Design",
       "Associate Design Director"
     ],
-    "runEveryHours": 8.7,
-    "liEveryHours": 9,
+    "runEveryHours": 7.6,
+    "liEveryHours": 8,
     "sourceHealth": {
-      "checkedAt": "2026-12-17T19:06:28Z",
+      "checkedAt": "2026-12-17T22:51:20Z",
       "li": {
-        "variant": "chrome",
+        "variant": "requests",
         "searches": 10,
         "done": 2,
         "requests": 5,
         "blocked": 3,
         "stoppedEarly": true,
-        "rows": 30,
+        "rows": 26,
         "capped": 0,
-        "stalestHours": 12.2,
+        "stalestHours": 15.9,
         "firstBlockRequest": 1,
         "firstBlockSecs": 0,
-        "minutes": 17.5
+        "minutes": 17.1
       },
       "indeed": {
         "searches": 90,
         "failed": 0,
-        "rows": 1021,
+        "rows": 1044,
         "resultsCap": 50,
         "hoursOld": 36,
-        "capped": 10,
+        "capped": 9,
         "cappedByMarket": {
-          "Singapore": 2,
+          "Singapore": 1,
           "United Kingdom": 6,
           "Germany": 2
         }
@@ -23147,12 +23226,12 @@
     }
   },
   "liCoverage": {
-    "Singapore|\"senior product designer\" OR \"lead product designer\" OR \"principal product designer\" OR \"staff product designer\" OR \"design director\" OR \"senior ux designer\" OR \"senior ux/ui designer\" OR \"experience designer\" OR \"design lead\" OR \"ux lead\"": "2026-12-17T07:14:13Z",
+    "Singapore|\"senior product designer\" OR \"lead product designer\" OR \"principal product designer\" OR \"staff product designer\" OR \"design director\" OR \"senior ux designer\" OR \"senior ux/ui designer\" OR \"experience designer\" OR \"design lead\" OR \"ux lead\"": "2026-12-17T22:51:20Z",
     "Netherlands|\"senior product designer\" OR \"lead product designer\" OR \"principal product designer\" OR \"staff product designer\" OR \"design director\" OR \"senior ux designer\" OR \"senior ux/ui designer\" OR \"experience designer\" OR \"design lead\" OR \"ux lead\"": "2026-12-17T14:29:37Z",
     "United Kingdom|\"senior product designer\" OR \"lead product designer\" OR \"principal product designer\" OR \"staff product designer\" OR \"design director\" OR \"senior ux designer\" OR \"senior ux/ui designer\" OR \"experience designer\" OR \"design lead\" OR \"ux lead\"": "2026-12-17T07:17:05Z",
     "Germany|\"senior product designer\" OR \"lead product designer\" OR \"principal product designer\" OR \"staff product designer\" OR \"design director\" OR \"senior ux designer\" OR \"senior ux/ui designer\" OR \"experience designer\" OR \"design lead\" OR \"ux lead\"": "2026-12-17T19:12:36Z",
     "Kuala Lumpur, Malaysia|\"senior product designer\" OR \"lead product designer\" OR \"principal product designer\" OR \"staff product designer\" OR \"design director\" OR \"senior ux designer\" OR \"senior ux/ui designer\" OR \"experience designer\" OR \"design lead\" OR \"ux lead\"": "2026-12-17T19:06:28Z",
-    "Singapore|\"ux specialist\" OR \"design technologist\" OR \"creative technologist\" OR \"head of product design\" OR \"head of design\"": "2026-12-17T07:15:36Z",
+    "Singapore|\"ux specialist\" OR \"design technologist\" OR \"creative technologist\" OR \"head of product design\" OR \"head of design\"": "2026-12-17T22:57:22Z",
     "Netherlands|\"ux specialist\" OR \"design technologist\" OR \"creative technologist\" OR \"head of product design\" OR \"head of design\"": "2026-12-17T07:23:29Z",
     "United Kingdom|\"ux specialist\" OR \"design technologist\" OR \"creative technologist\" OR \"head of product design\" OR \"head of design\"": "2026-12-17T14:27:21Z",
     "Germany|\"ux specialist\" OR \"design technologist\" OR \"creative technologist\" OR \"head of product design\" OR \"head of design\"": "2026-12-17T14:26:09Z",
@@ -23161,9 +23240,9 @@
   "liLastRun": [
     {
       "s": 0,
-      "loc": "Kuala Lumpur, Malaysia",
+      "loc": "Singapore",
       "g": 0,
-      "windowH": 19.1,
+      "windowH": 16.6,
       "status": 429,
       "blocked": true,
       "title": "",
@@ -23171,37 +23250,37 @@
     },
     {
       "s": 300,
-      "loc": "Kuala Lumpur, Malaysia",
-      "g": 0,
-      "windowH": 19.1,
-      "status": 200,
-      "cards": 3,
-      "bytes": 110201
-    },
-    {
-      "s": 368,
-      "loc": "Germany",
-      "g": 0,
-      "windowH": 13.0,
-      "status": 200,
-      "cards": 27,
-      "bytes": 189277
-    },
-    {
-      "s": 448,
       "loc": "Singapore",
       "g": 0,
-      "windowH": 13.0,
+      "windowH": 16.6,
+      "status": 200,
+      "cards": 11,
+      "bytes": 140096
+    },
+    {
+      "s": 362,
+      "loc": "Singapore",
+      "g": 1,
+      "windowH": 16.7,
+      "status": 200,
+      "cards": 15,
+      "bytes": 149224
+    },
+    {
+      "s": 427,
+      "loc": "United Kingdom",
+      "g": 0,
+      "windowH": 16.7,
       "status": 429,
       "blocked": true,
       "title": "",
       "bytes": 24633
     },
     {
-      "s": 748,
-      "loc": "Singapore",
+      "s": 727,
+      "loc": "United Kingdom",
       "g": 0,
-      "windowH": 13.0,
+      "windowH": 16.7,
       "status": 429,
       "blocked": true,
       "title": "",
@@ -23209,21 +23288,6 @@
     }
   ],
   "liHistory": [
-    {
-      "at": "2026-11-08T08:03:55Z",
-      "variant": "chrome",
-      "searches": 33,
-      "done": 19,
-      "requests": 22,
-      "blocked": 3,
-      "stoppedEarly": true,
-      "rows": 74,
-      "capped": 0,
-      "stalestHours": 6.8,
-      "firstBlockRequest": 1,
-      "firstBlockSecs": 0,
-      "minutes": 36.9
-    },
     {
       "at": "2026-11-08T15:21:26Z",
       "variant": "chrome",
@@ -25008,6 +25072,21 @@
       "firstBlockRequest": 1,
       "firstBlockSecs": 0,
       "minutes": 17.5
+    },
+    {
+      "at": "2026-12-17T22:51:20Z",
+      "variant": "requests",
+      "searches": 10,
+      "done": 2,
+      "requests": 5,
+      "blocked": 3,
+      "stoppedEarly": true,
+      "rows": 26,
+      "capped": 0,
+      "stalestHours": 15.9,
+      "firstBlockRequest": 1,
+      "firstBlockSecs": 0,
+      "minutes": 17.1
     }
   ]
 }
