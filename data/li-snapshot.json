@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T14:41:04Z",
+  "generatedAt": "2026-12-17T19:23:56Z",
   "companies": {
     "google": {
       "roles": [
@@ -1700,6 +1700,18 @@
           ],
           "sponsorshipSignal": [],
           "lastSeenAt": "2026-12-13"
+        },
+        {
+          "title": "(Senior) Product Management Specialist/ Experience Designer (f/m/d)",
+          "location": "Walldorf, Baden-W\u00fcrttemberg, Germany",
+          "url": "https://www.linkedin.com/jobs/view/4493438515",
+          "postedDate": "2026-12-17",
+          "source": "li",
+          "sources": [
+            "li"
+          ],
+          "sponsorshipSignal": [],
+          "lastSeenAt": "2026-12-17"
         }
       ]
     },
@@ -3707,7 +3719,8 @@
         "postedDate": "2026-12-17",
         "source": "li",
         "sources": [
-          "li"
+          "li",
+          "indeed"
         ],
         "sponsorshipSignal": [],
         "lastSeenAt": "2026-12-17"
@@ -4213,6 +4226,118 @@
         "title": "Product Designer (UI/UX) in Mid Valley KL",
         "location": "Kuala Lumpur, M14, Malaysia",
         "url": "https://malaysia.indeed.com/viewjob?jk=370e4ee94fd49cea",
+        "postedDate": "2026-12-17",
+        "source": "indeed",
+        "sources": [
+          "indeed"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-12-17"
+      },
+      {
+        "employer": "Deel",
+        "market": "Germany",
+        "title": "Senior Product Designer, Growth/Website",
+        "location": "Germany",
+        "url": "https://www.linkedin.com/jobs/view/4485506991",
+        "postedDate": "2026-12-17",
+        "source": "li",
+        "sources": [
+          "li"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-12-17"
+      },
+      {
+        "employer": "CKM Group",
+        "market": "Germany",
+        "title": "Product Designer (UX/UI) (m/w/d)",
+        "location": "Berlin, Berlin, Germany",
+        "url": "https://www.linkedin.com/jobs/view/4502016131",
+        "postedDate": "2026-12-17",
+        "source": "li",
+        "sources": [
+          "li"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-12-17"
+      },
+      {
+        "employer": "TeleClinic",
+        "market": "Germany",
+        "title": "UI / UX Designer (m/w/d)",
+        "location": "Germany",
+        "url": "https://www.linkedin.com/jobs/view/4425246948",
+        "postedDate": "2026-12-17",
+        "source": "li",
+        "sources": [
+          "li"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-12-17"
+      },
+      {
+        "employer": "Activate Interactive Pte Ltd",
+        "market": "Singapore",
+        "title": "UX Researcher and Service Designer - A26499",
+        "location": "Singapore, S00, Singapore",
+        "url": "https://sg.indeed.com/viewjob?jk=18b2cfa7907b88a2",
+        "postedDate": "2026-12-17",
+        "source": "indeed",
+        "sources": [
+          "indeed"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-12-17"
+      },
+      {
+        "employer": "Our Future Health",
+        "market": "United Kingdom",
+        "title": "Senior Product Designer",
+        "location": "London, ENG, UK",
+        "url": "https://uk.indeed.com/viewjob?jk=74d3a212a2d77f15",
+        "postedDate": "2026-12-17",
+        "source": "indeed",
+        "sources": [
+          "indeed"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-12-17"
+      },
+      {
+        "employer": "Bright HR Limited",
+        "market": "United Kingdom",
+        "title": "Principal Product Designer",
+        "location": "Manchester, ENG, UK",
+        "url": "https://uk.indeed.com/viewjob?jk=50a91f0bf2fce828",
+        "postedDate": "2026-12-17",
+        "source": "indeed",
+        "sources": [
+          "indeed"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-12-17"
+      },
+      {
+        "employer": "Laing O'Rourke",
+        "market": "United Kingdom",
+        "title": "MEP Design Product Lead - Automation",
+        "location": "Dartford, ENG, UK",
+        "url": "https://uk.indeed.com/viewjob?jk=f4a6544199bfbdab",
+        "postedDate": "2026-12-17",
+        "source": "indeed",
+        "sources": [
+          "indeed"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-12-17"
+      },
+      {
+        "employer": "Zaubar",
+        "market": "Germany",
+        "title": "UI/UX & Communication Designer (AI-Native, Design & Code) (m/f/d)",
+        "location": "Berlin, BE, Germany",
+        "url": "https://de.indeed.com/viewjob?jk=99fd93dd578a8c1f",
         "postedDate": "2026-12-17",
         "source": "indeed",
         "sources": [
@@ -22991,31 +23116,31 @@
     "runEveryHours": 8.7,
     "liEveryHours": 9,
     "sourceHealth": {
-      "checkedAt": "2026-12-17T14:14:50Z",
+      "checkedAt": "2026-12-17T19:06:28Z",
       "li": {
         "variant": "chrome",
         "searches": 10,
-        "done": 4,
-        "requests": 8,
-        "blocked": 4,
+        "done": 2,
+        "requests": 5,
+        "blocked": 3,
         "stoppedEarly": true,
-        "rows": 100,
-        "capped": 1,
-        "stalestHours": 13.7,
+        "rows": 30,
+        "capped": 0,
+        "stalestHours": 12.2,
         "firstBlockRequest": 1,
         "firstBlockSecs": 0,
-        "minutes": 26.2
+        "minutes": 17.5
       },
       "indeed": {
         "searches": 90,
         "failed": 0,
-        "rows": 968,
+        "rows": 1021,
         "resultsCap": 50,
         "hoursOld": 36,
-        "capped": 9,
+        "capped": 10,
         "cappedByMarket": {
           "Singapore": 2,
-          "United Kingdom": 5,
+          "United Kingdom": 6,
           "Germany": 2
         }
       }
@@ -23025,8 +23150,8 @@
     "Singapore|\"senior product designer\" OR \"lead product designer\" OR \"principal product designer\" OR \"staff product designer\" OR \"design director\" OR \"senior ux designer\" OR \"senior ux/ui designer\" OR \"experience designer\" OR \"design lead\" OR \"ux lead\"": "2026-12-17T07:14:13Z",
     "Netherlands|\"senior product designer\" OR \"lead product designer\" OR \"principal product designer\" OR \"staff product designer\" OR \"design director\" OR \"senior ux designer\" OR \"senior ux/ui designer\" OR \"experience designer\" OR \"design lead\" OR \"ux lead\"": "2026-12-17T14:29:37Z",
     "United Kingdom|\"senior product designer\" OR \"lead product designer\" OR \"principal product designer\" OR \"staff product designer\" OR \"design director\" OR \"senior ux designer\" OR \"senior ux/ui designer\" OR \"experience designer\" OR \"design lead\" OR \"ux lead\"": "2026-12-17T07:17:05Z",
-    "Germany|\"senior product designer\" OR \"lead product designer\" OR \"principal product designer\" OR \"staff product designer\" OR \"design director\" OR \"senior ux designer\" OR \"senior ux/ui designer\" OR \"experience designer\" OR \"design lead\" OR \"ux lead\"": "2026-12-17T07:12:52Z",
-    "Kuala Lumpur, Malaysia|\"senior product designer\" OR \"lead product designer\" OR \"principal product designer\" OR \"staff product designer\" OR \"design director\" OR \"senior ux designer\" OR \"senior ux/ui designer\" OR \"experience designer\" OR \"design lead\" OR \"ux lead\"": "2026-12-17T00:59:20Z",
+    "Germany|\"senior product designer\" OR \"lead product designer\" OR \"principal product designer\" OR \"staff product designer\" OR \"design director\" OR \"senior ux designer\" OR \"senior ux/ui designer\" OR \"experience designer\" OR \"design lead\" OR \"ux lead\"": "2026-12-17T19:12:36Z",
+    "Kuala Lumpur, Malaysia|\"senior product designer\" OR \"lead product designer\" OR \"principal product designer\" OR \"staff product designer\" OR \"design director\" OR \"senior ux designer\" OR \"senior ux/ui designer\" OR \"experience designer\" OR \"design lead\" OR \"ux lead\"": "2026-12-17T19:06:28Z",
     "Singapore|\"ux specialist\" OR \"design technologist\" OR \"creative technologist\" OR \"head of product design\" OR \"head of design\"": "2026-12-17T07:15:36Z",
     "Netherlands|\"ux specialist\" OR \"design technologist\" OR \"creative technologist\" OR \"head of product design\" OR \"head of design\"": "2026-12-17T07:23:29Z",
     "United Kingdom|\"ux specialist\" OR \"design technologist\" OR \"creative technologist\" OR \"head of product design\" OR \"head of design\"": "2026-12-17T14:27:21Z",
@@ -23038,7 +23163,7 @@
       "s": 0,
       "loc": "Kuala Lumpur, Malaysia",
       "g": 0,
-      "windowH": 14.3,
+      "windowH": 19.1,
       "status": 429,
       "blocked": true,
       "title": "",
@@ -23048,63 +23173,35 @@
       "s": 300,
       "loc": "Kuala Lumpur, Malaysia",
       "g": 0,
-      "windowH": 14.3,
+      "windowH": 19.1,
+      "status": 200,
+      "cards": 3,
+      "bytes": 110201
+    },
+    {
+      "s": 368,
+      "loc": "Germany",
+      "g": 0,
+      "windowH": 13.0,
+      "status": 200,
+      "cards": 27,
+      "bytes": 189277
+    },
+    {
+      "s": 448,
+      "loc": "Singapore",
+      "g": 0,
+      "windowH": 13.0,
       "status": 429,
       "blocked": true,
       "title": "",
       "bytes": 24633
     },
     {
-      "s": 679,
-      "loc": "Germany",
-      "g": 1,
-      "windowH": 8.4,
-      "status": 200,
-      "cards": 28,
-      "bytes": 197773
-    },
-    {
-      "s": 751,
-      "loc": "United Kingdom",
-      "g": 1,
-      "windowH": 8.3,
-      "status": 200,
-      "cards": 60,
-      "bytes": 304298
-    },
-    {
-      "s": 821,
-      "loc": "Kuala Lumpur, Malaysia",
-      "g": 1,
-      "windowH": 8.3,
-      "status": 200,
-      "cards": 1,
-      "bytes": 108657
-    },
-    {
-      "s": 887,
-      "loc": "Netherlands",
+      "s": 748,
+      "loc": "Singapore",
       "g": 0,
-      "windowH": 8.3,
-      "status": 200,
-      "cards": 11,
-      "bytes": 145645
-    },
-    {
-      "s": 973,
-      "loc": "Germany",
-      "g": 0,
-      "windowH": 8.3,
-      "status": 429,
-      "blocked": true,
-      "title": "",
-      "bytes": 24633
-    },
-    {
-      "s": 1273,
-      "loc": "Germany",
-      "g": 0,
-      "windowH": 8.3,
+      "windowH": 13.0,
       "status": 429,
       "blocked": true,
       "title": "",
@@ -23112,21 +23209,6 @@
     }
   ],
   "liHistory": [
-    {
-      "at": "2026-11-08T01:45:41Z",
-      "variant": "chrome",
-      "searches": 33,
-      "done": 19,
-      "requests": 22,
-      "blocked": 3,
-      "stoppedEarly": true,
-      "rows": 60,
-      "capped": 0,
-      "stalestHours": 7.7,
-      "firstBlockRequest": 10,
-      "firstBlockSecs": 652,
-      "minutes": 38.1
-    },
     {
       "at": "2026-11-08T08:03:55Z",
       "variant": "chrome",
@@ -24911,6 +24993,21 @@
       "firstBlockRequest": 1,
       "firstBlockSecs": 0,
       "minutes": 26.2
+    },
+    {
+      "at": "2026-12-17T19:06:28Z",
+      "variant": "chrome",
+      "searches": 10,
+      "done": 2,
+      "requests": 5,
+      "blocked": 3,
+      "stoppedEarly": true,
+      "rows": 30,
+      "capped": 0,
+      "stalestHours": 12.2,
+      "firstBlockRequest": 1,
+      "firstBlockSecs": 0,
+      "minutes": 17.5
     }
   ]
 }
