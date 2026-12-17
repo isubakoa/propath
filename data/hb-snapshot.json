@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T19:39:19Z",
+  "generatedAt": "2026-12-17T23:18:57Z",
   "companies": {
     "adyen": {
       "roles": [
@@ -74,7 +74,7 @@
           "title": "UX Tooling Operations Specialist",
           "location": "Alphen aan den Rijn, Netherlands",
           "url": "https://wk.wd3.myworkdayjobs.com/External/job/NLD---Alphen-Aan-Den-Rijn/UX-Tooling-Operations-Specialist_R0061369-2",
-          "postedDate": "2026-12-12",
+          "postedDate": "2026-12-13",
           "source": "welcometonl",
           "sources": [
             "welcometonl",
@@ -88,7 +88,7 @@
           "title": "Lead CX/UX Designer",
           "location": "Hoevelaken, Netherlands",
           "url": "https://uxwork.nl/en/job/leadcxuxdesigner-wolterskluwer_3632/",
-          "postedDate": "2026-07-24",
+          "postedDate": "2026-07-25",
           "source": "uxwork",
           "sources": [
             "uxwork"
@@ -166,7 +166,7 @@
           "title": "Usability Designer",
           "location": "Eindhoven, Netherlands",
           "url": "https://www.adzuna.nl/details/5999978088",
-          "postedDate": "2026-12-13",
+          "postedDate": "2026-12-18",
           "source": "brainport",
           "sources": [
             "brainport",
@@ -179,7 +179,7 @@
           "title": "Senior Usability Designer \u2013 Innovation Projects",
           "location": "Eindhoven, Netherlands",
           "url": "https://uxwork.nl/en/job/seniorusabilitydesignerinnovatieprojecten-philips_4482/",
-          "postedDate": "2026-12-17",
+          "postedDate": "2026-12-18",
           "source": "uxwork",
           "sources": [
             "uxwork"
@@ -191,7 +191,7 @@
           "title": "Senior Usability Designer",
           "location": "Eindhoven, Netherlands",
           "url": "https://uxwork.nl/en/job/seniorusabilitydesigner-philips_4481/",
-          "postedDate": "2026-12-17",
+          "postedDate": "2026-12-18",
           "source": "uxwork",
           "sources": [
             "uxwork"
@@ -418,7 +418,7 @@
         {
           "title": "Web designer",
           "location": "Sylvan Lake, Canada",
-          "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50782511;jsessionid=23B77EE3234DCE4104157EBDB5D2D07C.jobsearch74",
+          "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50782511;jsessionid=29727C6C6B6A588ABD97B47D48DEAFDA.jobsearch76",
           "postedDate": "2026-11-22",
           "source": "jobbank",
           "sources": [
@@ -467,7 +467,7 @@
           "title": "Lead - Partner Hub UX",
           "location": "Amsterdam, Netherlands",
           "url": "https://uxwork.nl/en/job/leaduxpartnerhub-bookingcom_4436/",
-          "postedDate": "2026-12-12",
+          "postedDate": "2026-12-13",
           "source": "uxwork",
           "sources": [
             "uxwork"
@@ -479,7 +479,7 @@
           "title": "Lead UX Writer",
           "location": "Amsterdam, Netherlands",
           "url": "https://uxwork.nl/en/job/leaduxwriter-bookingcom_4343/",
-          "postedDate": "2026-12-02",
+          "postedDate": "2026-12-03",
           "source": "uxwork",
           "sources": [
             "uxwork"
@@ -495,7 +495,7 @@
           "title": "Product Designer, E-Signatures",
           "location": "Haarlem, Netherlands",
           "url": "https://uxwork.nl/en/job/productdesignere-signatures-entrust_4281/",
-          "postedDate": "2026-11-25",
+          "postedDate": "2026-11-26",
           "source": "uxwork",
           "sources": [
             "uxwork"
@@ -511,7 +511,7 @@
           "title": "Senior UX Designer, Consumer",
           "location": "Amsterdam, Netherlands",
           "url": "https://uxwork.nl/en/job/senioruxdesignerconsumer-riverty_4277/",
-          "postedDate": "2026-11-24",
+          "postedDate": "2026-11-25",
           "source": "uxwork",
           "sources": [
             "uxwork"
@@ -527,7 +527,7 @@
           "title": "Associate Design Director, Product",
           "location": "Amsterdam, Netherlands",
           "url": "https://uxwork.nl/en/job/associatedesigndirectorproduct-akqa_4072/",
-          "postedDate": "2026-10-23",
+          "postedDate": "2026-10-24",
           "source": "uxwork",
           "sources": [
             "uxwork"
@@ -543,7 +543,7 @@
           "title": "Senior Product Designer",
           "location": "Amsterdam, Netherlands",
           "url": "https://uxwork.nl/en/job/seniorproductdesigner-moss_3597/",
-          "postedDate": "2026-07-18",
+          "postedDate": "2026-07-19",
           "source": "uxwork",
           "sources": [
             "uxwork"
@@ -857,11 +857,53 @@
         "market": "Canada",
         "title": "product designer",
         "location": "Toronto, Canada",
-        "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50941847;jsessionid=06F19BB3B5EE17D08FB4358ABE71A043.jobsearch74",
+        "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50941847;jsessionid=FF436C52828B73F57F002E1A40B5D0E3.jobsearch76",
         "postedDate": "2026-12-17",
         "source": "jobbank",
         "sources": [
           "jobbank"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-12-17"
+      },
+      {
+        "employer": "Codekeeper",
+        "market": "Netherlands",
+        "title": "Product Designer (Figma)",
+        "location": "Den Haag, Netherlands",
+        "url": "https://uxwork.nl/en/job/productdesignerfigma-codekeeper_4474/",
+        "postedDate": "2026-12-17",
+        "source": "uxwork",
+        "sources": [
+          "uxwork"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-12-17"
+      },
+      {
+        "employer": "adidas",
+        "market": "Netherlands",
+        "title": "UX Researcher",
+        "location": "Amsterdam, Netherlands",
+        "url": "https://uxwork.nl/en/job/uxresearcher-adidas_4473/",
+        "postedDate": "2026-12-17",
+        "source": "uxwork",
+        "sources": [
+          "uxwork"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-12-17"
+      },
+      {
+        "employer": "Catalyzed",
+        "market": "Netherlands",
+        "title": "UX Designer",
+        "location": "Rotterdam, Netherlands",
+        "url": "https://uxwork.nl/en/job/uxdesigner-catalyzed_4472/",
+        "postedDate": "2026-12-17",
+        "source": "uxwork",
+        "sources": [
+          "uxwork"
         ],
         "sponsorshipSignal": [],
         "lastSeenAt": "2026-12-17"
@@ -937,48 +979,6 @@
         "lastSeenAt": "2026-12-17"
       },
       {
-        "employer": "Codekeeper",
-        "market": "Netherlands",
-        "title": "Product Designer (Figma)",
-        "location": "Den Haag, Netherlands",
-        "url": "https://uxwork.nl/en/job/productdesignerfigma-codekeeper_4474/",
-        "postedDate": "2026-12-16",
-        "source": "uxwork",
-        "sources": [
-          "uxwork"
-        ],
-        "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-17"
-      },
-      {
-        "employer": "adidas",
-        "market": "Netherlands",
-        "title": "UX Researcher",
-        "location": "Amsterdam, Netherlands",
-        "url": "https://uxwork.nl/en/job/uxresearcher-adidas_4473/",
-        "postedDate": "2026-12-16",
-        "source": "uxwork",
-        "sources": [
-          "uxwork"
-        ],
-        "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-17"
-      },
-      {
-        "employer": "Catalyzed",
-        "market": "Netherlands",
-        "title": "UX Designer",
-        "location": "Rotterdam, Netherlands",
-        "url": "https://uxwork.nl/en/job/uxdesigner-catalyzed_4472/",
-        "postedDate": "2026-12-16",
-        "source": "uxwork",
-        "sources": [
-          "uxwork"
-        ],
-        "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-17"
-      },
-      {
         "employer": "Technical Sciences - Center for the Theory of Inte",
         "market": "Denmark",
         "title": "3-year part-time position as Special consultant in an Interdisciplinary Research Center on Computational Thinking and Design at Computer Science, Aarhus University",
@@ -1030,6 +1030,20 @@
         "source": "talentberlin",
         "sources": [
           "talentberlin"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-12-17"
+      },
+      {
+        "employer": "Eltek Norway AS",
+        "market": "Norway",
+        "title": "Strong understanding of product design, manufacturing processes and NPI within electromechanical products ?",
+        "location": "Drammen, Norway",
+        "url": "https://arbeidsplassen.nav.no/stillinger/stilling/b609f0b8-431a-4532-ab3d-d0d3c52e0671",
+        "postedDate": "2026-12-15",
+        "source": "nav",
+        "sources": [
+          "nav"
         ],
         "sponsorshipSignal": [],
         "lastSeenAt": "2026-12-17"
@@ -1178,6 +1192,48 @@
         "lastSeenAt": "2026-12-17"
       },
       {
+        "employer": "Ovivio",
+        "market": "Netherlands",
+        "title": "Senior Product Designer",
+        "location": "Almere, Netherlands",
+        "url": "https://uxwork.nl/en/job/seniorproductdesigner-ovivio_4406/",
+        "postedDate": "2026-12-11",
+        "source": "uxwork",
+        "sources": [
+          "uxwork"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-12-17"
+      },
+      {
+        "employer": "Brivo",
+        "market": "Netherlands",
+        "title": "Senior Product Designer",
+        "location": "Amsterdam, Netherlands",
+        "url": "https://uxwork.nl/en/job/seniorproductdesigner-brivo_4400/",
+        "postedDate": "2026-12-11",
+        "source": "uxwork",
+        "sources": [
+          "uxwork"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-12-17"
+      },
+      {
+        "employer": "Loop Earplugs",
+        "market": "Netherlands",
+        "title": "Lead Digital UX Designer",
+        "location": "Amsterdam, Netherlands",
+        "url": "https://uxwork.nl/en/job/leaddigitaluxdesigner-loopearplugs_4399/",
+        "postedDate": "2026-12-11",
+        "source": "uxwork",
+        "sources": [
+          "uxwork"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-12-17"
+      },
+      {
         "employer": "Barbican Architectural Products Ltd.",
         "market": "Canada",
         "title": "product designer",
@@ -1229,48 +1285,6 @@
         "source": "welcometonl",
         "sources": [
           "welcometonl"
-        ],
-        "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-17"
-      },
-      {
-        "employer": "Ovivio",
-        "market": "Netherlands",
-        "title": "Senior Product Designer",
-        "location": "Almere, Netherlands",
-        "url": "https://uxwork.nl/en/job/seniorproductdesigner-ovivio_4406/",
-        "postedDate": "2026-12-10",
-        "source": "uxwork",
-        "sources": [
-          "uxwork"
-        ],
-        "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-17"
-      },
-      {
-        "employer": "Brivo",
-        "market": "Netherlands",
-        "title": "Senior Product Designer",
-        "location": "Amsterdam, Netherlands",
-        "url": "https://uxwork.nl/en/job/seniorproductdesigner-brivo_4400/",
-        "postedDate": "2026-12-10",
-        "source": "uxwork",
-        "sources": [
-          "uxwork"
-        ],
-        "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-17"
-      },
-      {
-        "employer": "Loop Earplugs",
-        "market": "Netherlands",
-        "title": "Lead Digital UX Designer",
-        "location": "Amsterdam, Netherlands",
-        "url": "https://uxwork.nl/en/job/leaddigitaluxdesigner-loopearplugs_4399/",
-        "postedDate": "2026-12-10",
-        "source": "uxwork",
-        "sources": [
-          "uxwork"
         ],
         "sponsorshipSignal": [],
         "lastSeenAt": "2026-12-17"
@@ -1374,6 +1388,20 @@
         "lastSeenAt": "2026-12-17"
       },
       {
+        "employer": "Elsevier",
+        "market": "Netherlands",
+        "title": "UX Researcher I",
+        "location": "Amsterdam, Netherlands",
+        "url": "https://uxwork.nl/en/job/uxresearcheri-elsevier_4377/",
+        "postedDate": "2026-12-06",
+        "source": "uxwork",
+        "sources": [
+          "uxwork"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-12-17"
+      },
+      {
         "employer": "Trackman A/S",
         "market": "Denmark",
         "title": "Product Designer - Broadcast",
@@ -1402,11 +1430,25 @@
         "lastSeenAt": "2026-12-17"
       },
       {
-        "employer": "Elsevier",
+        "employer": "Simvia",
         "market": "Netherlands",
-        "title": "UX Researcher I",
+        "title": "AI-native Senior Product Designer",
         "location": "Amsterdam, Netherlands",
-        "url": "https://uxwork.nl/en/job/uxresearcheri-elsevier_4377/",
+        "url": "https://uxwork.nl/en/job/ai-nativeseniorproductdesigner-simvia_4373/",
+        "postedDate": "2026-12-05",
+        "source": "uxwork",
+        "sources": [
+          "uxwork"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-12-17"
+      },
+      {
+        "employer": "All Your BI",
+        "market": "Netherlands",
+        "title": "Senior UX/UI Designer",
+        "location": "Rotterdam, Netherlands",
+        "url": "https://uxwork.nl/en/job/senioruxuidesigner-allyourbi_4369/",
         "postedDate": "2026-12-05",
         "source": "uxwork",
         "sources": [
@@ -1444,20 +1486,6 @@
         "lastSeenAt": "2026-12-17"
       },
       {
-        "employer": "Simvia",
-        "market": "Netherlands",
-        "title": "AI-native Senior Product Designer",
-        "location": "Amsterdam, Netherlands",
-        "url": "https://uxwork.nl/en/job/ai-nativeseniorproductdesigner-simvia_4373/",
-        "postedDate": "2026-12-04",
-        "source": "uxwork",
-        "sources": [
-          "uxwork"
-        ],
-        "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-17"
-      },
-      {
         "employer": "TUI",
         "market": "Netherlands",
         "title": "Head of Research & Service Design",
@@ -1472,11 +1500,25 @@
         "lastSeenAt": "2026-12-17"
       },
       {
-        "employer": "All Your BI",
+        "employer": "Tebi",
         "market": "Netherlands",
-        "title": "Senior UX/UI Designer",
-        "location": "Rotterdam, Netherlands",
-        "url": "https://uxwork.nl/en/job/senioruxuidesigner-allyourbi_4369/",
+        "title": "Senior Product Designer - AI Team",
+        "location": "Amsterdam, Netherlands",
+        "url": "https://uxwork.nl/en/job/seniorproductdesigner-aiteam-tebi_4362/",
+        "postedDate": "2026-12-04",
+        "source": "uxwork",
+        "sources": [
+          "uxwork"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-12-17"
+      },
+      {
+        "employer": "Tebi",
+        "market": "Netherlands",
+        "title": "Senior Product Designer - Guest Experience",
+        "location": "Amsterdam, Netherlands",
+        "url": "https://uxwork.nl/en/job/seniorproductdesigner-guestexperience-tebi_4361/",
         "postedDate": "2026-12-04",
         "source": "uxwork",
         "sources": [
@@ -1505,7 +1547,7 @@
         "market": "Canada",
         "title": "product designer",
         "location": "Saanichton, Canada",
-        "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50855613;jsessionid=06F19BB3B5EE17D08FB4358ABE71A043.jobsearch74",
+        "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50855613;jsessionid=FF436C52828B73F57F002E1A40B5D0E3.jobsearch76",
         "postedDate": "2026-12-03",
         "source": "jobbank",
         "sources": [
@@ -1515,44 +1557,14 @@
         "lastSeenAt": "2026-12-17"
       },
       {
-        "employer": "Tebi",
+        "employer": "Experlogix",
         "market": "Netherlands",
-        "title": "Senior Product Designer - AI Team",
-        "location": "Amsterdam, Netherlands",
-        "url": "https://uxwork.nl/en/job/seniorproductdesigner-aiteam-tebi_4362/",
+        "title": "UX Designer",
+        "location": "Veenendaal, Netherlands",
+        "url": "https://uxwork.nl/en/job/uxdesigner-experlogix_4339/",
         "postedDate": "2026-12-03",
         "source": "uxwork",
         "sources": [
-          "uxwork"
-        ],
-        "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-17"
-      },
-      {
-        "employer": "Tebi",
-        "market": "Netherlands",
-        "title": "Senior Product Designer - Guest Experience",
-        "location": "Amsterdam, Netherlands",
-        "url": "https://uxwork.nl/en/job/seniorproductdesigner-guestexperience-tebi_4361/",
-        "postedDate": "2026-12-03",
-        "source": "uxwork",
-        "sources": [
-          "uxwork"
-        ],
-        "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-17"
-      },
-      {
-        "employer": "Nearfield Instruments",
-        "market": "Netherlands",
-        "title": "Senior UX/UI Designer",
-        "location": "Rotterdam, Netherlands",
-        "url": "https://careers.nearfieldinstruments.com/o/senior-uxui-designer",
-        "postedDate": "2026-12-03",
-        "source": "welcometonl",
-        "sources": [
-          "welcometonl",
-          "southholland",
           "uxwork"
         ],
         "sponsorshipSignal": [],
@@ -1573,14 +1585,16 @@
         "lastSeenAt": "2026-12-10"
       },
       {
-        "employer": "Experlogix",
+        "employer": "Nearfield Instruments",
         "market": "Netherlands",
-        "title": "UX Designer",
-        "location": "Veenendaal, Netherlands",
-        "url": "https://uxwork.nl/en/job/uxdesigner-experlogix_4339/",
+        "title": "Senior UX/UI Designer",
+        "location": "Rotterdam, Netherlands",
+        "url": "https://careers.nearfieldinstruments.com/o/senior-uxui-designer",
         "postedDate": "2026-12-02",
-        "source": "uxwork",
+        "source": "welcometonl",
         "sources": [
+          "welcometonl",
+          "southholland",
           "uxwork"
         ],
         "sponsorshipSignal": [],
@@ -1643,11 +1657,25 @@
         "lastSeenAt": "2026-12-17"
       },
       {
+        "employer": "Gigs",
+        "market": "Netherlands",
+        "title": "Senior/Staff Product Designer",
+        "location": "Amsterdam, Netherlands",
+        "url": "https://uxwork.nl/en/job/seniorstaffproductdesigner-gigs_4320/",
+        "postedDate": "2026-11-29",
+        "source": "uxwork",
+        "sources": [
+          "uxwork"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-12-17"
+      },
+      {
         "employer": "Bridgit",
         "market": "Canada",
         "title": "product designer",
         "location": "Onward Willow, Canada",
-        "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50915175;jsessionid=23B77EE3234DCE4104157EBDB5D2D07C.jobsearch74",
+        "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50915175;jsessionid=29727C6C6B6A588ABD97B47D48DEAFDA.jobsearch76",
         "postedDate": "2026-11-28",
         "source": "jobbank",
         "sources": [
@@ -1657,11 +1685,25 @@
         "lastSeenAt": "2026-12-17"
       },
       {
-        "employer": "Gigs",
+        "employer": "Designit",
         "market": "Netherlands",
-        "title": "Senior/Staff Product Designer",
+        "title": "Product Designer",
         "location": "Amsterdam, Netherlands",
-        "url": "https://uxwork.nl/en/job/seniorstaffproductdesigner-gigs_4320/",
+        "url": "https://uxwork.nl/en/job/productdesigner-designit_4314/",
+        "postedDate": "2026-11-28",
+        "source": "uxwork",
+        "sources": [
+          "uxwork"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-12-17"
+      },
+      {
+        "employer": "Designit",
+        "market": "Netherlands",
+        "title": "Senior Product Designer",
+        "location": "Amsterdam, Netherlands",
+        "url": "https://uxwork.nl/en/job/seniorproductdesigner-designit_4313/",
         "postedDate": "2026-11-28",
         "source": "uxwork",
         "sources": [
@@ -1727,34 +1769,6 @@
         "lastSeenAt": "2026-12-17"
       },
       {
-        "employer": "Designit",
-        "market": "Netherlands",
-        "title": "Product Designer",
-        "location": "Amsterdam, Netherlands",
-        "url": "https://uxwork.nl/en/job/productdesigner-designit_4314/",
-        "postedDate": "2026-11-27",
-        "source": "uxwork",
-        "sources": [
-          "uxwork"
-        ],
-        "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-17"
-      },
-      {
-        "employer": "Designit",
-        "market": "Netherlands",
-        "title": "Senior Product Designer",
-        "location": "Amsterdam, Netherlands",
-        "url": "https://uxwork.nl/en/job/seniorproductdesigner-designit_4313/",
-        "postedDate": "2026-11-27",
-        "source": "uxwork",
-        "sources": [
-          "uxwork"
-        ],
-        "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-17"
-      },
-      {
         "employer": "Actief Interim Hoogstraten",
         "market": "Belgium",
         "title": "Senior product designer",
@@ -1811,6 +1825,20 @@
         "lastSeenAt": "2026-12-17"
       },
       {
+        "employer": "Shareforce",
+        "market": "Netherlands",
+        "title": "Senior UX/UI Designer",
+        "location": "Rotterdam, Netherlands",
+        "url": "https://uxwork.nl/en/job/senioruxuidesigner-shareforce_4267/",
+        "postedDate": "2026-11-25",
+        "source": "uxwork",
+        "sources": [
+          "uxwork"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-12-17"
+      },
+      {
         "employer": "Framna Sweden AB",
         "market": "Sweden",
         "title": "UX Designer",
@@ -1820,20 +1848,6 @@
         "source": "arbetsformedlingen",
         "sources": [
           "arbetsformedlingen"
-        ],
-        "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-17"
-      },
-      {
-        "employer": "Shareforce",
-        "market": "Netherlands",
-        "title": "Senior UX/UI Designer",
-        "location": "Rotterdam, Netherlands",
-        "url": "https://uxwork.nl/en/job/senioruxuidesigner-shareforce_4267/",
-        "postedDate": "2026-11-24",
-        "source": "uxwork",
-        "sources": [
-          "uxwork"
         ],
         "sponsorshipSignal": [],
         "lastSeenAt": "2026-12-17"
@@ -1858,7 +1872,7 @@
         "title": "Product Designer",
         "location": "Amsterdam, Netherlands",
         "url": "https://uxwork.nl/en/job/productdesigner-clickhouse_4257/",
-        "postedDate": "2026-11-21",
+        "postedDate": "2026-11-22",
         "source": "uxwork",
         "sources": [
           "uxwork"
@@ -1872,9 +1886,38 @@
         "title": "Product Designer",
         "location": "Amsterdam, Netherlands",
         "url": "https://uxwork.nl/en/job/productdesigner-skycellag_4254/",
+        "postedDate": "2026-11-22",
+        "source": "uxwork",
+        "sources": [
+          "uxwork"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-12-17"
+      },
+      {
+        "employer": "Realworks",
+        "market": "Netherlands",
+        "title": "UX/UI Designer",
+        "location": "Amsterdam, Netherlands",
+        "url": "https://uxwork.nl/en/job/uxuidesigner-realworks_4249/",
         "postedDate": "2026-11-21",
         "source": "uxwork",
         "sources": [
+          "uxwork"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-12-17"
+      },
+      {
+        "employer": "Picnic",
+        "market": "Netherlands",
+        "title": "Early career Product Designer - Mobile App",
+        "location": "Amsterdam, Netherlands",
+        "url": "https://jobs.picnic.app/en/vacancies/JH3JLP3F/consumer/early-career-product-designer-mobile-app/amsterdam/north-holland/netherlands",
+        "postedDate": "2026-11-21",
+        "source": "welcometonl",
+        "sources": [
+          "welcometonl",
           "uxwork"
         ],
         "sponsorshipSignal": [],
@@ -1890,20 +1933,6 @@
         "source": "talentberlin",
         "sources": [
           "talentberlin"
-        ],
-        "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-17"
-      },
-      {
-        "employer": "Realworks",
-        "market": "Netherlands",
-        "title": "UX/UI Designer",
-        "location": "Amsterdam, Netherlands",
-        "url": "https://uxwork.nl/en/job/uxuidesigner-realworks_4249/",
-        "postedDate": "2026-11-20",
-        "source": "uxwork",
-        "sources": [
-          "uxwork"
         ],
         "sponsorshipSignal": [],
         "lastSeenAt": "2026-12-17"
@@ -1939,6 +1968,20 @@
         "lastSeenAt": "2026-12-17"
       },
       {
+        "employer": "Piano",
+        "market": "Netherlands",
+        "title": "Head of Product Design",
+        "location": "Amsterdam, Netherlands",
+        "url": "https://uxwork.nl/en/job/headofproductdesign-piano_4209/",
+        "postedDate": "2026-11-18",
+        "source": "uxwork",
+        "sources": [
+          "uxwork"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-12-17"
+      },
+      {
         "employer": "IT-Planet",
         "market": "Belgium",
         "title": "UX Designer - Brussel",
@@ -1953,26 +1996,12 @@
         "lastSeenAt": "2026-12-17"
       },
       {
-        "employer": "Piano",
-        "market": "Netherlands",
-        "title": "Head of Product Design",
-        "location": "Amsterdam, Netherlands",
-        "url": "https://uxwork.nl/en/job/headofproductdesign-piano_4209/",
-        "postedDate": "2026-11-17",
-        "source": "uxwork",
-        "sources": [
-          "uxwork"
-        ],
-        "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-17"
-      },
-      {
         "employer": "SendCloud",
         "market": "Netherlands",
         "title": "Senior Product Designer",
         "location": "Eindhoven, Netherlands",
         "url": "https://jobs.sendcloud.com/jobs/8743153-senior-product-designer",
-        "postedDate": "2026-11-14",
+        "postedDate": "2026-11-15",
         "source": "welcometonl",
         "sources": [
           "welcometonl",
@@ -2073,7 +2102,21 @@
         "title": "UX Designer",
         "location": "Groenlo, Netherlands",
         "url": "https://uxwork.nl/en/job/uxdesigner-nedap_4120/",
-        "postedDate": "2026-11-03",
+        "postedDate": "2026-11-04",
+        "source": "uxwork",
+        "sources": [
+          "uxwork"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-12-17"
+      },
+      {
+        "employer": "Polarsteps",
+        "market": "Netherlands",
+        "title": "Senior Product Designer",
+        "location": "Amsterdam, Netherlands",
+        "url": "https://uxwork.nl/en/job/seniorproductdesigner-polarsteps_4104/",
+        "postedDate": "2026-10-31",
         "source": "uxwork",
         "sources": [
           "uxwork"
@@ -2124,26 +2167,12 @@
         "lastSeenAt": "2026-12-17"
       },
       {
-        "employer": "Polarsteps",
-        "market": "Netherlands",
-        "title": "Senior Product Designer",
-        "location": "Amsterdam, Netherlands",
-        "url": "https://uxwork.nl/en/job/seniorproductdesigner-polarsteps_4104/",
-        "postedDate": "2026-10-30",
-        "source": "uxwork",
-        "sources": [
-          "uxwork"
-        ],
-        "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-17"
-      },
-      {
         "employer": "Mendix",
         "market": "Netherlands",
         "title": "Product Designer- Cloud",
         "location": "Rotterdam, Netherlands",
         "url": "https://jobs.lever.co/mendix/340350b1-8ccb-424f-93da-d4ec273c8893",
-        "postedDate": "2026-10-23",
+        "postedDate": "2026-10-24",
         "source": "welcometonl",
         "sources": [
           "welcometonl",
@@ -2159,7 +2188,7 @@
         "title": "Associate Design Director",
         "location": "Hilversum, Netherlands",
         "url": "https://uxwork.nl/en/job/associatedesigndirector-monks_4075/",
-        "postedDate": "2026-10-23",
+        "postedDate": "2026-10-24",
         "source": "uxwork",
         "sources": [
           "uxwork"
@@ -2173,7 +2202,7 @@
         "title": "Senior Product Designer",
         "location": "Enschede, Netherlands",
         "url": "https://uxwork.nl/en/job/seniorproductdesigner-bookingexperts_4071/",
-        "postedDate": "2026-10-23",
+        "postedDate": "2026-10-24",
         "source": "uxwork",
         "sources": [
           "uxwork"
@@ -2187,24 +2216,9 @@
         "title": "Product Designer - Internal Products",
         "location": "Amsterdam, Netherlands",
         "url": "https://uxwork.nl/en/job/productdesigner-internalproducts-picnic_4059/",
-        "postedDate": "2026-10-21",
+        "postedDate": "2026-10-22",
         "source": "uxwork",
         "sources": [
-          "uxwork"
-        ],
-        "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-17"
-      },
-      {
-        "employer": "Picnic",
-        "market": "Netherlands",
-        "title": "Early career Product Designer - Mobile App",
-        "location": "Amsterdam, Netherlands",
-        "url": "https://jobs.picnic.app/en/vacancies/JH3JLP3F/consumer/early-career-product-designer-mobile-app/amsterdam/north-holland/netherlands",
-        "postedDate": "2026-10-16",
-        "source": "welcometonl",
-        "sources": [
-          "welcometonl",
           "uxwork"
         ],
         "sponsorshipSignal": [],
@@ -2239,6 +2253,20 @@
         "lastSeenAt": "2026-12-17"
       },
       {
+        "employer": "Hunkem\u00f6ller",
+        "market": "Netherlands",
+        "title": "Senior Digital Product Designer",
+        "location": "Hilversum, Netherlands",
+        "url": "https://uxwork.nl/en/job/seniordigitalproductdesigner-hunkemller_4004/",
+        "postedDate": "2026-10-09",
+        "source": "uxwork",
+        "sources": [
+          "uxwork"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-12-17"
+      },
+      {
         "employer": "Picnic",
         "market": "Netherlands",
         "title": "Early career Product Designer - Internal Products",
@@ -2248,20 +2276,6 @@
         "source": "welcometonl",
         "sources": [
           "welcometonl"
-        ],
-        "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-17"
-      },
-      {
-        "employer": "Hunkem\u00f6ller",
-        "market": "Netherlands",
-        "title": "Senior Digital Product Designer",
-        "location": "Hilversum, Netherlands",
-        "url": "https://uxwork.nl/en/job/seniordigitalproductdesigner-hunkemller_4004/",
-        "postedDate": "2026-10-08",
-        "source": "uxwork",
-        "sources": [
-          "uxwork"
         ],
         "sponsorshipSignal": [],
         "lastSeenAt": "2026-12-17"
@@ -2286,7 +2300,7 @@
         "title": "UX Designer",
         "location": "Weesp, Netherlands",
         "url": "https://uxwork.nl/en/job/uxdesigner-gridgames_3966/",
-        "postedDate": "2026-10-05",
+        "postedDate": "2026-10-06",
         "source": "uxwork",
         "sources": [
           "uxwork"
@@ -2341,7 +2355,7 @@
         "market": "Canada",
         "title": "product designer",
         "location": "Wingham, Canada",
-        "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50307941;jsessionid=23B77EE3234DCE4104157EBDB5D2D07C.jobsearch74",
+        "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50307941;jsessionid=29727C6C6B6A588ABD97B47D48DEAFDA.jobsearch76",
         "postedDate": "2026-09-17",
         "source": "jobbank",
         "sources": [
@@ -2384,7 +2398,7 @@
         "title": "Product Designer - Mobile App",
         "location": "Amsterdam, Netherlands",
         "url": "https://uxwork.nl/en/job/productdesigner-mobileapp-picnic_3813/",
-        "postedDate": "2026-08-31",
+        "postedDate": "2026-09-01",
         "source": "uxwork",
         "sources": [
           "uxwork"
@@ -2412,7 +2426,7 @@
         "title": "UX/UI Designer",
         "location": "Amsterdam, Netherlands",
         "url": "https://uxwork.nl/en/job/uxuidesigner-sequel_3648/",
-        "postedDate": "2026-07-28",
+        "postedDate": "2026-07-29",
         "source": "uxwork",
         "sources": [
           "uxwork"
@@ -2440,7 +2454,7 @@
         "title": "Product Designer",
         "location": "Amsterdam, Netherlands",
         "url": "https://uxwork.nl/en/job/productdesigner-eli5_3641/",
-        "postedDate": "2026-07-26",
+        "postedDate": "2026-07-27",
         "source": "uxwork",
         "sources": [
           "uxwork"
@@ -2510,7 +2524,7 @@
         "title": "Product Designer Web",
         "location": "Amsterdam, Netherlands",
         "url": "https://uxwork.nl/en/job/productdesignerweb-picnic_3159/",
-        "postedDate": "2026-04-23",
+        "postedDate": "2026-04-24",
         "source": "uxwork",
         "sources": [
           "uxwork"
@@ -2524,7 +2538,7 @@
         "title": "UX Researcher",
         "location": "Hengelo, Netherlands",
         "url": "https://uxwork.nl/en/job/uxresearcher-xablu_213/",
-        "postedDate": "2025-02-18",
+        "postedDate": "2025-02-19",
         "source": "uxwork",
         "sources": [
           "uxwork"
@@ -2538,7 +2552,7 @@
         "title": "UX Designer",
         "location": "Amsterdam, Netherlands",
         "url": "https://uxwork.nl/en/job/uxdesigner-canonical_168/",
-        "postedDate": "2025-02-11",
+        "postedDate": "2025-02-12",
         "source": "uxwork",
         "sources": [
           "uxwork"
@@ -2838,20 +2852,6 @@
         "lastSeenAt": "2026-12-17"
       },
       {
-        "employer": "Eltek Norway AS",
-        "market": "Norway",
-        "title": "Strong understanding of product design, manufacturing processes and NPI within electromechanical products ?",
-        "location": "Drammen, Norway",
-        "url": "https://arbeidsplassen.nav.no/stillinger/stilling/b609f0b8-431a-4532-ab3d-d0d3c52e0671",
-        "postedDate": null,
-        "source": "nav",
-        "sources": [
-          "nav"
-        ],
-        "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-17"
-      },
-      {
         "employer": "Cardiff Metropolitan University",
         "market": "United Kingdom",
         "title": "Designer / Design Researcher",
@@ -2908,11 +2908,25 @@
         "lastSeenAt": "2026-12-17"
       },
       {
+        "employer": "Arc",
+        "market": "Netherlands",
+        "title": "CMF & Product Experience Designer",
+        "location": "Groningen, Netherlands",
+        "url": "https://vacancies.recruitee.com/o/cmf-product-experience-designer",
+        "postedDate": null,
+        "source": "makeitinthenorth",
+        "sources": [
+          "makeitinthenorth"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-12-17"
+      },
+      {
         "employer": "Bupa",
         "market": "United Kingdom",
         "title": "Lead Product Designer",
-        "location": "Staines-upon-Thames, England, United Kingdom",
-        "url": "https://www.jobs.service.gov.uk/jobs/6b12d501e312fcc9e0049e5f",
+        "location": "Salford, England, United Kingdom",
+        "url": "https://www.jobs.service.gov.uk/jobs/6b12d4fbe312fcc9e0049e5b",
         "postedDate": null,
         "source": "findajob",
         "sources": [
@@ -3073,19 +3087,19 @@
         "name": "Make it in the North",
         "country": "Netherlands",
         "url": "https://www.makeitinthenorth.nl/jobs/",
-        "rows": 0,
-        "pages": 0,
+        "rows": 129,
+        "pages": 12,
         "total": null,
-        "error": "page 1: HTTP 403"
+        "error": null
       },
       {
         "id": "twente",
         "name": "Twente Jobportal",
         "country": "Netherlands",
         "url": "https://twente.com/en/job-portal/",
-        "rows": 3733,
+        "rows": 3693,
         "pages": 39,
-        "total": 3733,
+        "total": 3693,
         "error": null
       },
       {
@@ -3093,17 +3107,17 @@
         "name": "UX Work",
         "country": "Netherlands",
         "url": "https://uxwork.nl/en/jobs/",
-        "rows": 0,
-        "pages": 0,
+        "rows": 75,
+        "pages": 14,
         "total": null,
-        "error": "page 1: Page.evaluate: Execution context was destroyed, most likely because of a navigation"
+        "error": null
       },
       {
         "id": "talentberlin",
         "name": "Talent Berlin",
         "country": "Germany",
         "url": "https://talent.berlin/jobs",
-        "rows": 35,
+        "rows": 33,
         "pages": 8,
         "total": null,
         "error": null
@@ -3123,10 +3137,10 @@
         "name": "VDAB",
         "country": "Belgium",
         "url": "https://www.vdab.be/vindeenjob/jobs/jobs-in-belgium",
-        "rows": 96,
-        "pages": 7,
+        "rows": 179,
+        "pages": 14,
         "total": null,
-        "error": "'product manager' page 3: Page.expect_response: Timeout 30000ms exceeded while waiting for event \"response\""
+        "error": null
       },
       {
         "id": "workinluxembourg",
@@ -3153,9 +3167,9 @@
         "name": "Workindenmark",
         "country": "Denmark",
         "url": "https://workindenmark.jobnet.dk/find-job",
-        "rows": 1761,
+        "rows": 1729,
         "pages": 18,
-        "total": 1761,
+        "total": 1730,
         "error": null
       },
       {
@@ -3163,7 +3177,7 @@
         "name": "Arbetsf\u00f6rmedlingen",
         "country": "Sweden",
         "url": "https://arbetsformedlingen.se/platsbanken",
-        "rows": 375,
+        "rows": 376,
         "pages": 10,
         "total": null,
         "error": null
@@ -3173,10 +3187,10 @@
         "name": "Sk\u00e5ne STEM jobs",
         "country": "Sweden",
         "url": "https://skane.com/live-work/international-house/stem-jobportal/",
-        "rows": 0,
-        "pages": 0,
-        "total": null,
-        "error": "page 1: no job list on the page (changed or blocked)"
+        "rows": 216,
+        "pages": 23,
+        "total": 168,
+        "error": null
       },
       {
         "id": "gothenburg",
@@ -3193,7 +3207,7 @@
         "name": "NAV arbeidsplassen",
         "country": "Norway",
         "url": "https://arbeidsplassen.nav.no/stillinger?v=6&workLanguage=Engelsk",
-        "rows": 326,
+        "rows": 325,
         "pages": 21,
         "total": null,
         "error": null
@@ -3203,9 +3217,9 @@
         "name": "Hire Helsinki",
         "country": "Finland",
         "url": "https://www.myhelsinki.fi/hire-helsinki/",
-        "rows": 681,
+        "rows": 680,
         "pages": 14,
-        "total": 681,
+        "total": 680,
         "error": null
       },
       {
@@ -3213,9 +3227,9 @@
         "name": "Work in Finland",
         "country": "Finland",
         "url": "https://www.workinfinland.com/en/jobs",
-        "rows": 1223,
+        "rows": 1222,
         "pages": 13,
-        "total": 1223,
+        "total": 1222,
         "error": null
       },
       {
@@ -3233,9 +3247,9 @@
         "name": "Work in Lithuania",
         "country": "Lithuania",
         "url": "https://jobs.workinlithuania.com/",
-        "rows": 254,
-        "pages": 22,
-        "total": 254,
+        "rows": 243,
+        "pages": 21,
+        "total": 243,
         "error": null
       },
       {
@@ -3243,7 +3257,7 @@
         "name": "Jobsplus",
         "country": "Malta",
         "url": "https://jobsplus.gov.mt/vacancy",
-        "rows": 18,
+        "rows": 17,
         "pages": 4,
         "total": null,
         "error": null
@@ -3253,29 +3267,29 @@
         "name": "Workforce Australia",
         "country": "Australia",
         "url": "https://www.workforceaustralia.gov.au/individuals/jobs/search",
-        "rows": 0,
-        "pages": 0,
+        "rows": 759,
+        "pages": 12,
         "total": null,
-        "error": "'ux designer' page 1: HTTP 403"
+        "error": null
       },
       {
         "id": "jobbank",
         "name": "Job Bank",
         "country": "Canada",
         "url": "https://www.jobbank.gc.ca/jobsearch/jobsearch",
-        "rows": 0,
-        "pages": 0,
+        "rows": 60,
+        "pages": 8,
         "total": null,
-        "error": "'product manager' page 1: HTTPSConnectionPool(host='www.jobbank.gc.ca', port=443): Max retries exceeded with url: /jobsearch/jobsearch?searchstring=product+manager&sort=M&page=1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.jobbank.gc.ca', port=443) at 0x7f826c3287d0>, 'Connection to www.jobbank.gc.ca timed out. (connect timeout=25)'))"
+        "error": null
       },
       {
         "id": "jobsireland",
         "name": "JobsIreland",
         "country": "Ireland",
         "url": "https://jobsireland.ie/search-jobs",
-        "rows": 4437,
+        "rows": 4447,
         "pages": 5,
-        "total": 4437,
+        "total": 4447,
         "error": null
       },
       {
@@ -3283,7 +3297,7 @@
         "name": "GOV.UK Find a job",
         "country": "United Kingdom",
         "url": "https://www.jobs.service.gov.uk/jobs",
-        "rows": 229,
+        "rows": 235,
         "pages": 14,
         "total": null,
         "error": null
@@ -3313,5 +3327,5 @@
       "Bulgaria"
     ]
   },
-  "checkedAt": "2026-12-17T19:25:44Z"
+  "checkedAt": "2026-12-17T23:03:42Z"
 }
