@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T02:03:02.083Z",
+  "generatedAt": "2026-12-17T08:23:51.157Z",
   "companies": {
     "adyen": {
       "ok": true,
@@ -313,7 +313,7 @@
     },
     "ericsson": {
       "ok": true,
-      "found": 19,
+      "found": 15,
       "roles": [
         {
           "title": "Radio Hardware Digital Design",
@@ -322,21 +322,15 @@
           "postedDate": null
         },
         {
-          "title": "Radio Unit Design Lead",
-          "url": "https://jobs.ericsson.com/careers/job/563121777152640?domain=ericsson.com",
+          "title": "Radio HW Design Power Amplifier",
+          "url": "https://jobs.ericsson.com/careers/job/563121777705308?domain=ericsson.com",
           "location": "Yokohama, Japan",
           "postedDate": null
         },
         {
-          "title": "New Grad-Board Power Design-BJ",
-          "url": "https://jobs.ericsson.com/careers/job/563121777172791?domain=ericsson.com",
-          "location": "Beijing, China",
-          "postedDate": null
-        },
-        {
-          "title": "Mobile Networks E2E Design and Optimization RAN Core Specialist",
-          "url": "https://jobs.ericsson.com/careers/job/563121777570604?domain=ericsson.com",
-          "location": "Madrid, Spain",
+          "title": "Manager of System Design Team 1",
+          "url": "https://jobs.ericsson.com/careers/job/563121777152655?domain=ericsson.com",
+          "location": "Yokohama, Japan",
           "postedDate": null
         },
         {
@@ -346,8 +340,8 @@
           "postedDate": null
         },
         {
-          "title": "Manager of System Design Team 1",
-          "url": "https://jobs.ericsson.com/careers/job/563121777152655?domain=ericsson.com",
+          "title": "Radio Unit Design Lead",
+          "url": "https://jobs.ericsson.com/careers/job/563121777152640?domain=ericsson.com",
           "location": "Yokohama, Japan",
           "postedDate": null
         }
@@ -370,9 +364,27 @@
           "postedDate": null
         },
         {
+          "title": "GTM Design Manager",
+          "url": "https://jobs.vodafone.com/careers/job/563018697959954?domain=vodafone.com",
+          "location": "Madrid, Spain",
+          "postedDate": null
+        },
+        {
           "title": "Secure by Design Manager Telecom Networks",
           "url": "https://jobs.vodafone.com/careers/job/563018698373038?domain=vodafone.com",
           "location": "Lisbon, Portugal",
+          "postedDate": null
+        },
+        {
+          "title": "Secure by Design Manager, Satellite Networks",
+          "url": "https://jobs.vodafone.com/careers/job/563018698377633?domain=vodafone.com",
+          "location": "Lisbon, Portugal",
+          "postedDate": null
+        },
+        {
+          "title": "VodafoneThree - Technical Design Authority",
+          "url": "https://jobs.vodafone.com/careers/job/563018698560523?domain=vodafone.com",
+          "location": "Farnborough, United Kingdom; Newbury, United Kingdom",
           "postedDate": null
         },
         {
@@ -383,32 +395,8 @@
         },
         {
           "title": "VodafoneThree - Organisation Design and Transformation Manager",
-          "url": "https://jobs.vodafone.com/careers/job/563018698507606?domain=vodafone.com",
-          "location": "London, United Kingdom",
-          "postedDate": null
-        },
-        {
-          "title": "VodafoneThree - Solution Design Authority (SD-WAN)",
-          "url": "https://jobs.vodafone.com/careers/job/563018698091320?domain=vodafone.com",
-          "location": "",
-          "postedDate": null
-        },
-        {
-          "title": "Secure by Design Solution Expert",
-          "url": "https://jobs.vodafone.com/careers/job/563018698421674?domain=vodafone.com",
-          "location": "Pune, India",
-          "postedDate": null
-        },
-        {
-          "title": "Secure by Design Ops (Network Security Risk Management)",
-          "url": "https://jobs.vodafone.com/careers/job/563018698419262?domain=vodafone.com",
-          "location": "Pune, India",
-          "postedDate": null
-        },
-        {
-          "title": "GTM Design Manager",
-          "url": "https://jobs.vodafone.com/careers/job/563018697959954?domain=vodafone.com",
-          "location": "Madrid, Spain",
+          "url": "https://jobs.vodafone.com/careers/job/563018698507620?domain=vodafone.com",
+          "location": "London, United Kingdom; Newbury, United Kingdom",
           "postedDate": null
         },
         {
@@ -423,6 +411,12 @@
       "ok": true,
       "found": 10,
       "roles": [
+        {
+          "title": "Product Design Manager, Reality Labs Trust",
+          "url": "https://www.metacareers.com/profile/job_details/1867832837892904",
+          "location": "Seattle, United States",
+          "postedDate": null
+        },
         {
           "title": "Product Designer, Design Tools",
           "url": "https://www.metacareers.com/profile/job_details/1518844336827534",
@@ -484,15 +478,15 @@
           "postedDate": null
         },
         {
-          "title": "Head of Design for Wealth",
-          "url": "https://citi.eightfold.ai/careers/job/859039537323?domain=citi.com",
-          "location": "New York, United States",
-          "postedDate": null
-        },
-        {
           "title": "Head of Design for US Credit Cards",
           "url": "https://citi.eightfold.ai/careers/job/859039537308?domain=citi.com",
           "location": "New York, United States; Irving, United States",
+          "postedDate": null
+        },
+        {
+          "title": "Head of Design for Wealth",
+          "url": "https://citi.eightfold.ai/careers/job/859039537323?domain=citi.com",
+          "location": "New York, United States",
           "postedDate": null
         },
         {
@@ -538,8 +532,9 @@
       "roles": []
     },
     "triodos-bank": {
-      "ok": false,
-      "error": "https://careers.triodos.com/search/?q=&locationsearch=&searchResultView=LIST: page.goto: net::ERR_NAME_NOT_RESOLVED at https://careers.triodos.com/search/?q=&locationsearch=&searchResultView=LIST\nCall log:\n  - navigating to \"https://careers.triodos.com/search/?q=&locationsearch=&searchResultView=LIST\", waiting until \"networkidle\"\n"
+      "ok": true,
+      "found": 9,
+      "roles": []
     },
     "backbase": {
       "ok": true,
@@ -568,7 +563,7 @@
     },
     "natwest-group": {
       "ok": true,
-      "found": 22,
+      "found": 50,
       "roles": []
     },
     "klm": {
@@ -592,15 +587,15 @@
       "found": 19,
       "roles": [
         {
-          "title": "Client Segment Risk Conduct, Controls & Governance - Control Design - Vice President",
-          "url": "https://morganstanley.eightfold.ai/careers/job/549799090035?domain=morganstanley.com",
-          "location": "Harrison, United States",
-          "postedDate": null
-        },
-        {
           "title": "Senior UX Design Lead - Advisory - Vice President",
           "url": "https://morganstanley.eightfold.ai/careers/job/549800099839?domain=morganstanley.com",
           "location": "New York, United States",
+          "postedDate": null
+        },
+        {
+          "title": "Client Segment Risk Conduct, Controls & Governance - Control Design - Vice President",
+          "url": "https://morganstanley.eightfold.ai/careers/job/549799090035?domain=morganstanley.com",
+          "location": "Harrison, United States",
           "postedDate": null
         }
       ]
@@ -617,7 +612,7 @@
     },
     "vanderlande": {
       "ok": true,
-      "found": 227,
+      "found": 228,
       "roles": []
     },
     "tomtom": {
@@ -718,12 +713,12 @@
     },
     "rabobank": {
       "ok": true,
-      "found": 4,
+      "found": 5,
       "roles": [
         {
-          "title": "Strategic Service Designer – Business Lending",
-          "url": "https://rabobank.jobs/en/job/strategic-service-designer-business-lending/JR_00147942/?",
-          "location": "Utrecht, nl",
+          "title": "Design Lead - Online Banking",
+          "url": "https://rabobank.jobs/en/job/design-lead-online-banking/JR_00146837/?",
+          "location": "Sydney, au",
           "postedDate": null
         },
         {
@@ -733,16 +728,16 @@
           "postedDate": null
         },
         {
-          "title": "Design Lead - Online Banking",
-          "url": "https://rabobank.jobs/en/job/design-lead-online-banking/JR_00146837/?",
-          "location": "Sydney, au",
+          "title": "Strategic Service Designer – Business Lending",
+          "url": "https://rabobank.jobs/en/job/strategic-service-designer-business-lending/JR_00147942/?",
+          "location": "Utrecht, nl",
           "postedDate": null
         }
       ]
     },
     "optus": {
       "ok": true,
-      "found": 61,
+      "found": 63,
       "roles": []
     },
     "lloyds-banking-group": {
@@ -755,9 +750,9 @@
       "found": 18,
       "roles": [
         {
-          "title": "Account Technology Manager (ATM) - IC Design & Verification",
-          "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/532528",
-          "location": "",
+          "title": "Account Technology Manager - Custom IC Design and Verification Technologies",
+          "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/532532",
+          "location": "Santa Clara, California, United States of America",
           "postedDate": null
         },
         {
@@ -792,12 +787,13 @@
     },
     "lebara": {
       "ok": true,
-      "found": 2,
+      "found": 0,
       "roles": []
     },
     "revolut": {
-      "ok": false,
-      "error": "https://www.revolut.com/careers/: page blocked or unavailable (HTTP 403, page \"Just a moment...\")"
+      "ok": true,
+      "found": 194,
+      "roles": []
     },
     "hyperoptic": {
       "ok": true,
