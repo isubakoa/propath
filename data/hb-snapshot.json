@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T07:59:34Z",
+  "generatedAt": "2026-12-17T14:56:49Z",
   "companies": {
     "adyen": {
       "roles": [
@@ -166,10 +166,35 @@
           "title": "Usability Designer",
           "location": "Eindhoven, Netherlands",
           "url": "https://www.adzuna.nl/details/5999978088",
-          "postedDate": "2026-12-13",
+          "postedDate": "2026-12-17",
           "source": "brainport",
           "sources": [
-            "brainport"
+            "brainport",
+            "uxwork"
+          ],
+          "sponsorshipSignal": [],
+          "lastSeenAt": "2026-12-17"
+        },
+        {
+          "title": "Senior Usability Designer \u2013 Innovation Projects",
+          "location": "Eindhoven, Netherlands",
+          "url": "https://uxwork.nl/en/job/seniorusabilitydesignerinnovatieprojecten-philips_4482/",
+          "postedDate": "2026-12-17",
+          "source": "uxwork",
+          "sources": [
+            "uxwork"
+          ],
+          "sponsorshipSignal": [],
+          "lastSeenAt": "2026-12-17"
+        },
+        {
+          "title": "Senior Usability Designer",
+          "location": "Eindhoven, Netherlands",
+          "url": "https://uxwork.nl/en/job/seniorusabilitydesigner-philips_4481/",
+          "postedDate": "2026-12-17",
+          "source": "uxwork",
+          "sources": [
+            "uxwork"
           ],
           "sponsorshipSignal": [],
           "lastSeenAt": "2026-12-17"
@@ -393,7 +418,7 @@
         {
           "title": "Web designer",
           "location": "Sylvan Lake, Canada",
-          "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50782511;jsessionid=435404519F8A5B5BA68C491DEEDAFEE5.jobsearch76",
+          "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50782511;jsessionid=23B77EE3234DCE4104157EBDB5D2D07C.jobsearch74",
           "postedDate": "2026-11-22",
           "source": "jobbank",
           "sources": [
@@ -809,6 +834,34 @@
         "source": "makeitinmunich",
         "sources": [
           "makeitinmunich"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-12-17"
+      },
+      {
+        "employer": "H & M Hennes & Mauritz GBC AB",
+        "market": "Sweden",
+        "title": "H&M - Product Designer - Adorables (Temp assignment)",
+        "location": "STOCKHOLM, Sweden",
+        "url": "https://arbetsformedlingen.se/platsbanken/annonser/31866588",
+        "postedDate": "2026-12-17",
+        "source": "arbetsformedlingen",
+        "sources": [
+          "arbetsformedlingen"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-12-17"
+      },
+      {
+        "employer": "Fulfillment IQ",
+        "market": "Canada",
+        "title": "product designer",
+        "location": "Toronto, Canada",
+        "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50941847;jsessionid=06F19BB3B5EE17D08FB4358ABE71A043.jobsearch74",
+        "postedDate": "2026-12-17",
+        "source": "jobbank",
+        "sources": [
+          "jobbank"
         ],
         "sponsorshipSignal": [],
         "lastSeenAt": "2026-12-17"
@@ -1452,7 +1505,7 @@
         "market": "Canada",
         "title": "product designer",
         "location": "Saanichton, Canada",
-        "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50855613;jsessionid=096489D806E7D7DE08FE6E4F3B2F3AF2.jobsearch75",
+        "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50855613;jsessionid=06F19BB3B5EE17D08FB4358ABE71A043.jobsearch74",
         "postedDate": "2026-12-03",
         "source": "jobbank",
         "sources": [
@@ -1594,7 +1647,7 @@
         "market": "Canada",
         "title": "product designer",
         "location": "Onward Willow, Canada",
-        "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50915175;jsessionid=435404519F8A5B5BA68C491DEEDAFEE5.jobsearch76",
+        "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50915175;jsessionid=23B77EE3234DCE4104157EBDB5D2D07C.jobsearch74",
         "postedDate": "2026-11-28",
         "source": "jobbank",
         "sources": [
@@ -2288,7 +2341,7 @@
         "market": "Canada",
         "title": "product designer",
         "location": "Wingham, Canada",
-        "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50307941;jsessionid=435404519F8A5B5BA68C491DEEDAFEE5.jobsearch76",
+        "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50307941;jsessionid=23B77EE3234DCE4104157EBDB5D2D07C.jobsearch74",
         "postedDate": "2026-09-17",
         "source": "jobbank",
         "sources": [
@@ -2855,6 +2908,34 @@
         "lastSeenAt": "2026-12-17"
       },
       {
+        "employer": "Avonova Helse AS, Avonova Solutions",
+        "market": "Norway",
+        "title": "UX-/produktdesigner hos Avonova",
+        "location": "Larvik, Norway",
+        "url": "https://arbeidsplassen.nav.no/stillinger/stilling/1ca9edac-782b-46bf-9e90-fae1f1f30002",
+        "postedDate": null,
+        "source": "nav",
+        "sources": [
+          "nav"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-12-17"
+      },
+      {
+        "employer": "BSPOKE AS",
+        "market": "Norway",
+        "title": "UX- og tjenestedesigner: Vil du l\u00f8se gode problemer ute hos kunde, og samtidig bygge designfaget i bspoke?",
+        "location": "Oslo, Norway",
+        "url": "https://arbeidsplassen.nav.no/stillinger/stilling/ae283cbc-f75d-42f9-8b05-aaced07da7df",
+        "postedDate": null,
+        "source": "nav",
+        "sources": [
+          "nav"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-12-17"
+      },
+      {
         "employer": "TalTech (Tallinna Tehnika\u00fclikool)",
         "market": "Estonia",
         "title": "Postdoctoral Researcher in RISC-V Hardware Design and AI Accelerators",
@@ -2987,7 +3068,7 @@
         "country": "Netherlands",
         "url": "https://jobs.workinsouthholland.nl/jobs",
         "rows": 615,
-        "pages": 48,
+        "pages": 47,
         "total": null,
         "error": null
       },
@@ -3006,7 +3087,7 @@
         "name": "Make it in the North",
         "country": "Netherlands",
         "url": "https://www.makeitinthenorth.nl/jobs/",
-        "rows": 119,
+        "rows": 129,
         "pages": 12,
         "total": null,
         "error": null
@@ -3016,9 +3097,9 @@
         "name": "Twente Jobportal",
         "country": "Netherlands",
         "url": "https://twente.com/en/job-portal/",
-        "rows": 3561,
-        "pages": 38,
-        "total": 3562,
+        "rows": 3733,
+        "pages": 39,
+        "total": 3733,
         "error": null
       },
       {
@@ -3026,7 +3107,7 @@
         "name": "UX Work",
         "country": "Netherlands",
         "url": "https://uxwork.nl/en/jobs/",
-        "rows": 80,
+        "rows": 81,
         "pages": 15,
         "total": null,
         "error": null
@@ -3056,7 +3137,7 @@
         "name": "VDAB",
         "country": "Belgium",
         "url": "https://www.vdab.be/vindeenjob/jobs/jobs-in-belgium",
-        "rows": 180,
+        "rows": 181,
         "pages": 14,
         "total": null,
         "error": null
@@ -3076,9 +3157,9 @@
         "name": "Work in Austria",
         "country": "Austria",
         "url": "https://www.workinaustria.com/en/employees/jobs",
-        "rows": 1031,
+        "rows": 1027,
         "pages": 11,
-        "total": 1031,
+        "total": 1027,
         "error": null
       },
       {
@@ -3086,9 +3167,9 @@
         "name": "Workindenmark",
         "country": "Denmark",
         "url": "https://workindenmark.jobnet.dk/find-job",
-        "rows": 1683,
-        "pages": 17,
-        "total": 1685,
+        "rows": 1774,
+        "pages": 18,
+        "total": 1774,
         "error": null
       },
       {
@@ -3096,7 +3177,7 @@
         "name": "Arbetsf\u00f6rmedlingen",
         "country": "Sweden",
         "url": "https://arbetsformedlingen.se/platsbanken",
-        "rows": 370,
+        "rows": 373,
         "pages": 10,
         "total": null,
         "error": null
@@ -3106,8 +3187,8 @@
         "name": "Sk\u00e5ne STEM jobs",
         "country": "Sweden",
         "url": "https://skane.com/live-work/international-house/stem-jobportal/",
-        "rows": 217,
-        "pages": 22,
+        "rows": 219,
+        "pages": 23,
         "total": 217,
         "error": null
       },
@@ -3126,7 +3207,7 @@
         "name": "NAV arbeidsplassen",
         "country": "Norway",
         "url": "https://arbeidsplassen.nav.no/stillinger?v=6&workLanguage=Engelsk",
-        "rows": 310,
+        "rows": 325,
         "pages": 21,
         "total": null,
         "error": null
@@ -3136,9 +3217,9 @@
         "name": "Hire Helsinki",
         "country": "Finland",
         "url": "https://www.myhelsinki.fi/hire-helsinki/",
-        "rows": 660,
+        "rows": 655,
         "pages": 14,
-        "total": 660,
+        "total": 655,
         "error": null
       },
       {
@@ -3146,9 +3227,9 @@
         "name": "Work in Finland",
         "country": "Finland",
         "url": "https://www.workinfinland.com/en/jobs",
-        "rows": 1191,
+        "rows": 1195,
         "pages": 12,
-        "total": 1191,
+        "total": 1195,
         "error": null
       },
       {
@@ -3156,7 +3237,7 @@
         "name": "Work in Estonia",
         "country": "Estonia",
         "url": "https://workinestonia.com/job/",
-        "rows": 280,
+        "rows": 286,
         "pages": 25,
         "total": null,
         "error": null
@@ -3186,7 +3267,7 @@
         "name": "Workforce Australia",
         "country": "Australia",
         "url": "https://www.workforceaustralia.gov.au/individuals/jobs/search",
-        "rows": 773,
+        "rows": 766,
         "pages": 12,
         "total": null,
         "error": null
@@ -3196,7 +3277,7 @@
         "name": "Job Bank",
         "country": "Canada",
         "url": "https://www.jobbank.gc.ca/jobsearch/jobsearch",
-        "rows": 59,
+        "rows": 60,
         "pages": 8,
         "total": null,
         "error": null
@@ -3206,9 +3287,9 @@
         "name": "JobsIreland",
         "country": "Ireland",
         "url": "https://jobsireland.ie/search-jobs",
-        "rows": 4291,
+        "rows": 4388,
         "pages": 5,
-        "total": 4291,
+        "total": 4388,
         "error": null
       },
       {
@@ -3216,7 +3297,7 @@
         "name": "GOV.UK Find a job",
         "country": "United Kingdom",
         "url": "https://www.jobs.service.gov.uk/jobs",
-        "rows": 224,
+        "rows": 220,
         "pages": 14,
         "total": null,
         "error": null
@@ -3246,5 +3327,5 @@
       "Bulgaria"
     ]
   },
-  "checkedAt": "2026-12-17T07:44:50Z"
+  "checkedAt": "2026-12-17T14:40:37Z"
 }
