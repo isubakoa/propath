@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T20:42:30.063Z",
+  "generatedAt": "2026-12-17T02:03:02.083Z",
   "companies": {
     "adyen": {
       "ok": true,
@@ -8,13 +8,19 @@
     },
     "klarna": {
       "ok": true,
-      "found": 95,
+      "found": 96,
       "roles": []
     },
     "atlassian": {
       "ok": true,
-      "found": 210,
+      "found": 208,
       "roles": [
+        {
+          "title": "Senior Product Designer",
+          "url": "https://www.atlassian.com/company/careers/details/32555",
+          "location": "Remote or Remote",
+          "postedDate": null
+        },
         {
           "title": "Principal Product Designer, Jira",
           "url": "https://www.atlassian.com/company/careers/details/27322",
@@ -307,18 +313,12 @@
     },
     "ericsson": {
       "ok": true,
-      "found": 20,
+      "found": 19,
       "roles": [
         {
           "title": "Radio Hardware Digital Design",
           "url": "https://jobs.ericsson.com/careers/job/563121777705345?domain=ericsson.com",
           "location": "Yokohama, Japan",
-          "postedDate": null
-        },
-        {
-          "title": "CAD Design Enablement TPM",
-          "url": "https://jobs.ericsson.com/careers/job/563121777484574?domain=ericsson.com",
-          "location": "Austin, United States",
           "postedDate": null
         },
         {
@@ -334,9 +334,9 @@
           "postedDate": null
         },
         {
-          "title": "Radio HW Design Power Amplifier",
-          "url": "https://jobs.ericsson.com/careers/job/563121777705308?domain=ericsson.com",
-          "location": "Yokohama, Japan",
+          "title": "Mobile Networks E2E Design and Optimization RAN Core Specialist",
+          "url": "https://jobs.ericsson.com/careers/job/563121777570604?domain=ericsson.com",
+          "location": "Madrid, Spain",
           "postedDate": null
         },
         {
@@ -355,7 +355,7 @@
     },
     "vodafone": {
       "ok": true,
-      "found": 19,
+      "found": 20,
       "roles": [
         {
           "title": "Praktikant Innovation Garage mit Schwerpunkt IoT Backend Development & Design (m/w/d) in Düsseldorf",
@@ -370,15 +370,33 @@
           "postedDate": null
         },
         {
-          "title": "VodafoneThree - Technical Design Authority",
-          "url": "https://jobs.vodafone.com/careers/job/563018698560523?domain=vodafone.com",
-          "location": "Farnborough, United Kingdom; Newbury, United Kingdom",
+          "title": "Secure by Design Manager Telecom Networks",
+          "url": "https://jobs.vodafone.com/careers/job/563018698373038?domain=vodafone.com",
+          "location": "Lisbon, Portugal",
           "postedDate": null
         },
         {
-          "title": "Praktikant IoT Solution Development & Design (m/w/d) in Düsseldorf",
-          "url": "https://jobs.vodafone.com/careers/job/563018675572200?domain=vodafone.com",
-          "location": "Düsseldorf, Germany",
+          "title": "Senior Digital & OSS E2E Solution Design Authority",
+          "url": "https://jobs.vodafone.com/careers/job/563018695387687?domain=vodafone.com",
+          "location": "Lisbon, Portugal",
+          "postedDate": null
+        },
+        {
+          "title": "VodafoneThree - Organisation Design and Transformation Manager",
+          "url": "https://jobs.vodafone.com/careers/job/563018698507606?domain=vodafone.com",
+          "location": "London, United Kingdom",
+          "postedDate": null
+        },
+        {
+          "title": "VodafoneThree - Solution Design Authority (SD-WAN)",
+          "url": "https://jobs.vodafone.com/careers/job/563018698091320?domain=vodafone.com",
+          "location": "",
+          "postedDate": null
+        },
+        {
+          "title": "Secure by Design Solution Expert",
+          "url": "https://jobs.vodafone.com/careers/job/563018698421674?domain=vodafone.com",
+          "location": "Pune, India",
           "postedDate": null
         },
         {
@@ -394,15 +412,9 @@
           "postedDate": null
         },
         {
-          "title": "Senior Manager - Secure by Design - CIS - VOIS",
-          "url": "https://jobs.vodafone.com/careers/job/563018698178807?domain=vodafone.com",
-          "location": "Pune, India",
-          "postedDate": null
-        },
-        {
-          "title": "Secure by Design Manager Telecom Networks",
-          "url": "https://jobs.vodafone.com/careers/job/563018698373038?domain=vodafone.com",
-          "location": "Lisbon, Portugal",
+          "title": "Praktikant IoT Solution Development & Design (m/w/d) in Düsseldorf",
+          "url": "https://jobs.vodafone.com/careers/job/563018675572200?domain=vodafone.com",
+          "location": "Düsseldorf, Germany",
           "postedDate": null
         }
       ]
@@ -484,15 +496,15 @@
           "postedDate": null
         },
         {
-          "title": "International Office Design & Utility Lead - Vice President",
-          "url": "https://citi.eightfold.ai/careers/job/859038663684?domain=citi.com",
-          "location": "Mumbai, India",
-          "postedDate": null
-        },
-        {
           "title": "Design Lead: Multimedia",
           "url": "https://citi.eightfold.ai/careers/job/859037414561?domain=citi.com",
           "location": "Schaumburg, United States; Irving, United States; New Castle, United States",
+          "postedDate": null
+        },
+        {
+          "title": "International Office Design & Utility Lead - Vice President",
+          "url": "https://citi.eightfold.ai/careers/job/859038663684?domain=citi.com",
+          "location": "Mumbai, India",
           "postedDate": null
         },
         {
@@ -522,13 +534,12 @@
     },
     "telenor": {
       "ok": true,
-      "found": 44,
+      "found": 43,
       "roles": []
     },
     "triodos-bank": {
-      "ok": true,
-      "found": 9,
-      "roles": []
+      "ok": false,
+      "error": "https://careers.triodos.com/search/?q=&locationsearch=&searchResultView=LIST: page.goto: net::ERR_NAME_NOT_RESOLVED at https://careers.triodos.com/search/?q=&locationsearch=&searchResultView=LIST\nCall log:\n  - navigating to \"https://careers.triodos.com/search/?q=&locationsearch=&searchResultView=LIST\", waiting until \"networkidle\"\n"
     },
     "backbase": {
       "ok": true,
@@ -556,8 +567,9 @@
       "roles": []
     },
     "natwest-group": {
-      "ok": false,
-      "error": "all 6 pages on jobs.natwestgroup.com: page blocked or unavailable (HTTP 403, page \"Just a moment...\")"
+      "ok": true,
+      "found": 22,
+      "roles": []
     },
     "klm": {
       "ok": false,
@@ -580,15 +592,15 @@
       "found": 19,
       "roles": [
         {
-          "title": "Senior UX Design Lead - Advisory - Vice President",
-          "url": "https://morganstanley.eightfold.ai/careers/job/549800099839?domain=morganstanley.com",
-          "location": "New York, United States",
-          "postedDate": null
-        },
-        {
           "title": "Client Segment Risk Conduct, Controls & Governance - Control Design - Vice President",
           "url": "https://morganstanley.eightfold.ai/careers/job/549799090035?domain=morganstanley.com",
           "location": "Harrison, United States",
+          "postedDate": null
+        },
+        {
+          "title": "Senior UX Design Lead - Advisory - Vice President",
+          "url": "https://morganstanley.eightfold.ai/careers/job/549800099839?domain=morganstanley.com",
+          "location": "New York, United States",
           "postedDate": null
         }
       ]
@@ -630,7 +642,7 @@
     },
     "odido": {
       "ok": true,
-      "found": 23,
+      "found": 22,
       "roles": []
     },
     "sky": {
@@ -743,8 +755,8 @@
       "found": 18,
       "roles": [
         {
-          "title": "Senior Fire Alarm Systems Design Lead",
-          "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/522889",
+          "title": "Account Technology Manager (ATM) - IC Design & Verification",
+          "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/532528",
           "location": "",
           "postedDate": null
         },
@@ -775,7 +787,7 @@
     },
     "viasat": {
       "ok": true,
-      "found": 26,
+      "found": 25,
       "roles": []
     },
     "lebara": {
