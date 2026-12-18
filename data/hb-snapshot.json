@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T08:46:56Z",
+  "generatedAt": "2026-12-18T15:33:55Z",
   "companies": {
     "adyen": {
       "roles": [
@@ -811,6 +811,35 @@
         "lastSeenAt": "2026-12-18"
       },
       {
+        "employer": "\u00d6BB-Infrastruktur AG",
+        "market": "Austria",
+        "title": "Senior UX/UI Specialist for Customer Information",
+        "location": "Wien-Leopoldstadt, Austria",
+        "url": "https://www.workinaustria.com/en/employees/jobs/jobdetail/10512/senior-ux-ui-specialist-for-customer-information",
+        "postedDate": "2026-12-18",
+        "source": "workinaustria",
+        "sources": [
+          "workinaustria"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-12-18"
+      },
+      {
+        "employer": "Klaravik AB",
+        "market": "Sweden",
+        "title": "Product Designer",
+        "location": "Lund, Sweden",
+        "url": "https://arbetsformedlingen.se/platsbanken/annonser/31872469",
+        "postedDate": "2026-12-18",
+        "source": "arbetsformedlingen",
+        "sources": [
+          "arbetsformedlingen",
+          "skane"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-12-18"
+      },
+      {
         "employer": "ROSA Experts AG & Co KG",
         "market": "Germany",
         "title": "Technischer Product Designer (m/w/d) (Ingenieur/in - Maschinenbau)",
@@ -871,7 +900,7 @@
         "market": "Canada",
         "title": "product designer",
         "location": "Toronto, Canada",
-        "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50941847;jsessionid=C22F01D8DA580CBB0D332C1465736EA2.jobsearch75",
+        "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50941847;jsessionid=89DC569B5927B70C71B835E0045C5AC7.jobsearch74",
         "postedDate": "2026-12-17",
         "source": "jobbank",
         "sources": [
@@ -1561,7 +1590,7 @@
         "market": "Canada",
         "title": "product designer",
         "location": "Saanichton, Canada",
-        "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50855613;jsessionid=C22F01D8DA580CBB0D332C1465736EA2.jobsearch75",
+        "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50855613;jsessionid=89DC569B5927B70C71B835E0045C5AC7.jobsearch74",
         "postedDate": "2026-12-03",
         "source": "jobbank",
         "sources": [
@@ -1689,7 +1718,7 @@
         "market": "Canada",
         "title": "product designer",
         "location": "Onward Willow, Canada",
-        "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50915175;jsessionid=2FBAB2C28A89FCE0F7ED661A610B5C10.jobsearch76",
+        "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50915175;jsessionid=89DC569B5927B70C71B835E0045C5AC7.jobsearch74",
         "postedDate": "2026-11-28",
         "source": "jobbank",
         "sources": [
@@ -2369,7 +2398,7 @@
         "market": "Canada",
         "title": "product designer",
         "location": "Wingham, Canada",
-        "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50307941;jsessionid=2FBAB2C28A89FCE0F7ED661A610B5C10.jobsearch76",
+        "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50307941;jsessionid=89DC569B5927B70C71B835E0045C5AC7.jobsearch74",
         "postedDate": "2026-09-17",
         "source": "jobbank",
         "sources": [
@@ -2922,11 +2951,11 @@
         "lastSeenAt": "2026-12-18"
       },
       {
-        "employer": "Bupa",
+        "employer": "Mott MacDonald",
         "market": "United Kingdom",
-        "title": "Lead Product Designer",
-        "location": "Salford, England, United Kingdom",
-        "url": "https://www.jobs.service.gov.uk/jobs/6b12d4fbe312fcc9e0049e5b",
+        "title": "Design Lead",
+        "location": "Reading, United Kingdom",
+        "url": "https://www.jobs.service.gov.uk/jobs/6b088674d48b9c05d300f363",
         "postedDate": null,
         "source": "findajob",
         "sources": [
@@ -2936,11 +2965,11 @@
         "lastSeenAt": "2026-12-18"
       },
       {
-        "employer": "Mott MacDonald",
+        "employer": "Bupa",
         "market": "United Kingdom",
-        "title": "Design Lead",
-        "location": "Reading, United Kingdom",
-        "url": "https://www.jobs.service.gov.uk/jobs/6b088674d48b9c05d300f363",
+        "title": "Lead Product Designer",
+        "location": "Staines-upon-Thames, England, United Kingdom",
+        "url": "https://www.jobs.service.gov.uk/jobs/6b12d501e312fcc9e0049e5f",
         "postedDate": null,
         "source": "findajob",
         "sources": [
@@ -3081,7 +3110,7 @@
         "name": "Work in South Holland",
         "country": "Netherlands",
         "url": "https://jobs.workinsouthholland.nl/jobs",
-        "rows": 619,
+        "rows": 621,
         "pages": 47,
         "total": null,
         "error": null
@@ -3101,8 +3130,8 @@
         "name": "Make it in the North",
         "country": "Netherlands",
         "url": "https://www.makeitinthenorth.nl/jobs/",
-        "rows": 128,
-        "pages": 12,
+        "rows": 131,
+        "pages": 13,
         "total": null,
         "error": null
       },
@@ -3111,9 +3140,9 @@
         "name": "Twente Jobportal",
         "country": "Netherlands",
         "url": "https://twente.com/en/job-portal/",
-        "rows": 3703,
-        "pages": 39,
-        "total": 3703,
+        "rows": 3763,
+        "pages": 40,
+        "total": 3763,
         "error": null
       },
       {
@@ -3171,9 +3200,9 @@
         "name": "Work in Austria",
         "country": "Austria",
         "url": "https://www.workinaustria.com/en/employees/jobs",
-        "rows": 1017,
+        "rows": 1029,
         "pages": 11,
-        "total": 1017,
+        "total": 1029,
         "error": null
       },
       {
@@ -3181,9 +3210,9 @@
         "name": "Workindenmark",
         "country": "Denmark",
         "url": "https://workindenmark.jobnet.dk/find-job",
-        "rows": 1747,
+        "rows": 1745,
         "pages": 18,
-        "total": 1748,
+        "total": 1745,
         "error": null
       },
       {
@@ -3191,7 +3220,7 @@
         "name": "Arbetsf\u00f6rmedlingen",
         "country": "Sweden",
         "url": "https://arbetsformedlingen.se/platsbanken",
-        "rows": 376,
+        "rows": 380,
         "pages": 10,
         "total": null,
         "error": null
@@ -3201,8 +3230,8 @@
         "name": "Sk\u00e5ne STEM jobs",
         "country": "Sweden",
         "url": "https://skane.com/live-work/international-house/stem-jobportal/",
-        "rows": 222,
-        "pages": 23,
+        "rows": 228,
+        "pages": 24,
         "total": 221,
         "error": null
       },
@@ -3221,7 +3250,7 @@
         "name": "NAV arbeidsplassen",
         "country": "Norway",
         "url": "https://arbeidsplassen.nav.no/stillinger?v=6&workLanguage=Engelsk",
-        "rows": 325,
+        "rows": 330,
         "pages": 21,
         "total": null,
         "error": null
@@ -3231,9 +3260,9 @@
         "name": "Hire Helsinki",
         "country": "Finland",
         "url": "https://www.myhelsinki.fi/hire-helsinki/",
-        "rows": 671,
+        "rows": 689,
         "pages": 14,
-        "total": 671,
+        "total": 689,
         "error": null
       },
       {
@@ -3241,9 +3270,9 @@
         "name": "Work in Finland",
         "country": "Finland",
         "url": "https://www.workinfinland.com/en/jobs",
-        "rows": 1212,
+        "rows": 1235,
         "pages": 13,
-        "total": 1212,
+        "total": 1238,
         "error": null
       },
       {
@@ -3251,8 +3280,8 @@
         "name": "Work in Estonia",
         "country": "Estonia",
         "url": "https://workinestonia.com/job/",
-        "rows": 284,
-        "pages": 25,
+        "rows": 310,
+        "pages": 27,
         "total": null,
         "error": null
       },
@@ -3281,7 +3310,7 @@
         "name": "Workforce Australia",
         "country": "Australia",
         "url": "https://www.workforceaustralia.gov.au/individuals/jobs/search",
-        "rows": 762,
+        "rows": 763,
         "pages": 12,
         "total": null,
         "error": null
@@ -3291,19 +3320,19 @@
         "name": "Job Bank",
         "country": "Canada",
         "url": "https://www.jobbank.gc.ca/jobsearch/jobsearch",
-        "rows": 60,
-        "pages": 8,
+        "rows": 10,
+        "pages": 3,
         "total": null,
-        "error": null
+        "error": "'ux designer' page 1: HTTPSConnectionPool(host='www.jobbank.gc.ca', port=443): Read timed out. (read timeout=25)"
       },
       {
         "id": "jobsireland",
         "name": "JobsIreland",
         "country": "Ireland",
         "url": "https://jobsireland.ie/search-jobs",
-        "rows": 4310,
+        "rows": 4458,
         "pages": 5,
-        "total": 4310,
+        "total": 4458,
         "error": null
       },
       {
@@ -3311,7 +3340,7 @@
         "name": "GOV.UK Find a job",
         "country": "United Kingdom",
         "url": "https://www.jobs.service.gov.uk/jobs",
-        "rows": 236,
+        "rows": 232,
         "pages": 14,
         "total": null,
         "error": null
@@ -3341,5 +3370,5 @@
       "Bulgaria"
     ]
   },
-  "checkedAt": "2026-12-18T08:31:16Z"
+  "checkedAt": "2026-12-18T15:18:44Z"
 }
