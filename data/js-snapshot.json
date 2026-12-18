@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T03:10:02.436Z",
+  "generatedAt": "2026-12-18T09:30:52.316Z",
   "companies": {
     "adyen": {
       "ok": true,
@@ -42,9 +42,8 @@
       ]
     },
     "fidelity-international": {
-      "ok": true,
-      "found": 0,
-      "roles": []
+      "ok": false,
+      "error": "https://fil.wd3.myworkdayjobs.com/en-US/001?q=design: page blocked or unavailable (HTTP 429, page \"Just a moment...\")"
     },
     "abu-dhabi-investment-authority-adia": {
       "ok": true,
@@ -110,7 +109,7 @@
         {
           "title": "Senior Proposition Designer",
           "url": "https://kiwibankpeople.csod.com/ux/ats/careersite/1/home/requisition/4740?c=kiwibankpeople",
-          "location": "Wellington, Wellington, New Zealand",
+          "location": "2 locations available",
           "postedDate": null
         }
       ]
@@ -162,9 +161,9 @@
           "postedDate": null
         },
         {
-          "title": "Senior Manager, Design Operations – Workshop Facilitation & Enablement",
-          "url": "https://careers.americanexpress.com/en/sites/CX_1/job/26016816/?keyword=design",
-          "location": "New York, NY, United States",
+          "title": "Manager-Digital Product Solution Design (Governance Management)",
+          "url": "https://careers.americanexpress.com/en/sites/CX_1/job/26017935/?keyword=design",
+          "location": "Gurugram, HR, India",
           "postedDate": null
         }
       ]
@@ -316,6 +315,12 @@
           "url": "https://www.google.com/about/careers/applications/jobs/results/121343312597525190-staff-ux-researcher-mixed-methods?q=UX",
           "location": "",
           "postedDate": null
+        },
+        {
+          "title": "Senior UX Designer, Agentic Seller Experiences",
+          "url": "https://www.google.com/about/careers/applications/jobs/results/139610822119695046-senior-ux-designer-agentic-seller-experiences?q=UX",
+          "location": "",
+          "postedDate": null
         }
       ]
     },
@@ -336,21 +341,15 @@
           "postedDate": null
         },
         {
-          "title": "New Grad-Mechanical Design-Material",
-          "url": "https://jobs.ericsson.com/careers/job/563121777171640?domain=ericsson.com",
-          "location": "Beijing, China",
+          "title": "Radio HW Design Power Amplifier",
+          "url": "https://jobs.ericsson.com/careers/job/563121777705308?domain=ericsson.com",
+          "location": "Yokohama, Japan",
           "postedDate": null
         },
         {
-          "title": "New Grad-Board Power Design-BJ",
-          "url": "https://jobs.ericsson.com/careers/job/563121777172791?domain=ericsson.com",
-          "location": "Beijing, China",
-          "postedDate": null
-        },
-        {
-          "title": "Mobile Networks E2E Design and Optimization RAN Core Specialist",
-          "url": "https://jobs.ericsson.com/careers/job/563121777570604?domain=ericsson.com",
-          "location": "Madrid, Spain",
+          "title": "CAD Design Enablement TPM",
+          "url": "https://jobs.ericsson.com/careers/job/563121777484574?domain=ericsson.com",
+          "location": "Austin, United States",
           "postedDate": null
         },
         {
@@ -358,18 +357,12 @@
           "url": "https://jobs.ericsson.com/careers/job/563121777152640?domain=ericsson.com",
           "location": "Yokohama, Japan",
           "postedDate": null
-        },
-        {
-          "title": "Radio HW Design Power Amplifier",
-          "url": "https://jobs.ericsson.com/careers/job/563121777705308?domain=ericsson.com",
-          "location": "Yokohama, Japan",
-          "postedDate": null
         }
       ]
     },
     "vodafone": {
       "ok": true,
-      "found": 20,
+      "found": 19,
       "roles": [
         {
           "title": "Praktikant Innovation Garage mit Schwerpunkt IoT Backend Development & Design (m/w/d) in Düsseldorf",
@@ -402,27 +395,21 @@
           "postedDate": null
         },
         {
-          "title": "Secure by Design Solution Expert",
-          "url": "https://jobs.vodafone.com/careers/job/563018698421674?domain=vodafone.com",
+          "title": "Secure by Design Ops (Network Security Risk Management)",
+          "url": "https://jobs.vodafone.com/careers/job/563018698419262?domain=vodafone.com",
           "location": "Pune, India",
-          "postedDate": null
-        },
-        {
-          "title": "Secure by Design Manager Telecom Networks",
-          "url": "https://jobs.vodafone.com/careers/job/563018698373038?domain=vodafone.com",
-          "location": "Lisbon, Portugal",
-          "postedDate": null
-        },
-        {
-          "title": "VodafoneThree - Technical Design Authority",
-          "url": "https://jobs.vodafone.com/careers/job/563018698560523?domain=vodafone.com",
-          "location": "Farnborough, United Kingdom; Newbury, United Kingdom",
           "postedDate": null
         },
         {
           "title": "Praktikant IoT Solution Development & Design (m/w/d) in Düsseldorf",
           "url": "https://jobs.vodafone.com/careers/job/563018675572200?domain=vodafone.com",
           "location": "Düsseldorf, Germany",
+          "postedDate": null
+        },
+        {
+          "title": "Secure by Design Solution Expert",
+          "url": "https://jobs.vodafone.com/careers/job/563018698421674?domain=vodafone.com",
+          "location": "Pune, India",
           "postedDate": null
         }
       ]
@@ -551,7 +538,7 @@
     },
     "euronext": {
       "ok": true,
-      "found": 104,
+      "found": 106,
       "roles": []
     },
     "nn-group": {
@@ -570,9 +557,8 @@
       "roles": []
     },
     "natwest-group": {
-      "ok": true,
-      "found": 9,
-      "roles": []
+      "ok": false,
+      "error": "all 6 pages on jobs.natwestgroup.com: page blocked or unavailable (HTTP 403, page \"Just a moment...\")"
     },
     "klm": {
       "ok": false,
@@ -580,7 +566,7 @@
     },
     "goldman-sachs": {
       "ok": true,
-      "found": 60,
+      "found": 58,
       "roles": [
         {
           "title": "GBM - Public Dept-London-Vice President-UX Designer – Design the Future of Operations Internal Workflow Platforms",
@@ -721,12 +707,12 @@
     },
     "rabobank": {
       "ok": true,
-      "found": 5,
+      "found": 4,
       "roles": [
         {
-          "title": "Design Lead - Online Banking",
-          "url": "https://rabobank.jobs/en/job/design-lead-online-banking/JR_00146837/?",
-          "location": "Sydney, au",
+          "title": "Strategic Service Designer – Business Lending",
+          "url": "https://rabobank.jobs/en/job/strategic-service-designer-business-lending/JR_00147942/?",
+          "location": "Utrecht, nl",
           "postedDate": null
         },
         {
@@ -736,16 +722,16 @@
           "postedDate": null
         },
         {
-          "title": "Strategic Service Designer – Business Lending",
-          "url": "https://rabobank.jobs/en/job/strategic-service-designer-business-lending/JR_00147942/?",
-          "location": "Utrecht, nl",
+          "title": "Design Lead - Online Banking",
+          "url": "https://rabobank.jobs/en/job/design-lead-online-banking/JR_00146837/?",
+          "location": "Sydney, au",
           "postedDate": null
         }
       ]
     },
     "optus": {
       "ok": true,
-      "found": 63,
+      "found": 70,
       "roles": []
     },
     "lloyds-banking-group": {
@@ -761,6 +747,12 @@
           "title": "UX Designer",
           "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/532941",
           "location": "Chennai, Tamil Nadu, India",
+          "postedDate": null
+        },
+        {
+          "title": "Sr. Account Technology Manager - Design Verification Technologies (EDA)",
+          "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/505097",
+          "location": "",
           "postedDate": null
         },
         {
@@ -788,7 +780,7 @@
     },
     "lebara": {
       "ok": true,
-      "found": 2,
+      "found": 0,
       "roles": []
     },
     "revolut": {
@@ -802,7 +794,7 @@
     },
     "mercari": {
       "ok": true,
-      "found": 140,
+      "found": 137,
       "roles": [
         {
           "title": "Senior UX Researcher- Mercari Marketplace (Commerce New Service)",
@@ -811,37 +803,37 @@
           "postedDate": null
         },
         {
-          "title": "Senior Product Designer – Commerce New Service",
+          "title": "Senior Product Designer - Commerce New Service",
           "url": "https://mercari.workable.com/jobs/6082506",
           "location": "Tokyo, Japan",
           "postedDate": null
         },
         {
-          "title": "Design Manager – Mercari Marketplace",
+          "title": "Design Manager - Mercari Marketplace",
           "url": "https://mercari.workable.com/jobs/6075861",
           "location": "Tokyo, Japan",
           "postedDate": null
         },
         {
-          "title": "Senior Product Designer – Mercari / Crossborder",
+          "title": "Senior Product Designer - Mercari / Crossborder",
           "url": "https://mercari.workable.com/jobs/6066283",
           "location": "Tokyo, Japan",
           "postedDate": null
         },
         {
-          "title": "Design System Designer – Mercari",
+          "title": "Design System Designer - Mercari",
           "url": "https://mercari.workable.com/jobs/5753758",
           "location": "Tokyo, Japan",
           "postedDate": null
         },
         {
-          "title": "Senior Product Designer – Mercari Marketplace",
+          "title": "Senior Product Designer - Mercari Marketplace",
           "url": "https://mercari.workable.com/jobs/5434506",
           "location": "Tokyo, Japan",
           "postedDate": null
         },
         {
-          "title": "UX Researcher – Merpay",
+          "title": "UX Researcher - Merpay",
           "url": "https://mercari.workable.com/jobs/5200383",
           "location": "Tokyo, Japan",
           "postedDate": null
