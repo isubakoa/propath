@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T08:37:01Z",
+  "generatedAt": "2026-12-18T15:38:21Z",
   "companies": {
     "google": {
       "roles": [
@@ -3557,6 +3557,22 @@
           "lastSeenAt": "2026-12-18"
         }
       ]
+    },
+    "american-express": {
+      "roles": [
+        {
+          "title": "Senior Product Designer",
+          "location": "London, ENG, UK",
+          "url": "https://uk.indeed.com/viewjob?jk=2d428a38fa1e91c0",
+          "postedDate": "2026-12-18",
+          "source": "indeed",
+          "sources": [
+            "indeed"
+          ],
+          "sponsorshipSignal": [],
+          "lastSeenAt": "2026-12-18"
+        }
+      ]
     }
   },
   "openMarket": {
@@ -3651,6 +3667,161 @@
         "title": "UI/UX Designer - A27011",
         "location": "Singapore, S00, Singapore",
         "url": "https://sg.indeed.com/viewjob?jk=f66af16aae398e59",
+        "postedDate": "2026-12-18",
+        "source": "indeed",
+        "sources": [
+          "indeed"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-12-18"
+      },
+      {
+        "employer": "Jumbo Supermarkten",
+        "market": "Netherlands",
+        "title": "Senior Product Designer - Mijn Taken",
+        "location": "Veghel, North Brabant, Netherlands",
+        "url": "https://www.linkedin.com/jobs/view/4467109150",
+        "postedDate": "2026-12-18",
+        "source": "li",
+        "sources": [
+          "li"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-12-18"
+      },
+      {
+        "employer": "Hunkem\u00f6ller",
+        "market": "Netherlands",
+        "title": "Senior Digital Product Designer (E-commerce)",
+        "location": "Hilversum, North Holland, Netherlands",
+        "url": "https://www.linkedin.com/jobs/view/4477410733",
+        "postedDate": "2026-12-18",
+        "source": "li",
+        "sources": [
+          "li"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-12-18"
+      },
+      {
+        "employer": "Realworks BV",
+        "market": "Netherlands",
+        "title": "\ud83c\udfa8 UX/UI Designer",
+        "location": "Amsterdam, North Holland, Netherlands",
+        "url": "https://www.linkedin.com/jobs/view/4502914627",
+        "postedDate": "2026-12-18",
+        "source": "li",
+        "sources": [
+          "li"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-12-18"
+      },
+      {
+        "employer": "LMESH",
+        "market": "Netherlands",
+        "title": "SENIOR UX DESIGNER",
+        "location": "Schiedam, South Holland, Netherlands",
+        "url": "https://www.linkedin.com/jobs/view/4502505236",
+        "postedDate": "2026-12-18",
+        "source": "li",
+        "sources": [
+          "li"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-12-18"
+      },
+      {
+        "employer": "Zorginstituut Nederland",
+        "market": "Netherlands",
+        "title": "UX Lead",
+        "location": "Diemen, North Holland, Netherlands",
+        "url": "https://www.linkedin.com/jobs/view/4502515063",
+        "postedDate": "2026-12-18",
+        "source": "li",
+        "sources": [
+          "li",
+          "indeed"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-12-18"
+      },
+      {
+        "employer": "Zorginstituut Nederland",
+        "market": "Netherlands",
+        "title": "De Rijksoverheid zoekt: UX Lead",
+        "location": "Diemen, North Holland, Netherlands",
+        "url": "https://www.linkedin.com/jobs/view/4503988207",
+        "postedDate": "2026-12-18",
+        "source": "li",
+        "sources": [
+          "li"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-12-18"
+      },
+      {
+        "employer": "ELLIOTT MOSS CONSULTING PTE. LTD.",
+        "market": "Singapore",
+        "title": "UX Designer",
+        "location": "City Hall, S00, Singapore",
+        "url": "https://sg.indeed.com/viewjob?jk=9bb218047bd8472b",
+        "postedDate": "2026-12-18",
+        "source": "indeed",
+        "sources": [
+          "indeed"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-12-18"
+      },
+      {
+        "employer": "eonnext",
+        "market": "United Kingdom",
+        "title": "Senior Product Designer",
+        "location": "London, ENG, UK",
+        "url": "https://uk.indeed.com/viewjob?jk=e96c5001c57ed1a7",
+        "postedDate": "2026-12-18",
+        "source": "indeed",
+        "sources": [
+          "indeed"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-12-18"
+      },
+      {
+        "employer": "NewDay",
+        "market": "United Kingdom",
+        "title": "Lead Product Designer",
+        "location": "London, ENG, UK",
+        "url": "https://uk.indeed.com/viewjob?jk=f7ee2855e3f7dc67",
+        "postedDate": "2026-12-18",
+        "source": "indeed",
+        "sources": [
+          "indeed"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-12-18"
+      },
+      {
+        "employer": "I.T. Skillfinder",
+        "market": "United Kingdom",
+        "title": "ORACLE EPM DESIGN LEAD",
+        "location": "Remote, UK",
+        "url": "https://uk.indeed.com/viewjob?jk=a9f267dfd1c3f68b",
+        "postedDate": "2026-12-18",
+        "source": "indeed",
+        "sources": [
+          "indeed"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-12-18"
+      },
+      {
+        "employer": "LAB BIN\u00c6R",
+        "market": "Germany",
+        "title": "Creative Technologist",
+        "location": "Augsburg, BY, Germany",
+        "url": "https://de.indeed.com/viewjob?jk=134da241af6043b7",
         "postedDate": "2026-12-18",
         "source": "indeed",
         "sources": [
@@ -7129,34 +7300,6 @@
         "lastSeenAt": "2026-12-14"
       },
       {
-        "employer": "Jumbo Supermarkten",
-        "market": "Netherlands",
-        "title": "Senior Product Designer - Mijn Taken",
-        "location": "Veghel, North Brabant, Netherlands",
-        "url": "https://www.linkedin.com/jobs/view/4467109150",
-        "postedDate": "2026-12-12",
-        "source": "li",
-        "sources": [
-          "li"
-        ],
-        "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-14"
-      },
-      {
-        "employer": "Hunkem\u00f6ller",
-        "market": "Netherlands",
-        "title": "Senior Digital Product Designer (E-commerce)",
-        "location": "Hilversum, North Holland, Netherlands",
-        "url": "https://www.linkedin.com/jobs/view/4477410733",
-        "postedDate": "2026-12-12",
-        "source": "li",
-        "sources": [
-          "li"
-        ],
-        "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-14"
-      },
-      {
         "employer": "Proalpha",
         "market": "Germany",
         "title": "Group UX/UI Lead m/w/d",
@@ -7749,20 +7892,6 @@
         "sources": [
           "li",
           "indeed"
-        ],
-        "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-13"
-      },
-      {
-        "employer": "Realworks BV",
-        "market": "Netherlands",
-        "title": "\ud83c\udfa8 UX/UI Designer",
-        "location": "Amsterdam, North Holland, Netherlands",
-        "url": "https://www.linkedin.com/jobs/view/4500139868",
-        "postedDate": "2026-12-11",
-        "source": "li",
-        "sources": [
-          "li"
         ],
         "sponsorshipSignal": [],
         "lastSeenAt": "2026-12-13"
@@ -22029,31 +22158,31 @@
     "runEveryHours": 7.6,
     "liEveryHours": 8,
     "sourceHealth": {
-      "checkedAt": "2026-12-18T08:24:22Z",
+      "checkedAt": "2026-12-18T15:15:45Z",
       "li": {
         "variant": "chrome",
         "searches": 10,
-        "done": 0,
-        "requests": 3,
-        "blocked": 3,
+        "done": 1,
+        "requests": 5,
+        "blocked": 4,
         "stoppedEarly": true,
-        "rows": 0,
+        "rows": 20,
         "capped": 0,
-        "stalestHours": 18.1,
+        "stalestHours": 25.2,
         "firstBlockRequest": 1,
         "firstBlockSecs": 0,
-        "minutes": 11.2
+        "minutes": 22.6
       },
       "indeed": {
         "searches": 90,
         "failed": 0,
-        "rows": 892,
+        "rows": 1142,
         "resultsCap": 50,
         "hoursOld": 36,
-        "capped": 8,
+        "capped": 11,
         "cappedByMarket": {
-          "Singapore": 2,
-          "United Kingdom": 4,
+          "Singapore": 4,
+          "United Kingdom": 5,
           "Germany": 2
         }
       }
@@ -22061,7 +22190,7 @@
   },
   "liCoverage": {
     "Singapore|\"senior product designer\" OR \"lead product designer\" OR \"principal product designer\" OR \"staff product designer\" OR \"design director\" OR \"senior ux designer\" OR \"senior ux/ui designer\" OR \"experience designer\" OR \"design lead\" OR \"ux lead\"": "2026-12-17T22:51:20Z",
-    "Netherlands|\"senior product designer\" OR \"lead product designer\" OR \"principal product designer\" OR \"staff product designer\" OR \"design director\" OR \"senior ux designer\" OR \"senior ux/ui designer\" OR \"experience designer\" OR \"design lead\" OR \"ux lead\"": "2026-12-17T14:29:37Z",
+    "Netherlands|\"senior product designer\" OR \"lead product designer\" OR \"principal product designer\" OR \"staff product designer\" OR \"design director\" OR \"senior ux designer\" OR \"senior ux/ui designer\" OR \"experience designer\" OR \"design lead\" OR \"ux lead\"": "2026-12-18T15:27:06Z",
     "United Kingdom|\"senior product designer\" OR \"lead product designer\" OR \"principal product designer\" OR \"staff product designer\" OR \"design director\" OR \"senior ux designer\" OR \"senior ux/ui designer\" OR \"experience designer\" OR \"design lead\" OR \"ux lead\"": "2026-12-18T02:03:34Z",
     "Germany|\"senior product designer\" OR \"lead product designer\" OR \"principal product designer\" OR \"staff product designer\" OR \"design director\" OR \"senior ux designer\" OR \"senior ux/ui designer\" OR \"experience designer\" OR \"design lead\" OR \"ux lead\"": "2026-12-17T19:12:36Z",
     "Kuala Lumpur, Malaysia|\"senior product designer\" OR \"lead product designer\" OR \"principal product designer\" OR \"staff product designer\" OR \"design director\" OR \"senior ux designer\" OR \"senior ux/ui designer\" OR \"experience designer\" OR \"design lead\" OR \"ux lead\"": "2026-12-17T19:06:28Z",
@@ -22076,7 +22205,7 @@
       "s": 0,
       "loc": "Kuala Lumpur, Malaysia",
       "g": 1,
-      "windowH": 18.9,
+      "windowH": 25.8,
       "status": 429,
       "blocked": true,
       "title": "",
@@ -22086,17 +22215,36 @@
       "s": 300,
       "loc": "Kuala Lumpur, Malaysia",
       "g": 1,
-      "windowH": 18.9,
+      "windowH": 25.8,
       "status": 429,
       "blocked": true,
       "title": "",
       "bytes": 24633
     },
     {
-      "s": 674,
+      "s": 681,
       "loc": "Netherlands",
       "g": 0,
-      "windowH": 19.1,
+      "windowH": 26.0,
+      "status": 200,
+      "cards": 20,
+      "bytes": 164911
+    },
+    {
+      "s": 755,
+      "loc": "Kuala Lumpur, Malaysia",
+      "g": 0,
+      "windowH": 21.4,
+      "status": 429,
+      "blocked": true,
+      "title": "",
+      "bytes": 24633
+    },
+    {
+      "s": 1055,
+      "loc": "Kuala Lumpur, Malaysia",
+      "g": 0,
+      "windowH": 21.4,
       "status": 429,
       "blocked": true,
       "title": "",
@@ -22104,21 +22252,6 @@
     }
   ],
   "liHistory": [
-    {
-      "at": "2026-11-08T23:38:10Z",
-      "variant": "chrome",
-      "searches": 33,
-      "done": 27,
-      "requests": 30,
-      "blocked": 3,
-      "stoppedEarly": true,
-      "rows": 94,
-      "capped": 0,
-      "stalestHours": 3.9,
-      "firstBlockRequest": 26,
-      "firstBlockSecs": 1838,
-      "minutes": 48.2
-    },
     {
       "at": "2026-11-09T03:02:18Z",
       "variant": "requests",
@@ -23903,6 +24036,21 @@
       "firstBlockRequest": 1,
       "firstBlockSecs": 0,
       "minutes": 11.2
+    },
+    {
+      "at": "2026-12-18T15:15:45Z",
+      "variant": "chrome",
+      "searches": 10,
+      "done": 1,
+      "requests": 5,
+      "blocked": 4,
+      "stoppedEarly": true,
+      "rows": 20,
+      "capped": 0,
+      "stalestHours": 25.2,
+      "firstBlockRequest": 1,
+      "firstBlockSecs": 0,
+      "minutes": 22.6
     }
   ]
 }
