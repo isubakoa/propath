@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T15:38:21Z",
+  "generatedAt": "2026-12-18T20:13:21Z",
   "companies": {
     "google": {
       "roles": [
@@ -1809,6 +1809,18 @@
           ],
           "sponsorshipSignal": [],
           "lastSeenAt": "2026-12-07"
+        },
+        {
+          "title": "VodafoneThree - Email Designer",
+          "location": "London, ENG, UK",
+          "url": "https://uk.indeed.com/viewjob?jk=9e3cffd35cdb552a",
+          "postedDate": "2026-12-18",
+          "source": "indeed",
+          "sources": [
+            "indeed"
+          ],
+          "sponsorshipSignal": [],
+          "lastSeenAt": "2026-12-18"
         }
       ]
     },
@@ -2942,6 +2954,18 @@
           ],
           "sponsorshipSignal": [],
           "lastSeenAt": "2026-12-17"
+        },
+        {
+          "title": "Senior Director, User Interface/User Experience",
+          "location": "London, ENG, UK",
+          "url": "https://uk.indeed.com/viewjob?jk=1ad9298e14693e76",
+          "postedDate": "2026-12-18",
+          "source": "indeed",
+          "sources": [
+            "indeed"
+          ],
+          "sponsorshipSignal": [],
+          "lastSeenAt": "2026-12-18"
         }
       ]
     },
@@ -3822,6 +3846,76 @@
         "title": "Creative Technologist",
         "location": "Augsburg, BY, Germany",
         "url": "https://de.indeed.com/viewjob?jk=134da241af6043b7",
+        "postedDate": "2026-12-18",
+        "source": "indeed",
+        "sources": [
+          "indeed"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-12-18"
+      },
+      {
+        "employer": "MYDATA INFOMATICA",
+        "market": "Malaysia",
+        "title": "Product Designer",
+        "location": "WP. Kuala Lumpur, Federal Territory of Kuala Lumpur, Malaysia",
+        "url": "https://www.linkedin.com/jobs/view/4502092279",
+        "postedDate": "2026-12-18",
+        "source": "li",
+        "sources": [
+          "li"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-12-18"
+      },
+      {
+        "employer": "Deloitte",
+        "market": "Malaysia",
+        "title": "T&T Manager - Customer Strategy & Design (FSI Project Management) - MY",
+        "location": "Kuala Lumpur, Federal Territory of Kuala Lumpur, Malaysia",
+        "url": "https://www.linkedin.com/jobs/view/4469709454",
+        "postedDate": "2026-12-18",
+        "source": "li",
+        "sources": [
+          "li"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-12-18"
+      },
+      {
+        "employer": "Cambridge University Press & Assessment",
+        "market": "United Kingdom",
+        "title": "Senior GQ Product Designer",
+        "location": "Coventry, ENG, UK",
+        "url": "https://uk.indeed.com/viewjob?jk=aac72ea5849c645a",
+        "postedDate": "2026-12-18",
+        "source": "indeed",
+        "sources": [
+          "indeed"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-12-18"
+      },
+      {
+        "employer": "Vitality",
+        "market": "United Kingdom",
+        "title": "Product Designer (6-month FTC)",
+        "location": "Bournemouth, ENG, UK",
+        "url": "https://uk.indeed.com/viewjob?jk=45e89db251057996",
+        "postedDate": "2026-12-18",
+        "source": "indeed",
+        "sources": [
+          "indeed"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-12-18"
+      },
+      {
+        "employer": "Brainlab",
+        "market": "Germany",
+        "title": "XR User Experience Designer (Augmented / Mixed Reality)",
+        "location": "M\u00fcnchen, BY, Germany",
+        "url": "https://de.indeed.com/viewjob?jk=51d41c493ba4e80e",
         "postedDate": "2026-12-18",
         "source": "indeed",
         "sources": [
@@ -22155,34 +22249,34 @@
       "Head of Design",
       "Associate Design Director"
     ],
-    "runEveryHours": 7.6,
-    "liEveryHours": 8,
+    "runEveryHours": 7.0,
+    "liEveryHours": 7,
     "sourceHealth": {
-      "checkedAt": "2026-12-18T15:15:45Z",
+      "checkedAt": "2026-12-18T19:50:42Z",
       "li": {
-        "variant": "chrome",
+        "variant": "requests",
         "searches": 10,
         "done": 1,
         "requests": 5,
         "blocked": 4,
         "stoppedEarly": true,
-        "rows": 20,
+        "rows": 4,
         "capped": 0,
-        "stalestHours": 25.2,
+        "stalestHours": 29.7,
         "firstBlockRequest": 1,
         "firstBlockSecs": 0,
-        "minutes": 22.6
+        "minutes": 22.7
       },
       "indeed": {
         "searches": 90,
         "failed": 0,
-        "rows": 1142,
+        "rows": 1242,
         "resultsCap": 50,
         "hoursOld": 36,
-        "capped": 11,
+        "capped": 12,
         "cappedByMarket": {
           "Singapore": 4,
-          "United Kingdom": 5,
+          "United Kingdom": 6,
           "Germany": 2
         }
       }
@@ -22193,7 +22287,7 @@
     "Netherlands|\"senior product designer\" OR \"lead product designer\" OR \"principal product designer\" OR \"staff product designer\" OR \"design director\" OR \"senior ux designer\" OR \"senior ux/ui designer\" OR \"experience designer\" OR \"design lead\" OR \"ux lead\"": "2026-12-18T15:27:06Z",
     "United Kingdom|\"senior product designer\" OR \"lead product designer\" OR \"principal product designer\" OR \"staff product designer\" OR \"design director\" OR \"senior ux designer\" OR \"senior ux/ui designer\" OR \"experience designer\" OR \"design lead\" OR \"ux lead\"": "2026-12-18T02:03:34Z",
     "Germany|\"senior product designer\" OR \"lead product designer\" OR \"principal product designer\" OR \"staff product designer\" OR \"design director\" OR \"senior ux designer\" OR \"senior ux/ui designer\" OR \"experience designer\" OR \"design lead\" OR \"ux lead\"": "2026-12-17T19:12:36Z",
-    "Kuala Lumpur, Malaysia|\"senior product designer\" OR \"lead product designer\" OR \"principal product designer\" OR \"staff product designer\" OR \"design director\" OR \"senior ux designer\" OR \"senior ux/ui designer\" OR \"experience designer\" OR \"design lead\" OR \"ux lead\"": "2026-12-17T19:06:28Z",
+    "Kuala Lumpur, Malaysia|\"senior product designer\" OR \"lead product designer\" OR \"principal product designer\" OR \"staff product designer\" OR \"design director\" OR \"senior ux designer\" OR \"senior ux/ui designer\" OR \"experience designer\" OR \"design lead\" OR \"ux lead\"": "2026-12-18T20:01:58Z",
     "Singapore|\"ux specialist\" OR \"design technologist\" OR \"creative technologist\" OR \"head of product design\" OR \"head of design\"": "2026-12-17T22:57:22Z",
     "Netherlands|\"ux specialist\" OR \"design technologist\" OR \"creative technologist\" OR \"head of product design\" OR \"head of design\"": "2026-12-18T02:04:39Z",
     "United Kingdom|\"ux specialist\" OR \"design technologist\" OR \"creative technologist\" OR \"head of product design\" OR \"head of design\"": "2026-12-18T02:07:18Z",
@@ -22205,7 +22299,7 @@
       "s": 0,
       "loc": "Kuala Lumpur, Malaysia",
       "g": 1,
-      "windowH": 25.8,
+      "windowH": 30.4,
       "status": 429,
       "blocked": true,
       "title": "",
@@ -22215,6 +22309,25 @@
       "s": 300,
       "loc": "Kuala Lumpur, Malaysia",
       "g": 1,
+      "windowH": 30.4,
+      "status": 429,
+      "blocked": true,
+      "title": "",
+      "bytes": 24633
+    },
+    {
+      "s": 675,
+      "loc": "Kuala Lumpur, Malaysia",
+      "g": 0,
+      "windowH": 25.9,
+      "status": 200,
+      "cards": 4,
+      "bytes": 128059
+    },
+    {
+      "s": 759,
+      "loc": "Germany",
+      "g": 0,
       "windowH": 25.8,
       "status": 429,
       "blocked": true,
@@ -22222,29 +22335,10 @@
       "bytes": 24633
     },
     {
-      "s": 681,
-      "loc": "Netherlands",
+      "s": 1059,
+      "loc": "Germany",
       "g": 0,
-      "windowH": 26.0,
-      "status": 200,
-      "cards": 20,
-      "bytes": 164911
-    },
-    {
-      "s": 755,
-      "loc": "Kuala Lumpur, Malaysia",
-      "g": 0,
-      "windowH": 21.4,
-      "status": 429,
-      "blocked": true,
-      "title": "",
-      "bytes": 24633
-    },
-    {
-      "s": 1055,
-      "loc": "Kuala Lumpur, Malaysia",
-      "g": 0,
-      "windowH": 21.4,
+      "windowH": 25.8,
       "status": 429,
       "blocked": true,
       "title": "",
@@ -22252,21 +22346,6 @@
     }
   ],
   "liHistory": [
-    {
-      "at": "2026-11-09T03:02:18Z",
-      "variant": "requests",
-      "searches": 33,
-      "done": 23,
-      "requests": 26,
-      "blocked": 3,
-      "stoppedEarly": true,
-      "rows": 70,
-      "capped": 0,
-      "stalestHours": 3.8,
-      "firstBlockRequest": 15,
-      "firstBlockSecs": 1029,
-      "minutes": 43.2
-    },
     {
       "at": "2026-11-09T11:22:16Z",
       "variant": "chrome",
@@ -24051,6 +24130,21 @@
       "firstBlockRequest": 1,
       "firstBlockSecs": 0,
       "minutes": 22.6
+    },
+    {
+      "at": "2026-12-18T19:50:42Z",
+      "variant": "requests",
+      "searches": 10,
+      "done": 1,
+      "requests": 5,
+      "blocked": 4,
+      "stoppedEarly": true,
+      "rows": 4,
+      "capped": 0,
+      "stalestHours": 29.7,
+      "firstBlockRequest": 1,
+      "firstBlockSecs": 0,
+      "minutes": 22.7
     }
   ]
 }
