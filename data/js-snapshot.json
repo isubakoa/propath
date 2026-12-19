@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T00:35:58.472Z",
+  "generatedAt": "2026-12-19T03:47:24.935Z",
   "companies": {
     "adyen": {
       "ok": true,
@@ -43,7 +43,7 @@
     },
     "fidelity-international": {
       "ok": true,
-      "found": 0,
+      "found": 20,
       "roles": []
     },
     "abu-dhabi-investment-authority-adia": {
@@ -126,18 +126,6 @@
           "postedDate": null
         },
         {
-          "title": "Director-Product Design",
-          "url": "https://careers.americanexpress.com/en/sites/CX_1/job/26017783/?keyword=design",
-          "location": "New York, NY, United States",
-          "postedDate": null
-        },
-        {
-          "title": "Senior Product Designer",
-          "url": "https://careers.americanexpress.com/en/sites/CX_1/job/26016135/?keyword=design",
-          "location": "New York, NY, United States",
-          "postedDate": null
-        },
-        {
           "title": "Senior Service Designer",
           "url": "https://careers.americanexpress.com/en/sites/CX_1/job/26018020/?keyword=design",
           "location": "New York, NY, United States",
@@ -147,6 +135,18 @@
           "title": "Senior Product Designer",
           "url": "https://careers.americanexpress.com/en/sites/CX_1/job/26018026/?keyword=design",
           "location": "LONDON, LONDON, United Kingdom",
+          "postedDate": null
+        },
+        {
+          "title": "Director-Product Design",
+          "url": "https://careers.americanexpress.com/en/sites/CX_1/job/26017783/?keyword=design",
+          "location": "New York, NY, United States",
+          "postedDate": null
+        },
+        {
+          "title": "Senior Product Designer",
+          "url": "https://careers.americanexpress.com/en/sites/CX_1/job/26016135/?keyword=design",
+          "location": "New York, NY, United States",
           "postedDate": null
         },
         {
@@ -327,7 +327,7 @@
     },
     "ericsson": {
       "ok": true,
-      "found": 17,
+      "found": 20,
       "roles": [
         {
           "title": "Manager of System Design Team 1",
@@ -342,9 +342,21 @@
           "postedDate": null
         },
         {
-          "title": "CAD Design Enablement TPM",
-          "url": "https://jobs.ericsson.com/careers/job/563121777484574?domain=ericsson.com",
-          "location": "Austin, United States",
+          "title": "Radio Unit Design Lead",
+          "url": "https://jobs.ericsson.com/careers/job/563121777152640?domain=ericsson.com",
+          "location": "Yokohama, Japan",
+          "postedDate": null
+        },
+        {
+          "title": "New Grad-Board Power Design-BJ",
+          "url": "https://jobs.ericsson.com/careers/job/563121777172791?domain=ericsson.com",
+          "location": "Beijing, China",
+          "postedDate": null
+        },
+        {
+          "title": "Mobile Networks E2E Design and Optimization RAN Core Specialist",
+          "url": "https://jobs.ericsson.com/careers/job/563121777570604?domain=ericsson.com",
+          "location": "Madrid, Spain",
           "postedDate": null
         },
         {
@@ -390,38 +402,26 @@
           "postedDate": null
         },
         {
-          "title": "Praktikant IoT Solution Development & Design (m/w/d) in Düsseldorf",
-          "url": "https://jobs.vodafone.com/careers/job/563018675572200?domain=vodafone.com",
-          "location": "Düsseldorf, Germany",
-          "postedDate": null
-        },
-        {
           "title": "VodafoneThree - Solution Design Authority (SD-WAN)",
           "url": "https://jobs.vodafone.com/careers/job/563018698091320?domain=vodafone.com",
           "location": "",
           "postedDate": null
         },
         {
-          "title": "Senior Digital & OSS E2E Solution Design Authority",
-          "url": "https://jobs.vodafone.com/careers/job/563018695387687?domain=vodafone.com",
-          "location": "Lisbon, Portugal",
+          "title": "GTM Design Manager",
+          "url": "https://jobs.vodafone.com/careers/job/563018697959954?domain=vodafone.com",
+          "location": "Madrid, Spain",
           "postedDate": null
         },
         {
-          "title": "Trust by Design Senior Specialist",
-          "url": "https://jobs.vodafone.com/careers/job/563018698497781?domain=vodafone.com",
-          "location": "Budapest, Hungary",
+          "title": "VodafoneThree - Organisation Design and Transformation Manager",
+          "url": "https://jobs.vodafone.com/careers/job/563018698507620?domain=vodafone.com",
+          "location": "London, United Kingdom; Newbury, United Kingdom",
           "postedDate": null
         },
         {
           "title": "Secure by Design Manager Telecom Networks",
           "url": "https://jobs.vodafone.com/careers/job/563018698373038?domain=vodafone.com",
-          "location": "Lisbon, Portugal",
-          "postedDate": null
-        },
-        {
-          "title": "Secure by Design Manager, Satellite Networks",
-          "url": "https://jobs.vodafone.com/careers/job/563018698377633?domain=vodafone.com",
           "location": "Lisbon, Portugal",
           "postedDate": null
         },
@@ -498,27 +498,27 @@
           "postedDate": null
         },
         {
-          "title": "Head of Design for US Credit Cards",
-          "url": "https://citi.eightfold.ai/careers/job/859039537308?domain=citi.com",
-          "location": "New York, United States; Irving, United States",
-          "postedDate": null
-        },
-        {
           "title": "Head of Design for Wealth",
           "url": "https://citi.eightfold.ai/careers/job/859039537323?domain=citi.com",
           "location": "New York, United States",
           "postedDate": null
         },
         {
-          "title": "International Office Design & Utility Lead - Vice President",
-          "url": "https://citi.eightfold.ai/careers/job/859038663684?domain=citi.com",
-          "location": "Mumbai, India",
+          "title": "Head of Design for US Credit Cards",
+          "url": "https://citi.eightfold.ai/careers/job/859039537308?domain=citi.com",
+          "location": "New York, United States; Irving, United States",
           "postedDate": null
         },
         {
           "title": "Design Lead: Multimedia",
           "url": "https://citi.eightfold.ai/careers/job/859037414561?domain=citi.com",
           "location": "Schaumburg, United States; Irving, United States; New Castle, United States",
+          "postedDate": null
+        },
+        {
+          "title": "International Office Design & Utility Lead - Vice President",
+          "url": "https://citi.eightfold.ai/careers/job/859038663684?domain=citi.com",
+          "location": "Mumbai, India",
           "postedDate": null
         },
         {
@@ -582,8 +582,9 @@
       "roles": []
     },
     "natwest-group": {
-      "ok": false,
-      "error": "all 6 pages on jobs.natwestgroup.com: page blocked or unavailable (HTTP 403, page \"Just a moment...\")"
+      "ok": true,
+      "found": 63,
+      "roles": []
     },
     "klm": {
       "ok": false,
@@ -591,7 +592,7 @@
     },
     "goldman-sachs": {
       "ok": true,
-      "found": 59,
+      "found": 60,
       "roles": [
         {
           "title": "GBM - Public Dept-London-Vice President-UX Designer – Design the Future of Operations Internal Workflow Platforms",
@@ -631,7 +632,7 @@
     },
     "vanderlande": {
       "ok": true,
-      "found": 227,
+      "found": 224,
       "roles": []
     },
     "tomtom": {
@@ -763,12 +764,6 @@
           "postedDate": null
         },
         {
-          "title": "Design Leader équipements électriques embarqués f/h",
-          "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/524268",
-          "location": "Toulouse, Occitanie, France",
-          "postedDate": null
-        },
-        {
           "title": "Senior UX Designer",
           "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/532403",
           "location": "Chennai, Tamil Nadu, India",
@@ -793,7 +788,7 @@
     },
     "lebara": {
       "ok": true,
-      "found": 2,
+      "found": 0,
       "roles": []
     },
     "revolut": {
