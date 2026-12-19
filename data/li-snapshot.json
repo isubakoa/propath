@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T03:04:45Z",
+  "generatedAt": "2026-12-19T08:56:58Z",
   "companies": {
     "google": {
       "roles": [
@@ -3097,6 +3097,20 @@
         "lastSeenAt": "2026-12-19"
       },
       {
+        "employer": "Walter Tools",
+        "market": "Germany",
+        "title": "UX & Digital Experience Designer (m/f/d) - fixed-term for 2 years",
+        "location": "T\u00fcbingen, Baden-W\u00fcrttemberg, Germany",
+        "url": "https://www.linkedin.com/jobs/view/4504313854",
+        "postedDate": "2026-12-19",
+        "source": "li",
+        "sources": [
+          "li"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-12-19"
+      },
+      {
         "employer": "TPXimpact",
         "market": "United Kingdom",
         "title": "Lead Design Researcher",
@@ -4245,20 +4259,6 @@
         "title": "De Rijksoverheid zoekt: UX Designer",
         "location": "Leeuwarden, Friesland, Netherlands",
         "url": "https://www.linkedin.com/jobs/view/4492055922",
-        "postedDate": "2026-12-17",
-        "source": "li",
-        "sources": [
-          "li"
-        ],
-        "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-18"
-      },
-      {
-        "employer": "Walter Tools",
-        "market": "Germany",
-        "title": "UX & Digital Experience Designer (m/f/d) - fixed-term for 2 years",
-        "location": "T\u00fcbingen, Baden-W\u00fcrttemberg, Germany",
-        "url": "https://www.linkedin.com/jobs/view/4501174085",
         "postedDate": "2026-12-17",
         "source": "li",
         "sources": [
@@ -19552,172 +19552,154 @@
       "Head of Design",
       "Associate Design Director"
     ],
-    "runEveryHours": 6.3,
+    "runEveryHours": 6.1,
     "liEveryHours": 6,
     "sourceHealth": {
-      "checkedAt": "2026-12-19T02:34:42Z",
+      "checkedAt": "2026-12-19T08:40:23Z",
       "li": {
         "variant": "requests",
         "searches": 10,
-        "done": 7,
+        "done": 10,
         "requests": 11,
-        "blocked": 4,
-        "stoppedEarly": true,
-        "rows": 29,
+        "blocked": 1,
+        "stoppedEarly": false,
+        "rows": 10,
         "capped": 0,
-        "stalestHours": 3.5,
-        "firstBlockRequest": 3,
-        "firstBlockSecs": 144,
-        "minutes": 30.1
+        "stalestHours": 0.3,
+        "firstBlockRequest": 6,
+        "firstBlockSecs": 390,
+        "minutes": 16.6
       },
       "indeed": {
         "searches": 90,
         "failed": 0,
-        "rows": 1229,
+        "rows": 1120,
         "resultsCap": 50,
         "hoursOld": 36,
-        "capped": 12,
+        "capped": 10,
         "cappedByMarket": {
           "Singapore": 4,
-          "United Kingdom": 6,
+          "United Kingdom": 4,
           "Germany": 2
         }
       }
     }
   },
   "liCoverage": {
-    "Singapore|\"senior product designer\" OR \"lead product designer\" OR \"principal product designer\" OR \"staff product designer\" OR \"design director\" OR \"senior ux designer\" OR \"senior ux/ui designer\" OR \"experience designer\" OR \"design lead\" OR \"ux lead\"": "2026-12-18T23:34:06Z",
-    "Netherlands|\"senior product designer\" OR \"lead product designer\" OR \"principal product designer\" OR \"staff product designer\" OR \"design director\" OR \"senior ux designer\" OR \"senior ux/ui designer\" OR \"experience designer\" OR \"design lead\" OR \"ux lead\"": "2026-12-18T23:41:24Z",
-    "United Kingdom|\"senior product designer\" OR \"lead product designer\" OR \"principal product designer\" OR \"staff product designer\" OR \"design director\" OR \"senior ux designer\" OR \"senior ux/ui designer\" OR \"experience designer\" OR \"design lead\" OR \"ux lead\"": "2026-12-19T02:49:41Z",
-    "Germany|\"senior product designer\" OR \"lead product designer\" OR \"principal product designer\" OR \"staff product designer\" OR \"design director\" OR \"senior ux designer\" OR \"senior ux/ui designer\" OR \"experience designer\" OR \"design lead\" OR \"ux lead\"": "2026-12-19T02:36:01Z",
-    "Kuala Lumpur, Malaysia|\"senior product designer\" OR \"lead product designer\" OR \"principal product designer\" OR \"staff product designer\" OR \"design director\" OR \"senior ux designer\" OR \"senior ux/ui designer\" OR \"experience designer\" OR \"design lead\" OR \"ux lead\"": "2026-12-18T23:42:34Z",
-    "Singapore|\"ux specialist\" OR \"design technologist\" OR \"creative technologist\" OR \"head of product design\" OR \"head of design\"": "2026-12-19T02:48:33Z",
-    "Netherlands|\"ux specialist\" OR \"design technologist\" OR \"creative technologist\" OR \"head of product design\" OR \"head of design\"": "2026-12-19T02:51:03Z",
-    "United Kingdom|\"ux specialist\" OR \"design technologist\" OR \"creative technologist\" OR \"head of product design\" OR \"head of design\"": "2026-12-19T02:53:23Z",
-    "Germany|\"ux specialist\" OR \"design technologist\" OR \"creative technologist\" OR \"head of product design\" OR \"head of design\"": "2026-12-19T02:52:04Z",
-    "Kuala Lumpur, Malaysia|\"ux specialist\" OR \"design technologist\" OR \"creative technologist\" OR \"head of product design\" OR \"head of design\"": "2026-12-19T02:34:42Z"
+    "Singapore|\"senior product designer\" OR \"lead product designer\" OR \"principal product designer\" OR \"staff product designer\" OR \"design director\" OR \"senior ux designer\" OR \"senior ux/ui designer\" OR \"experience designer\" OR \"design lead\" OR \"ux lead\"": "2026-12-19T08:40:24Z",
+    "Netherlands|\"senior product designer\" OR \"lead product designer\" OR \"principal product designer\" OR \"staff product designer\" OR \"design director\" OR \"senior ux designer\" OR \"senior ux/ui designer\" OR \"experience designer\" OR \"design lead\" OR \"ux lead\"": "2026-12-19T08:41:46Z",
+    "United Kingdom|\"senior product designer\" OR \"lead product designer\" OR \"principal product designer\" OR \"staff product designer\" OR \"design director\" OR \"senior ux designer\" OR \"senior ux/ui designer\" OR \"experience designer\" OR \"design lead\" OR \"ux lead\"": "2026-12-19T08:53:11Z",
+    "Germany|\"senior product designer\" OR \"lead product designer\" OR \"principal product designer\" OR \"staff product designer\" OR \"design director\" OR \"senior ux designer\" OR \"senior ux/ui designer\" OR \"experience designer\" OR \"design lead\" OR \"ux lead\"": "2026-12-19T08:45:42Z",
+    "Kuala Lumpur, Malaysia|\"senior product designer\" OR \"lead product designer\" OR \"principal product designer\" OR \"staff product designer\" OR \"design director\" OR \"senior ux designer\" OR \"senior ux/ui designer\" OR \"experience designer\" OR \"design lead\" OR \"ux lead\"": "2026-12-19T08:43:09Z",
+    "Singapore|\"ux specialist\" OR \"design technologist\" OR \"creative technologist\" OR \"head of product design\" OR \"head of design\"": "2026-12-19T08:46:53Z",
+    "Netherlands|\"ux specialist\" OR \"design technologist\" OR \"creative technologist\" OR \"head of product design\" OR \"head of design\"": "2026-12-19T08:54:17Z",
+    "United Kingdom|\"ux specialist\" OR \"design technologist\" OR \"creative technologist\" OR \"head of product design\" OR \"head of design\"": "2026-12-19T08:56:57Z",
+    "Germany|\"ux specialist\" OR \"design technologist\" OR \"creative technologist\" OR \"head of product design\" OR \"head of design\"": "2026-12-19T08:55:27Z",
+    "Kuala Lumpur, Malaysia|\"ux specialist\" OR \"design technologist\" OR \"creative technologist\" OR \"head of product design\" OR \"head of design\"": "2026-12-19T08:44:36Z"
   },
   "liLastRun": [
     {
       "s": 0,
+      "loc": "Singapore",
+      "g": 0,
+      "windowH": 10.1,
+      "status": 200,
+      "cards": 1,
+      "bytes": 105281
+    },
+    {
+      "s": 83,
+      "loc": "Netherlands",
+      "g": 0,
+      "windowH": 10.0,
+      "status": 200,
+      "cards": 1,
+      "bytes": 105024
+    },
+    {
+      "s": 166,
+      "loc": "Kuala Lumpur, Malaysia",
+      "g": 0,
+      "windowH": 10.0,
+      "status": 200,
+      "cards": 0,
+      "bytes": 97725
+    },
+    {
+      "s": 252,
       "loc": "Kuala Lumpur, Malaysia",
       "g": 1,
-      "windowH": 4.1,
+      "windowH": 7.2,
       "status": 200,
       "cards": 0,
       "bytes": 93359
     },
     {
-      "s": 79,
+      "s": 318,
       "loc": "Germany",
       "g": 0,
-      "windowH": 4.1,
+      "windowH": 7.2,
+      "status": 200,
+      "cards": 1,
+      "bytes": 105134
+    },
+    {
+      "s": 390,
+      "loc": "Singapore",
+      "g": 1,
+      "windowH": 7.0,
+      "status": 429,
+      "blocked": true,
+      "title": "",
+      "bytes": 24633
+    },
+    {
+      "s": 690,
+      "loc": "Singapore",
+      "g": 1,
+      "windowH": 7.0,
+      "status": 200,
+      "cards": 0,
+      "bytes": 90663
+    },
+    {
+      "s": 767,
+      "loc": "United Kingdom",
+      "g": 0,
+      "windowH": 7.1,
+      "status": 200,
+      "cards": 4,
+      "bytes": 115501
+    },
+    {
+      "s": 834,
+      "loc": "Netherlands",
+      "g": 1,
+      "windowH": 7.1,
+      "status": 200,
+      "cards": 0,
+      "bytes": 90689
+    },
+    {
+      "s": 903,
+      "loc": "Germany",
+      "g": 1,
+      "windowH": 7.1,
+      "status": 200,
+      "cards": 0,
+      "bytes": 90643
+    },
+    {
+      "s": 994,
+      "loc": "United Kingdom",
+      "g": 1,
+      "windowH": 7.1,
       "status": 200,
       "cards": 3,
-      "bytes": 112255
-    },
-    {
-      "s": 144,
-      "loc": "Singapore",
-      "g": 0,
-      "windowH": 4.0,
-      "status": 429,
-      "blocked": true,
-      "title": "",
-      "bytes": 24633
-    },
-    {
-      "s": 444,
-      "loc": "Singapore",
-      "g": 0,
-      "windowH": 4.0,
-      "status": 429,
-      "blocked": true,
-      "title": "",
-      "bytes": 24633
-    },
-    {
-      "s": 831,
-      "loc": "Singapore",
-      "g": 1,
-      "windowH": 4.2,
-      "status": 200,
-      "cards": 1,
-      "bytes": 100339
-    },
-    {
-      "s": 899,
-      "loc": "United Kingdom",
-      "g": 0,
-      "windowH": 4.2,
-      "status": 200,
-      "cards": 10,
-      "bytes": 136515
-    },
-    {
-      "s": 981,
-      "loc": "Netherlands",
-      "g": 1,
-      "windowH": 4.2,
-      "status": 200,
-      "cards": 1,
-      "bytes": 100759
-    },
-    {
-      "s": 1042,
-      "loc": "Germany",
-      "g": 1,
-      "windowH": 4.2,
-      "status": 200,
-      "cards": 6,
-      "bytes": 118423
-    },
-    {
-      "s": 1121,
-      "loc": "United Kingdom",
-      "g": 1,
-      "windowH": 4.2,
-      "status": 200,
-      "cards": 8,
-      "bytes": 125107
-    },
-    {
-      "s": 1203,
-      "loc": "Netherlands",
-      "g": 0,
-      "windowH": 4.2,
-      "status": 429,
-      "blocked": true,
-      "title": "",
-      "bytes": 24633
-    },
-    {
-      "s": 1503,
-      "loc": "Netherlands",
-      "g": 0,
-      "windowH": 4.2,
-      "status": 429,
-      "blocked": true,
-      "title": "",
-      "bytes": 24633
+      "bytes": 107350
     }
   ],
   "liHistory": [
-    {
-      "at": "2026-11-10T03:50:49Z",
-      "variant": "requests",
-      "searches": 33,
-      "done": 17,
-      "requests": 20,
-      "blocked": 3,
-      "stoppedEarly": true,
-      "rows": 175,
-      "capped": 0,
-      "stalestHours": 6.4,
-      "firstBlockRequest": 9,
-      "firstBlockSecs": 669,
-      "minutes": 35.8
-    },
     {
       "at": "2026-11-10T12:28:39Z",
       "variant": "chrome",
@@ -21502,6 +21484,21 @@
       "firstBlockRequest": 3,
       "firstBlockSecs": 144,
       "minutes": 30.1
+    },
+    {
+      "at": "2026-12-19T08:40:23Z",
+      "variant": "requests",
+      "searches": 10,
+      "done": 10,
+      "requests": 11,
+      "blocked": 1,
+      "stoppedEarly": false,
+      "rows": 10,
+      "capped": 0,
+      "stalestHours": 0.3,
+      "firstBlockRequest": 6,
+      "firstBlockSecs": 390,
+      "minutes": 16.6
     }
   ]
 }
