@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T19:09:41Z",
+  "generatedAt": "2026-12-19T22:04:16Z",
   "companies": {
     "adyen": {
       "roles": [
@@ -432,7 +432,7 @@
         {
           "title": "Web designer",
           "location": "Sylvan Lake, Canada",
-          "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50782511;jsessionid=E7A4F1969C6D5370B0535B81A505B579.jobsearch76",
+          "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50782511;jsessionid=BB152C769F0FCBDF2A6CBC0C45E82669.jobsearch76",
           "postedDate": "2026-11-22",
           "source": "jobbank",
           "sources": [
@@ -902,7 +902,7 @@
         "market": "Canada",
         "title": "product designer",
         "location": "Toronto, Canada",
-        "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50941847;jsessionid=83814AFA7C1047EAA983FE2D60A1E161.jobsearch76",
+        "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50941847;jsessionid=8E45370491B699FFC8F63EDB611C3513.jobsearch74",
         "postedDate": "2026-12-17",
         "source": "jobbank",
         "sources": [
@@ -1634,7 +1634,7 @@
         "market": "Canada",
         "title": "product designer",
         "location": "Saanichton, Canada",
-        "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50855613;jsessionid=83814AFA7C1047EAA983FE2D60A1E161.jobsearch76",
+        "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50855613;jsessionid=8E45370491B699FFC8F63EDB611C3513.jobsearch74",
         "postedDate": "2026-12-03",
         "source": "jobbank",
         "sources": [
@@ -1762,7 +1762,7 @@
         "market": "Canada",
         "title": "product designer",
         "location": "Onward Willow, Canada",
-        "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50915175;jsessionid=83814AFA7C1047EAA983FE2D60A1E161.jobsearch76",
+        "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50915175;jsessionid=BB152C769F0FCBDF2A6CBC0C45E82669.jobsearch76",
         "postedDate": "2026-11-28",
         "source": "jobbank",
         "sources": [
@@ -2442,7 +2442,7 @@
         "market": "Canada",
         "title": "product designer",
         "location": "Wingham, Canada",
-        "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50307941;jsessionid=83814AFA7C1047EAA983FE2D60A1E161.jobsearch76",
+        "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50307941;jsessionid=BB152C769F0FCBDF2A6CBC0C45E82669.jobsearch76",
         "postedDate": "2026-09-17",
         "source": "jobbank",
         "sources": [
@@ -3154,7 +3154,7 @@
         "name": "Work in South Holland",
         "country": "Netherlands",
         "url": "https://jobs.workinsouthholland.nl/jobs",
-        "rows": 634,
+        "rows": 630,
         "pages": 47,
         "total": null,
         "error": null
@@ -3254,9 +3254,9 @@
         "name": "Workindenmark",
         "country": "Denmark",
         "url": "https://workindenmark.jobnet.dk/find-job",
-        "rows": 1739,
+        "rows": 1738,
         "pages": 18,
-        "total": 1739,
+        "total": 1738,
         "error": null
       },
       {
@@ -3334,9 +3334,9 @@
         "name": "Work in Lithuania",
         "country": "Lithuania",
         "url": "https://jobs.workinlithuania.com/",
-        "rows": 240,
+        "rows": 233,
         "pages": 20,
-        "total": 240,
+        "total": 233,
         "error": null
       },
       {
@@ -3354,7 +3354,7 @@
         "name": "Workforce Australia",
         "country": "Australia",
         "url": "https://www.workforceaustralia.gov.au/individuals/jobs/search",
-        "rows": 756,
+        "rows": 762,
         "pages": 12,
         "total": null,
         "error": null
@@ -3364,11 +3364,10 @@
         "name": "Job Bank",
         "country": "Canada",
         "url": "https://www.jobbank.gc.ca/jobsearch/jobsearch",
-        "rows": 9,
-        "pages": 4,
+        "rows": 59,
+        "pages": 8,
         "total": null,
-        "error": "'ui designer' page 1: HTTPSConnectionPool(host='www.jobbank.gc.ca', port=443): Read timed out. (read timeout=25)",
-        "retried": "'product manager' page 1: HTTPSConnectionPool(host='www.jobbank.gc.ca', port=443): Read timed out. (read timeout=25)"
+        "error": null
       },
       {
         "id": "jobsireland",
@@ -3385,7 +3384,7 @@
         "name": "GOV.UK Find a job",
         "country": "United Kingdom",
         "url": "https://www.jobs.service.gov.uk/jobs",
-        "rows": 234,
+        "rows": 235,
         "pages": 14,
         "total": null,
         "error": null
@@ -3415,5 +3414,5 @@
       "Bulgaria"
     ]
   },
-  "checkedAt": "2026-12-19T18:50:52Z"
+  "checkedAt": "2026-12-19T21:48:46Z"
 }
