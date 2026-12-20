@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T11:38:44Z",
+  "generatedAt": "2026-12-20T16:33:59Z",
   "companies": {
     "google": {
       "roles": [
@@ -252,15 +252,15 @@
         },
         {
           "title": "Senior Service Designer - Public Sector - Government Digital Service (GDS) Required",
-          "location": "Manchester, England, United Kingdom",
-          "url": "https://www.linkedin.com/jobs/view/4470159805",
-          "postedDate": "2026-12-18",
+          "location": "London, England, United Kingdom",
+          "url": "https://www.linkedin.com/jobs/view/4470174391",
+          "postedDate": "2026-12-20",
           "source": "li",
           "sources": [
             "li"
           ],
           "sponsorshipSignal": [],
-          "lastSeenAt": "2026-12-18"
+          "lastSeenAt": "2026-12-20"
         }
       ]
     },
@@ -349,14 +349,14 @@
         {
           "title": "Staff Product Designer",
           "location": "Singapore, Singapore",
-          "url": "https://www.linkedin.com/jobs/view/3824772606",
-          "postedDate": "2026-12-19",
+          "url": "https://www.linkedin.com/jobs/view/4441587296",
+          "postedDate": "2026-12-20",
           "source": "li",
           "sources": [
             "li"
           ],
           "sponsorshipSignal": [],
-          "lastSeenAt": "2026-12-19"
+          "lastSeenAt": "2026-12-20"
         }
       ]
     },
@@ -2244,6 +2244,18 @@
           ],
           "sponsorshipSignal": [],
           "lastSeenAt": "2026-12-10"
+        },
+        {
+          "title": "Senior Product Designer, Core",
+          "location": "Singapore, Singapore",
+          "url": "https://www.linkedin.com/jobs/view/4460993506",
+          "postedDate": "2026-12-20",
+          "source": "li",
+          "sources": [
+            "li"
+          ],
+          "sponsorshipSignal": [],
+          "lastSeenAt": "2026-12-20"
         }
       ]
     },
@@ -2644,6 +2656,22 @@
           "lastSeenAt": "2026-12-20"
         }
       ]
+    },
+    "mollie": {
+      "roles": [
+        {
+          "title": "Brand Design Lead",
+          "location": "Amsterdam, North Holland, Netherlands",
+          "url": "https://www.linkedin.com/jobs/view/4488175745",
+          "postedDate": "2026-12-20",
+          "source": "li",
+          "sources": [
+            "li"
+          ],
+          "sponsorshipSignal": [],
+          "lastSeenAt": "2026-12-20"
+        }
+      ]
     }
   },
   "openMarket": {
@@ -2668,6 +2696,146 @@
         "title": "UX Designer",
         "location": "United Kingdom",
         "url": "https://www.linkedin.com/jobs/view/4503615088",
+        "postedDate": "2026-12-20",
+        "source": "li",
+        "sources": [
+          "li"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-12-20"
+      },
+      {
+        "employer": "Redcare Pharmacy",
+        "market": "Germany",
+        "title": "Senior Product Designer \u2013 Pharma (Growth) (m/f/d)",
+        "location": "Cologne, North Rhine-Westphalia, Germany",
+        "url": "https://www.linkedin.com/jobs/view/4486269468",
+        "postedDate": "2026-12-20",
+        "source": "li",
+        "sources": [
+          "li"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-12-20"
+      },
+      {
+        "employer": "Taikonauten",
+        "market": "Germany",
+        "title": "Senior UX Researcher (Mensch)",
+        "location": "Berlin, Berlin, Germany",
+        "url": "https://www.linkedin.com/jobs/view/4502821578",
+        "postedDate": "2026-12-20",
+        "source": "li",
+        "sources": [
+          "li"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-12-20"
+      },
+      {
+        "employer": "Redcare Pharmacy",
+        "market": "Germany",
+        "title": "Senior UX Researcher \u2013 Pharma (m/f/d)",
+        "location": "Cologne, North Rhine-Westphalia, Germany",
+        "url": "https://www.linkedin.com/jobs/view/4486258865",
+        "postedDate": "2026-12-20",
+        "source": "li",
+        "sources": [
+          "li"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-12-20"
+      },
+      {
+        "employer": "Notewise",
+        "market": "Singapore",
+        "title": "Product Designer",
+        "location": "Singapore, Singapore",
+        "url": "https://www.linkedin.com/jobs/view/4504515651",
+        "postedDate": "2026-12-20",
+        "source": "li",
+        "sources": [
+          "li"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-12-20"
+      },
+      {
+        "employer": "Edra",
+        "market": "United Kingdom",
+        "title": "Founding Product Designer (London)",
+        "location": "London, England, United Kingdom",
+        "url": "https://www.linkedin.com/jobs/view/4451431819",
+        "postedDate": "2026-12-20",
+        "source": "li",
+        "sources": [
+          "li"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-12-20"
+      },
+      {
+        "employer": "monday.com",
+        "market": "United Kingdom",
+        "title": "Product Designer (EMEA)",
+        "location": "London, England, United Kingdom",
+        "url": "https://www.linkedin.com/jobs/view/4504515685",
+        "postedDate": "2026-12-20",
+        "source": "li",
+        "sources": [
+          "li"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-12-20"
+      },
+      {
+        "employer": "SEGA Europe",
+        "market": "United Kingdom",
+        "title": "Head of UI/UX",
+        "location": "Horsham, England, United Kingdom",
+        "url": "https://www.linkedin.com/jobs/view/4386377590",
+        "postedDate": "2026-12-20",
+        "source": "li",
+        "sources": [
+          "li"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-12-20"
+      },
+      {
+        "employer": "Archer",
+        "market": "United Kingdom",
+        "title": "UX Product Designer",
+        "location": "Hampshire, England, United Kingdom",
+        "url": "https://www.linkedin.com/jobs/view/4479612110",
+        "postedDate": "2026-12-20",
+        "source": "li",
+        "sources": [
+          "li"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-12-20"
+      },
+      {
+        "employer": "Picnic Technologies",
+        "market": "Netherlands",
+        "title": "Early career Product Designer - Mobile App",
+        "location": "Amsterdam, North Holland, Netherlands",
+        "url": "https://www.linkedin.com/jobs/view/4457317556",
+        "postedDate": "2026-12-20",
+        "source": "li",
+        "sources": [
+          "li"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-12-20"
+      },
+      {
+        "employer": "Digitale Offensive GmbH - TYPO3 Agentur",
+        "market": "Germany",
+        "title": "Werkstudent (m/w/d) Digital Design / UI-Design",
+        "location": "Bielefeld, North Rhine-Westphalia, Germany",
+        "url": "https://www.linkedin.com/jobs/view/4502834105",
         "postedDate": "2026-12-20",
         "source": "li",
         "sources": [
@@ -16564,119 +16732,141 @@
     "runEveryHours": 4.7,
     "liEveryHours": 5,
     "sourceHealth": {
-      "checkedAt": "2026-12-20T11:13:36Z",
+      "checkedAt": "2026-12-20T16:12:17Z",
       "li": {
-        "variant": "chrome",
+        "variant": "requests",
         "searches": 10,
-        "done": 4,
-        "requests": 8,
-        "blocked": 4,
-        "stoppedEarly": true,
-        "rows": 6,
+        "done": 9,
+        "requests": 11,
+        "blocked": 2,
+        "stoppedEarly": false,
+        "rows": 66,
         "capped": 0,
-        "stalestHours": 5.7,
-        "firstBlockRequest": 1,
-        "firstBlockSecs": 0,
-        "minutes": 25.1
+        "stalestHours": 5.1,
+        "firstBlockRequest": 10,
+        "firstBlockSecs": 702,
+        "minutes": 21.7
       },
       "indeed": {
         "searches": 90,
         "failed": 0,
-        "rows": 427,
+        "rows": 231,
         "resultsCap": 50,
         "hoursOld": 36,
-        "capped": 3,
-        "cappedByMarket": {
-          "Singapore": 2,
-          "United Kingdom": 1
-        }
+        "capped": 0,
+        "cappedByMarket": {}
       }
     }
   },
   "liCoverage": {
-    "Singapore|\"senior product designer\" OR \"lead product designer\" OR \"principal product designer\" OR \"staff product designer\" OR \"design director\" OR \"senior ux designer\" OR \"senior ux/ui designer\" OR \"experience designer\" OR \"design lead\" OR \"ux lead\"": "2026-12-20T11:13:36Z",
-    "Netherlands|\"senior product designer\" OR \"lead product designer\" OR \"principal product designer\" OR \"staff product designer\" OR \"design director\" OR \"senior ux designer\" OR \"senior ux/ui designer\" OR \"experience designer\" OR \"design lead\" OR \"ux lead\"": "2026-12-20T11:20:53Z",
-    "United Kingdom|\"senior product designer\" OR \"lead product designer\" OR \"principal product designer\" OR \"staff product designer\" OR \"design director\" OR \"senior ux designer\" OR \"senior ux/ui designer\" OR \"experience designer\" OR \"design lead\" OR \"ux lead\"": "2026-12-20T06:01:46Z",
-    "Germany|\"senior product designer\" OR \"lead product designer\" OR \"principal product designer\" OR \"staff product designer\" OR \"design director\" OR \"senior ux designer\" OR \"senior ux/ui designer\" OR \"experience designer\" OR \"design lead\" OR \"ux lead\"": "2026-12-20T05:59:09Z",
+    "Singapore|\"senior product designer\" OR \"lead product designer\" OR \"principal product designer\" OR \"staff product designer\" OR \"design director\" OR \"senior ux designer\" OR \"senior ux/ui designer\" OR \"experience designer\" OR \"design lead\" OR \"ux lead\"": "2026-12-20T16:20:10Z",
+    "Netherlands|\"senior product designer\" OR \"lead product designer\" OR \"principal product designer\" OR \"staff product designer\" OR \"design director\" OR \"senior ux designer\" OR \"senior ux/ui designer\" OR \"experience designer\" OR \"design lead\" OR \"ux lead\"": "2026-12-20T16:22:47Z",
+    "United Kingdom|\"senior product designer\" OR \"lead product designer\" OR \"principal product designer\" OR \"staff product designer\" OR \"design director\" OR \"senior ux designer\" OR \"senior ux/ui designer\" OR \"experience designer\" OR \"design lead\" OR \"ux lead\"": "2026-12-20T16:16:32Z",
+    "Germany|\"senior product designer\" OR \"lead product designer\" OR \"principal product designer\" OR \"staff product designer\" OR \"design director\" OR \"senior ux designer\" OR \"senior ux/ui designer\" OR \"experience designer\" OR \"design lead\" OR \"ux lead\"": "2026-12-20T16:13:39Z",
     "Kuala Lumpur, Malaysia|\"senior product designer\" OR \"lead product designer\" OR \"principal product designer\" OR \"staff product designer\" OR \"design director\" OR \"senior ux designer\" OR \"senior ux/ui designer\" OR \"experience designer\" OR \"design lead\" OR \"ux lead\"": "2026-12-20T11:27:18Z",
-    "Singapore|\"ux specialist\" OR \"design technologist\" OR \"creative technologist\" OR \"head of product design\" OR \"head of design\"": "2026-12-20T06:00:33Z",
-    "Netherlands|\"ux specialist\" OR \"design technologist\" OR \"creative technologist\" OR \"head of product design\" OR \"head of design\"": "2026-12-20T06:02:59Z",
-    "United Kingdom|\"ux specialist\" OR \"design technologist\" OR \"creative technologist\" OR \"head of product design\" OR \"head of design\"": "2026-12-20T11:19:43Z",
-    "Germany|\"ux specialist\" OR \"design technologist\" OR \"creative technologist\" OR \"head of product design\" OR \"head of design\"": "2026-12-20T06:04:09Z",
-    "Kuala Lumpur, Malaysia|\"ux specialist\" OR \"design technologist\" OR \"creative technologist\" OR \"head of product design\" OR \"head of design\"": "2026-12-20T05:57:53Z"
+    "Singapore|\"ux specialist\" OR \"design technologist\" OR \"creative technologist\" OR \"head of product design\" OR \"head of design\"": "2026-12-20T16:15:02Z",
+    "Netherlands|\"ux specialist\" OR \"design technologist\" OR \"creative technologist\" OR \"head of product design\" OR \"head of design\"": "2026-12-20T16:17:40Z",
+    "United Kingdom|\"ux specialist\" OR \"design technologist\" OR \"creative technologist\" OR \"head of product design\" OR \"head of design\"": "2026-12-20T16:21:22Z",
+    "Germany|\"ux specialist\" OR \"design technologist\" OR \"creative technologist\" OR \"head of product design\" OR \"head of design\"": "2026-12-20T16:18:57Z",
+    "Kuala Lumpur, Malaysia|\"ux specialist\" OR \"design technologist\" OR \"creative technologist\" OR \"head of product design\" OR \"head of design\"": "2026-12-20T16:12:17Z"
   },
   "liLastRun": [
     {
       "s": 0,
-      "loc": "Singapore",
-      "g": 0,
-      "windowH": 11.5,
-      "status": 429,
-      "blocked": true,
-      "title": "",
-      "bytes": 24633
-    },
-    {
-      "s": 300,
-      "loc": "Singapore",
-      "g": 0,
-      "windowH": 11.5,
+      "loc": "Kuala Lumpur, Malaysia",
+      "g": 1,
+      "windowH": 11.2,
       "status": 200,
       "cards": 0,
-      "bytes": 90665
+      "bytes": 93359
     },
     {
-      "s": 367,
+      "s": 83,
+      "loc": "Germany",
+      "g": 0,
+      "windowH": 11.2,
+      "status": 200,
+      "cards": 4,
+      "bytes": 115917
+    },
+    {
+      "s": 165,
+      "loc": "Singapore",
+      "g": 1,
+      "windowH": 11.2,
+      "status": 200,
+      "cards": 9,
+      "bytes": 128818
+    },
+    {
+      "s": 255,
+      "loc": "United Kingdom",
+      "g": 0,
+      "windowH": 11.2,
+      "status": 200,
+      "cards": 15,
+      "bytes": 151835
+    },
+    {
+      "s": 323,
+      "loc": "Netherlands",
+      "g": 1,
+      "windowH": 11.2,
+      "status": 200,
+      "cards": 5,
+      "bytes": 115307
+    },
+    {
+      "s": 400,
+      "loc": "Germany",
+      "g": 1,
+      "windowH": 11.2,
+      "status": 200,
+      "cards": 9,
+      "bytes": 128647
+    },
+    {
+      "s": 473,
+      "loc": "Singapore",
+      "g": 0,
+      "windowH": 6.1,
+      "status": 200,
+      "cards": 5,
+      "bytes": 119504
+    },
+    {
+      "s": 545,
       "loc": "United Kingdom",
       "g": 1,
-      "windowH": 6.6,
+      "windowH": 6.0,
       "status": 200,
-      "cards": 6,
-      "bytes": 113244
+      "cards": 17,
+      "bytes": 153705
     },
     {
-      "s": 437,
+      "s": 631,
       "loc": "Netherlands",
       "g": 0,
-      "windowH": 6.4,
+      "windowH": 6.0,
+      "status": 200,
+      "cards": 2,
+      "bytes": 108638
+    },
+    {
+      "s": 702,
+      "loc": "Kuala Lumpur, Malaysia",
+      "g": 0,
+      "windowH": 5.9,
       "status": 429,
       "blocked": true,
       "title": "",
       "bytes": 24633
     },
     {
-      "s": 737,
-      "loc": "Netherlands",
-      "g": 0,
-      "windowH": 6.4,
-      "status": 200,
-      "cards": 0,
-      "bytes": 90691
-    },
-    {
-      "s": 821,
+      "s": 1002,
       "loc": "Kuala Lumpur, Malaysia",
       "g": 0,
-      "windowH": 6.5,
-      "status": 200,
-      "cards": 0,
-      "bytes": 93361
-    },
-    {
-      "s": 907,
-      "loc": "Kuala Lumpur, Malaysia",
-      "g": 1,
-      "windowH": 6.5,
-      "status": 429,
-      "blocked": true,
-      "title": "",
-      "bytes": 24633
-    },
-    {
-      "s": 1207,
-      "loc": "Kuala Lumpur, Malaysia",
-      "g": 1,
-      "windowH": 6.5,
+      "windowH": 5.9,
       "status": 429,
       "blocked": true,
       "title": "",
@@ -16684,21 +16874,6 @@
     }
   ],
   "liHistory": [
-    {
-      "at": "2026-11-12T03:08:05Z",
-      "variant": "chrome",
-      "searches": 33,
-      "done": 26,
-      "requests": 29,
-      "blocked": 3,
-      "stoppedEarly": true,
-      "rows": 213,
-      "capped": 0,
-      "stalestHours": 5.6,
-      "firstBlockRequest": 8,
-      "firstBlockSecs": 492,
-      "minutes": 47.9
-    },
     {
       "at": "2026-11-12T11:28:37Z",
       "variant": "chrome",
@@ -18483,6 +18658,21 @@
       "firstBlockRequest": 1,
       "firstBlockSecs": 0,
       "minutes": 25.1
+    },
+    {
+      "at": "2026-12-20T16:12:17Z",
+      "variant": "requests",
+      "searches": 10,
+      "done": 9,
+      "requests": 11,
+      "blocked": 2,
+      "stoppedEarly": false,
+      "rows": 66,
+      "capped": 0,
+      "stalestHours": 5.1,
+      "firstBlockRequest": 10,
+      "firstBlockSecs": 702,
+      "minutes": 21.7
     }
   ]
 }
