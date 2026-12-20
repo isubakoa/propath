@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T05:38:17Z",
+  "generatedAt": "2026-12-20T11:21:48Z",
   "companies": {
     "adyen": {
       "roles": [
@@ -432,7 +432,7 @@
         {
           "title": "Web designer",
           "location": "Sylvan Lake, Canada",
-          "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50782511;jsessionid=7F847EEB402DA3A41FA17050AEEA1D7A.jobsearch76",
+          "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50782511;jsessionid=DB50FBEB3767BEC885892B1B854BB55B.jobsearch75",
           "postedDate": "2026-11-22",
           "source": "jobbank",
           "sources": [
@@ -902,7 +902,7 @@
         "market": "Canada",
         "title": "product designer",
         "location": "Toronto, Canada",
-        "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50941847;jsessionid=6EA92BC3E75C204A8D818C681CF40F2D.jobsearch75",
+        "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50941847;jsessionid=0FD96089D9E7ECAED8ADB7DEDE4CED36.jobsearch74",
         "postedDate": "2026-12-17",
         "source": "jobbank",
         "sources": [
@@ -1634,7 +1634,7 @@
         "market": "Canada",
         "title": "product designer",
         "location": "Saanichton, Canada",
-        "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50855613;jsessionid=6EA92BC3E75C204A8D818C681CF40F2D.jobsearch75",
+        "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50855613;jsessionid=0FD96089D9E7ECAED8ADB7DEDE4CED36.jobsearch74",
         "postedDate": "2026-12-03",
         "source": "jobbank",
         "sources": [
@@ -1776,7 +1776,7 @@
         "market": "Canada",
         "title": "product designer",
         "location": "Onward Willow, Canada",
-        "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50915175;jsessionid=7F847EEB402DA3A41FA17050AEEA1D7A.jobsearch76",
+        "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50915175;jsessionid=DB50FBEB3767BEC885892B1B854BB55B.jobsearch75",
         "postedDate": "2026-11-28",
         "source": "jobbank",
         "sources": [
@@ -2470,7 +2470,7 @@
         "market": "Canada",
         "title": "product designer",
         "location": "Wingham, Canada",
-        "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50307941;jsessionid=7F847EEB402DA3A41FA17050AEEA1D7A.jobsearch76",
+        "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50307941;jsessionid=DB50FBEB3767BEC885892B1B854BB55B.jobsearch75",
         "postedDate": "2026-09-17",
         "source": "jobbank",
         "sources": [
@@ -3154,7 +3154,7 @@
         "name": "Work in South Holland",
         "country": "Netherlands",
         "url": "https://jobs.workinsouthholland.nl/jobs",
-        "rows": 631,
+        "rows": 630,
         "pages": 47,
         "total": null,
         "error": null
@@ -3184,9 +3184,9 @@
         "name": "Twente Jobportal",
         "country": "Netherlands",
         "url": "https://twente.com/en/job-portal/",
-        "rows": 3714,
+        "rows": 3649,
         "pages": 39,
-        "total": 3714,
+        "total": 3649,
         "error": null
       },
       {
@@ -3194,7 +3194,7 @@
         "name": "UX Work",
         "country": "Netherlands",
         "url": "https://uxwork.nl/en/jobs/",
-        "rows": 75,
+        "rows": 74,
         "pages": 14,
         "total": null,
         "error": null
@@ -3224,7 +3224,7 @@
         "name": "VDAB",
         "country": "Belgium",
         "url": "https://www.vdab.be/vindeenjob/jobs/jobs-in-belgium",
-        "rows": 178,
+        "rows": 179,
         "pages": 14,
         "total": null,
         "error": null
@@ -3254,9 +3254,9 @@
         "name": "Workindenmark",
         "country": "Denmark",
         "url": "https://workindenmark.jobnet.dk/find-job",
-        "rows": 1734,
+        "rows": 1765,
         "pages": 18,
-        "total": 1734,
+        "total": 1767,
         "error": null
       },
       {
@@ -3314,9 +3314,9 @@
         "name": "Work in Finland",
         "country": "Finland",
         "url": "https://www.workinfinland.com/en/jobs",
-        "rows": 1199,
+        "rows": 1198,
         "pages": 12,
-        "total": 1199,
+        "total": 1198,
         "error": null
       },
       {
@@ -3324,7 +3324,7 @@
         "name": "Work in Estonia",
         "country": "Estonia",
         "url": "https://workinestonia.com/job/",
-        "rows": 279,
+        "rows": 278,
         "pages": 25,
         "total": null,
         "error": null
@@ -3354,7 +3354,7 @@
         "name": "Workforce Australia",
         "country": "Australia",
         "url": "https://www.workforceaustralia.gov.au/individuals/jobs/search",
-        "rows": 759,
+        "rows": 761,
         "pages": 12,
         "total": null,
         "error": null
@@ -3364,19 +3364,19 @@
         "name": "Job Bank",
         "country": "Canada",
         "url": "https://www.jobbank.gc.ca/jobsearch/jobsearch",
-        "rows": 3,
-        "pages": 1,
+        "rows": 59,
+        "pages": 8,
         "total": null,
-        "error": "'product owner' page 1: HTTPSConnectionPool(host='www.jobbank.gc.ca', port=443): Read timed out. (read timeout=25)"
+        "error": null
       },
       {
         "id": "jobsireland",
         "name": "JobsIreland",
         "country": "Ireland",
         "url": "https://jobsireland.ie/search-jobs",
-        "rows": 4345,
+        "rows": 4344,
         "pages": 5,
-        "total": 4345,
+        "total": 4344,
         "error": null
       },
       {
@@ -3384,7 +3384,7 @@
         "name": "GOV.UK Find a job",
         "country": "United Kingdom",
         "url": "https://www.jobs.service.gov.uk/jobs",
-        "rows": 229,
+        "rows": 234,
         "pages": 14,
         "total": null,
         "error": null
@@ -3414,5 +3414,5 @@
       "Bulgaria"
     ]
   },
-  "checkedAt": "2026-12-20T05:23:22Z"
+  "checkedAt": "2026-12-20T11:07:33Z"
 }
