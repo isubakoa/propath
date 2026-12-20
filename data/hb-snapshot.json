@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T16:22:35Z",
+  "generatedAt": "2026-12-20T20:27:44Z",
   "companies": {
     "adyen": {
       "roles": [
@@ -3140,7 +3140,7 @@
         "name": "Work in South Holland",
         "country": "Netherlands",
         "url": "https://jobs.workinsouthholland.nl/jobs",
-        "rows": 631,
+        "rows": 632,
         "pages": 47,
         "total": null,
         "error": null
@@ -3240,9 +3240,9 @@
         "name": "Workindenmark",
         "country": "Denmark",
         "url": "https://workindenmark.jobnet.dk/find-job",
-        "rows": 1771,
+        "rows": 1768,
         "pages": 18,
-        "total": 1772,
+        "total": 1768,
         "error": null
       },
       {
@@ -3280,7 +3280,7 @@
         "name": "NAV arbeidsplassen",
         "country": "Norway",
         "url": "https://arbeidsplassen.nav.no/stillinger?v=6&workLanguage=Engelsk",
-        "rows": 326,
+        "rows": 325,
         "pages": 21,
         "total": null,
         "error": null
@@ -3340,7 +3340,7 @@
         "name": "Workforce Australia",
         "country": "Australia",
         "url": "https://www.workforceaustralia.gov.au/individuals/jobs/search",
-        "rows": 757,
+        "rows": 759,
         "pages": 12,
         "total": null,
         "error": null
@@ -3350,10 +3350,10 @@
         "name": "Job Bank",
         "country": "Canada",
         "url": "https://www.jobbank.gc.ca/jobsearch/jobsearch",
-        "rows": 59,
-        "pages": 8,
+        "rows": 3,
+        "pages": 1,
         "total": null,
-        "error": null
+        "error": "'product owner' page 1: HTTPSConnectionPool(host='www.jobbank.gc.ca', port=443): Read timed out. (read timeout=25)"
       },
       {
         "id": "jobsireland",
@@ -3370,7 +3370,7 @@
         "name": "GOV.UK Find a job",
         "country": "United Kingdom",
         "url": "https://www.jobs.service.gov.uk/jobs",
-        "rows": 230,
+        "rows": 234,
         "pages": 14,
         "total": null,
         "error": null
@@ -3400,5 +3400,5 @@
       "Bulgaria"
     ]
   },
-  "checkedAt": "2026-12-20T16:08:49Z"
+  "checkedAt": "2026-12-20T20:12:18Z"
 }
