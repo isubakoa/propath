@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T18:28:46.907Z",
+  "generatedAt": "2026-12-20T21:57:03.998Z",
   "companies": {
     "adyen": {
       "ok": true,
@@ -42,8 +42,9 @@
       ]
     },
     "fidelity-international": {
-      "ok": false,
-      "error": "https://fil.wd3.myworkdayjobs.com/en-US/001?q=design: page blocked or unavailable (HTTP 429, page \"Just a moment...\")"
+      "ok": true,
+      "found": 20,
+      "roles": []
     },
     "abu-dhabi-investment-authority-adia": {
       "ok": true,
@@ -104,7 +105,7 @@
     },
     "kiwibank": {
       "ok": true,
-      "found": 6,
+      "found": 7,
       "roles": [
         {
           "title": "Senior Proposition Designer",
@@ -205,22 +206,8 @@
       ]
     },
     "bmw-group": {
-      "ok": true,
-      "found": 10,
-      "roles": [
-        {
-          "title": "Creative Director, Automotive Design",
-          "url": "https://jobs.bmwgroup.com/job/Creative-Director%2C-Automotive-Design/200580-en_US",
-          "location": "Santa Monica, CA, USA,",
-          "postedDate": null
-        },
-        {
-          "title": "Associate Director - New Business Design",
-          "url": "https://jobs.bmwgroup.com/job/Associate-Director-New-Business-Design/192470-en_US",
-          "location": "Santa Monica, CA, USA,",
-          "postedDate": null
-        }
-      ]
+      "ok": false,
+      "error": "https://jobs.bmwgroup.com/search?q=design: page.evaluate: Execution context was destroyed, most likely because of a navigation"
     },
     "google": {
       "ok": true,
@@ -326,7 +313,7 @@
     },
     "ericsson": {
       "ok": true,
-      "found": 18,
+      "found": 16,
       "roles": [
         {
           "title": "Manager of System Design Team 1",
@@ -344,12 +331,6 @@
           "title": "Radio HW Design Power Amplifier",
           "url": "https://jobs.ericsson.com/careers/job/563121777705308?domain=ericsson.com",
           "location": "Yokohama, Japan",
-          "postedDate": null
-        },
-        {
-          "title": "New Grad-Board Power Design-BJ",
-          "url": "https://jobs.ericsson.com/careers/job/563121777172791?domain=ericsson.com",
-          "location": "Beijing, China",
           "postedDate": null
         },
         {
@@ -377,15 +358,15 @@
           "postedDate": null
         },
         {
-          "title": "Senior Digital & OSS E2E Solution Design Authority",
-          "url": "https://jobs.vodafone.com/careers/job/563018695387687?domain=vodafone.com",
-          "location": "Lisbon, Portugal",
+          "title": "VodafoneThree - Solution Design Authority (SD-WAN)",
+          "url": "https://jobs.vodafone.com/careers/job/563018698091320?domain=vodafone.com",
+          "location": "",
           "postedDate": null
         },
         {
-          "title": "VodafoneThree - Organisation Design and Transformation Manager",
-          "url": "https://jobs.vodafone.com/careers/job/563018698507606?domain=vodafone.com",
-          "location": "London, United Kingdom",
+          "title": "Secure by Design Solution Expert",
+          "url": "https://jobs.vodafone.com/careers/job/563018698421674?domain=vodafone.com",
+          "location": "Pune, India",
           "postedDate": null
         },
         {
@@ -401,9 +382,15 @@
           "postedDate": null
         },
         {
-          "title": "VodafoneThree - Solution Design Authority (SD-WAN)",
-          "url": "https://jobs.vodafone.com/careers/job/563018698091320?domain=vodafone.com",
-          "location": "",
+          "title": "Secure by Design Manager Telecom Networks",
+          "url": "https://jobs.vodafone.com/careers/job/563018698373038?domain=vodafone.com",
+          "location": "Lisbon, Portugal",
+          "postedDate": null
+        },
+        {
+          "title": "Secure by Design Ops (Network Security Risk Management)",
+          "url": "https://jobs.vodafone.com/careers/job/563018698419262?domain=vodafone.com",
+          "location": "Pune, India",
           "postedDate": null
         },
         {
@@ -558,14 +545,12 @@
       "roles": []
     },
     "hexagon": {
-      "ok": true,
-      "found": 70,
-      "roles": []
+      "ok": false,
+      "error": "https://hexagon.com/company/careers/job-listings: page.evaluate: Error: job search answered HTTP 403\n    at eval (eval at evaluate (:377:30), <anonymous>:7:28)\n    at async <anonymous>:388:23"
     },
     "natwest-group": {
-      "ok": true,
-      "found": 28,
-      "roles": []
+      "ok": false,
+      "error": "all 6 pages on jobs.natwestgroup.com: page blocked or unavailable (HTTP 403, page \"Just a moment...\")"
     },
     "klm": {
       "ok": false,
@@ -573,7 +558,7 @@
     },
     "goldman-sachs": {
       "ok": true,
-      "found": 59,
+      "found": 60,
       "roles": [
         {
           "title": "GBM - Public Dept-London-Vice President-UX Designer – Design the Future of Operations Internal Workflow Platforms",
@@ -632,9 +617,8 @@
       "roles": []
     },
     "vodafoneziggo": {
-      "ok": true,
-      "found": 28,
-      "roles": []
+      "ok": false,
+      "error": "all 6 pages on careers.vodafoneziggo.com: page.evaluate: Execution context was destroyed, most likely because of a navigation"
     },
     "odido": {
       "ok": true,
@@ -658,14 +642,14 @@
           "postedDate": null
         },
         {
-          "title": "Senior Content Designer, AI-First (FTC)",
-          "url": "https://careers.sky.com/jobs/t-R0061207",
+          "title": "Senior Product Designer, AI-First (FTC)",
+          "url": "https://careers.sky.com/jobs/t-R0061205",
           "location": "London",
           "postedDate": null
         },
         {
-          "title": "Senior Product Designer, AI-First (FTC)",
-          "url": "https://careers.sky.com/jobs/t-R0061205",
+          "title": "Senior Content Designer, AI-First (FTC)",
+          "url": "https://careers.sky.com/jobs/t-R0061207",
           "location": "London",
           "postedDate": null
         },
@@ -719,16 +703,8 @@
       ]
     },
     "rabobank": {
-      "ok": true,
-      "found": 4,
-      "roles": [
-        {
-          "title": "Design Lead - Online Banking",
-          "url": "https://rabobank.jobs/en/job/design-lead-online-banking/JR_00146837/?",
-          "location": "Sydney, au",
-          "postedDate": null
-        }
-      ]
+      "ok": false,
+      "error": "https://rabobank.jobs/en/search/?q=design: page blocked or unavailable (HTTP 403, page \"\")"
     },
     "optus": {
       "ok": true,
@@ -742,17 +718,23 @@
     },
     "siemens": {
       "ok": true,
-      "found": 17,
+      "found": 16,
       "roles": [
         {
-          "title": "UX Designer",
-          "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/532941",
-          "location": "Chennai, Tamil Nadu, India",
+          "title": "Account Technology Manager (ATM) - IC Design & Verification",
+          "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/532528",
+          "location": "",
           "postedDate": null
         },
         {
           "title": "Senior UX Designer",
           "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/532403",
+          "location": "Chennai, Tamil Nadu, India",
+          "postedDate": null
+        },
+        {
+          "title": "UX Designer",
+          "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/532941",
           "location": "Chennai, Tamil Nadu, India",
           "postedDate": null
         },
