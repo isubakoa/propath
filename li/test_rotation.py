@@ -7,7 +7,7 @@ from match import normalize_employer_name, role_identity
 from roles import EXPIRY_DAYS, merge_and_prune
 from roles import SEARCHED_MARKETS
 from scrape import (
-    all_combos, SEARCH_TERMS, LOCATIONS, SCHEDULE_INTERVAL_HOURS, observed_run_gap_hours,
+    BOARD_MARKETS, all_combos, SEARCH_TERMS, LOCATIONS, SCHEDULE_INTERVAL_HOURS, observed_run_gap_hours,
 )
 
 failures = 0
@@ -35,8 +35,9 @@ combos = all_combos()
 check("total combo count", len(combos), len(SEARCH_TERMS) * len(LOCATIONS))
 check("no duplicate combos", len(set(combos)), len(combos))
 
-check("open market searches exactly the 5 markets", [l.split(",")[-1].strip() for l in LOCATIONS], SEARCHED_MARKETS)
-check("open market markets, in search order", SEARCHED_MARKETS, ["Singapore", "Netherlands", "United Kingdom", "Germany", "Malaysia"])
+check("LI and IN search the 4 markets", [l.split(",")[-1].strip() for l in LOCATIONS], ["Singapore", "Netherlands", "United Kingdom", "Germany"])
+check("job board markets, in order: the 4, then the UAE (Naukrigulf, Dubai)", SEARCHED_MARKETS, ["Singapore", "Netherlands", "United Kingdom", "Germany", "United Arab Emirates"])
+check("markets per board", BOARD_MARKETS, {"li": SEARCHED_MARKETS[:4], "indeed": SEARCHED_MARKETS[:4], "naukrigulf": ["United Arab Emirates"]})
 
 print("-- observed_run_gap_hours --")
 def hist(*hours_apart):

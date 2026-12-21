@@ -202,8 +202,18 @@ def fake_indeed(combos, debug=False):
         {"searches": len(combos), "failed": 0, "rows": 1, "resultsCap": 20, "capped": 0, "cappedByMarket": {}}
 
 
+ng_terms = []
+
+
+def fake_naukrigulf(terms, debug=False):
+    ng_terms.extend(terms)
+    return [("naukrigulf", {"job_url": "https://ng.test/1", "company": "Gulf Startup LLC", "title": "Senior Product Designer",
+                             "location": "Dubai - United Arab Emirates", "date_posted": "2026-12-20"})], \
+        {"searches": len(terms), "failed": 0, "requests": len(terms), "rows": 1, "daysOld": 14, "where": ["Dubai"], "lastError": None}
+
+
 before = snap()
-run_indeed_all(3, scrape=fake_indeed)
+run_indeed_all(3, scrape=fake_indeed, naukrigulf=fake_naukrigulf)
 after = snap()
 check("all markets x all terms", len(seen), len(LOCATIONS) * len(SEARCH_TERMS))
 check("only the open-market markets", {loc for _, loc in seen}, set(LOCATIONS))
@@ -214,6 +224,58 @@ check("Indeed health counts relevant and new", "new" in after["openMarket"]["sou
 check("full-sweep flag set", after["openMarket"]["indeedFullSweep"], True)
 check("run gap recorded", after["openMarket"]["runEveryHours"], 3)
 check("rotation fields dropped", "fullCycleHours" in after["openMarket"] or "priorityMarkets" in after["openMarket"], False)
+check("Naukrigulf searches every title", ng_terms, list(SEARCH_TERMS))
+check("Naukrigulf health written with relevant and new", {k: after["openMarket"]["sourceHealth"]["naukrigulf"][k] for k in ("searches", "relevant", "new")},
+      {"searches": len(SEARCH_TERMS), "relevant": 1, "new": 1})
+ng_role = [r for r in after["openMarket"]["roles"] if r["url"] == "https://ng.test/1"]
+check("Naukrigulf role kept in the UAE", [(r["source"], r["market"]) for r in ng_role], [("naukrigulf", "United Arab Emirates")])
+check("markets per board written", after["openMarket"]["boardMarkets"]["naukrigulf"], ["United Arab Emirates"])
+
+print("-- Naukrigulf search --")
+from scrape import NAUKRIGULF_PAGE_SIZE, run_naukrigulf_searches
+
+
+class NgResp:
+    def __init__(self, status, data=None):
+        self.status_code, self._data = status, data
+
+    def json(self):
+        return self._data
+
+
+def ng_job(i, days_ago=1, where="Dubai - United Arab Emirates", url=None):
+    return {"Job": {"Designation": f"Senior Product Designer {i}", "Company": {"Name": f"Company {i}"}, "Location": where,
+                    "LatestPostedDate": str(int(T0 - days_ago * 86400)), "JdURL": url or f"https://www.naukrigulf.com/job-{i}", "jobInfo": "Figma"}}
+
+
+ng_calls = []
+
+
+def ng_get(url, params=None, timeout=None):
+    ng_calls.append(dict(params))
+    if params["Keywords"] == "blocked":
+        return NgResp(403)
+    if params["Keywords"] == "two pages":
+        page = params["pageNo"]
+        jobs = [ng_job(page * 100 + i) for i in range(NAUKRIGULF_PAGE_SIZE if page == 1 else 3)]
+        return NgResp(200, {"TotalJobsCount": str(NAUKRIGULF_PAGE_SIZE + 3), "Jobs": jobs})
+    return NgResp(200, {"TotalJobsCount": "4", "Jobs": [ng_job(1), ng_job(2, days_ago=30), ng_job(3, where="Abu Dhabi - United Arab Emirates"),
+                                                       ng_job(4, url="senior-product-designer-jobs-in-dubai-jid-4")]})
+
+
+ng_pauses = []
+ng_rows, ng_health = run_naukrigulf_searches(["one page", "two pages", "blocked"], get=ng_get, sleep=ng_pauses.append, now=lambda: T0)
+titles = [r["title"] for _, r in ng_rows]
+check("posted in the last 14 days and in Dubai only", [t for t in titles if int(t.split()[-1]) < 100],
+      ["Senior Product Designer 1", "Senior Product Designer 4"])
+check("relative links made absolute", ng_rows[1][1]["job_url"], "https://www.naukrigulf.com/senior-product-designer-jobs-in-dubai-jid-4")
+check("posted date as a day", ng_rows[0][1]["date_posted"], scrape._iso_utc(T0 - 86400)[:10])
+check("tagged naukrigulf", {src for src, _ in ng_rows}, {"naukrigulf"})
+check("reads the next page until the total is reached", [c["pageNo"] for c in ng_calls if c["Keywords"] == "two pages"], [1, 2])
+check("both pages kept", sum(1 for t in titles if int(t.split()[-1]) >= 100), NAUKRIGULF_PAGE_SIZE + 3)
+check("searches Dubai", {c["Location"] for c in ng_calls}, {"dubai"})
+check("a refused search counts as failed", (ng_health["searches"], ng_health["failed"], ng_health["lastError"]), (3, 1, "RuntimeError: HTTP 403"))
+check("paced between searches and pages", len(ng_pauses), 3)
 
 shutil.rmtree(TMP, ignore_errors=True)
 print(f"\n{'ALL OK' if not failures else f'{failures} FAILURE(S)'}")

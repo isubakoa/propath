@@ -18,7 +18,7 @@ ROLE_GROUPS = active_role_groups()
 SEARCH_TERMS = active_search_terms()
 
 
-GENERAL_SOURCES = ["ats", "li", "indeed", "bayt"]
+GENERAL_SOURCES = ["ats", "li", "indeed", "naukrigulf"]
 SOURCE_PRECEDENCE = {s: i for i, s in enumerate(GENERAL_SOURCES)}
 
 
@@ -80,11 +80,11 @@ def sponsorship_signal(description):
     return hits
 
 
-SEARCHED_MARKETS = ["Singapore", "Netherlands", "United Kingdom", "Germany", "Malaysia"]
+SEARCHED_MARKETS = ["Singapore", "Netherlands", "United Kingdom", "Germany", "United Arab Emirates"]
 EXTRA_MARKETS = ["Australia", "Canada", "Ireland", "Finland", "Estonia", "Austria", "Denmark", "Sweden", "Norway",
                  "Belgium", "Luxembourg", "Lithuania", "Malta", "France", "Spain", "Portugal", "Switzerland",
                  "Cyprus", "Latvia", "Hungary", "Bulgaria"]
-OTHER_MARKETS = ["Hong Kong", "Italy", "United Arab Emirates", "New Zealand"]
+OTHER_MARKETS = ["Hong Kong", "Italy", "Malaysia", "New Zealand"]
 CANONICAL_MARKETS = SEARCHED_MARKETS + EXTRA_MARKETS + OTHER_MARKETS
 
 MARKET_ALIASES = {

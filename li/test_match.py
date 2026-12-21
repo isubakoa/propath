@@ -40,12 +40,12 @@ FRESH_ROLES_CASES = [
     ("li", {"job_url": "https://x.test/5", "company": float("nan"), "title": "Head of Design", "location": "London"}),
     ("li", {"job_url": "https://x.test/6", "company": "Wise", "title": "Head of Design", "location": float("nan")}),
     ("indeed", {"job_url": "https://x.test/7", "company": "Wise", "title": float("nan"), "location": "London"}),
-    ("bayt", {"job_url": "https://x.test/8", "company": "Wise", "title": "Senior Product Designer", "location": "Singapore"}),
+    ("naukrigulf", {"job_url": "https://x.test/8", "company": "Wise", "title": "Senior Product Designer", "location": "Singapore"}),
     ("welcometonl", {"job_url": "https://x.test/9", "company": "Wise", "title": "Head of Design", "location": "London",
                 "description": "We welcome international candidates from around the world."}),
-    ("bayt", {"job_url": "https://x.test/10", "company": "Wise", "title": "UX Researcher", "location": "Dubai"}),
+    ("naukrigulf", {"job_url": "https://x.test/10", "company": "Wise", "title": "UX Researcher", "location": "Dubai"}),
     ("li", {"job_url": "https://x.test/11", "company": "Some Random Singapore Startup Pte Ltd", "title": "Head of Product Design", "location": "Singapore"}),
-    ("bayt", {"job_url": "https://x.test/11b", "company": "Some Random Singapore Startup Pte Ltd", "title": "Head of Product Design", "location": "Singapore",
+    ("naukrigulf", {"job_url": "https://x.test/11b", "company": "Some Random Singapore Startup Pte Ltd", "title": "Head of Product Design", "location": "Singapore",
                    "description": "We offer relocation support and welcome applications from international candidates as part of our Global Talent program."}),
     ("indeed", {"job_url": "https://x.test/12", "company": "Some Random Singapore Startup Pte Ltd", "title": "Product Designer", "location": "Singapore"}),
     ("li", {"job_url": "https://x.test/13", "company": "Robert Walters", "title": "Head of Product Design", "location": "Netherlands"}),
@@ -240,8 +240,8 @@ def run():
         ("hsbc role filed under correct slug", fresh.get(id_hsbc_senior_ux_researcher_sg, (None, {}))[0] == "hsbc"),
         ("NaN-location role kept, location is '' — not 'Not specified' (1.5)",
          fresh.get(id_wise_design_unknown, (None, {}))[1].get("location") == ""),
-        ("bayt role tagged source=bayt", fresh.get(id_wise_senior_pd_sg, (None, {}))[1].get("source") == "bayt"),
-        ("bayt role tagged source=bayt", fresh.get(id_wise_ux_researcher_dubai, (None, {}))[1].get("source") == "bayt"),
+        ("naukrigulf role tagged source=naukrigulf", fresh.get(id_wise_senior_pd_sg, (None, {}))[1].get("source") == "naukrigulf"),
+        ("naukrigulf role tagged source=naukrigulf", fresh.get(id_wise_ux_researcher_dubai, (None, {}))[1].get("source") == "naukrigulf"),
     ]
     for label, ok in fresh_checks:
         failures += 0 if ok else 1
@@ -307,9 +307,9 @@ def run():
         ("...carries the raw employer display name",
          fresh_open_market.get(id_om_startup_sg, (None, {}))[1].get("employer") == "Some Random Singapore Startup Pte Ltd"),
         ("...tagged with market=Singapore", fresh_open_market.get(id_om_startup_sg, (None, {}))[1].get("market") == "Singapore"),
-        ("...li+bayt (cases #11/#11b) merged, sources retains both",
-         sorted(fresh_open_market.get(id_om_startup_sg, (None, {}))[1].get("sources", [])) == ["bayt", "li"]),
-        ("...canonical source is li (outranks bayt)",
+        ("...li+naukrigulf (cases #11/#11b) merged, sources retains both",
+         sorted(fresh_open_market.get(id_om_startup_sg, (None, {}))[1].get("sources", [])) == ["li", "naukrigulf"]),
+        ("...canonical source is li (outranks naukrigulf)",
          fresh_open_market.get(id_om_startup_sg, (None, {}))[1].get("source") == "li"),
         ("the UAE startup role (case #15, 'Dubai, UAE' — the abbreviated form) is keyed under its "
          "normalized employer text too", id_om_startup_uae in fresh_open_market),
@@ -330,10 +330,10 @@ def run():
         ("...carries the raw employer display name, same employer as #11/#11b but a distinct "
          "identity (different title)",
          fresh_open_market.get(id_om_startup_sg_below, (None, {}))[1].get("employer") == "Some Random Singapore Startup Pte Ltd"),
-        ("...tagged with source=indeed (case #12's own source, not merged with #11/#11b's li/bayt)",
+        ("...tagged with source=indeed (case #12's own source, not merged with #11/#11b's li/naukrigulf)",
          fresh_open_market.get(id_om_startup_sg_below, (None, {}))[1].get("source") == "indeed"),
         ("SG startup role's sponsorshipSignal is the union of li's (#11, no description) and "
-         "bayt's (#11b, three keywords) — canonical source is still li, signal isn't",
+         "naukrigulf's (#11b, three keywords) — canonical source is still li, signal isn't",
          fresh_open_market.get(id_om_startup_sg, (None, {}))[1].get("sponsorshipSignal") ==
          sorted(["relocation support", "international candidates", "global talent"])),
         ("UAE startup role (case #15) has no description at all -> sponsorshipSignal is []",
@@ -404,8 +404,8 @@ def run():
     canonical_checks = [
         ("30 canonical markets: 5 open market, 21 accepted but not searched, 4 recognised only (2026-12-10)",
          len(CANONICAL_MARKETS) == 30),
-        ("open market = the 5 priority markets in search order (2026-12-01; order SG, NL, UK, DE, MY 2026-12-02)",
-         SEARCHED_MARKETS == ["Singapore", "Netherlands", "United Kingdom", "Germany", "Malaysia"]),
+        ("job boards = SG, NL, UK, DE on LI and IN, plus the UAE on Naukrigulf (2026-12-21: Malaysia off the job boards)",
+         SEARCHED_MARKETS == ["Singapore", "Netherlands", "United Kingdom", "Germany", "United Arab Emirates"]),
         ("Australia, Canada and Ireland are talent-hub markets, not open market (2026-12-01)",
          all(m in CANONICAL_MARKETS and m not in SEARCHED_MARKETS for m in ("Australia", "Canada", "Ireland"))),
         ("a Toronto posting is Canada", market_for_location("Toronto, ON") == "Canada"),
@@ -413,8 +413,9 @@ def run():
         ("Singapore present (bare LOCATIONS entry, unchanged)", "Singapore" in CANONICAL_MARKETS),
         ("Germany present — never eligible for open market before the broadening round",
          "Germany" in CANONICAL_MARKETS),
-        ("Malaysia present (collapsed from 'Kuala Lumpur, Malaysia')", "Malaysia" in CANONICAL_MARKETS),
-        ("United Arab Emirates present exactly once (from the single remaining Dubai entry)",
+        ("Malaysia recognised but not searched on job boards (2026-12-21)",
+         "Malaysia" in CANONICAL_MARKETS and "Malaysia" not in SEARCHED_MARKETS),
+        ("United Arab Emirates present exactly once (searched on Naukrigulf)",
          CANONICAL_MARKETS.count("United Arab Emirates") == 1),
         ("Taiwan absent — cut in the 2026-09-24 location trim",
          "Taiwan" not in CANONICAL_MARKETS),
@@ -477,7 +478,7 @@ def run():
         "openMarket": {"roles": [
             {"employer": "Acme Singapore Pte Ltd", "market": "Singapore", "title": "Head of Product Design",
              "location": "Singapore", "url": "https://x.test/OM-OLD", "postedDate": _stale_last_seen,
-             "source": "bayt", "lastSeenAt": _stale_last_seen},
+             "source": "naukrigulf", "lastSeenAt": _stale_last_seen},
             {"employer": "Beta Netherlands BV", "market": "Netherlands", "title": "Staff Product Designer",
              "location": "Amsterdam, Netherlands", "url": "https://x.test/OM-KEEP", "postedDate": _recent_last_seen,
              "source": "li", "lastSeenAt": _recent_last_seen},
@@ -498,7 +499,7 @@ def run():
     om_roles_out = merged_snapshot["openMarket"]["roles"]
     merge_om_checks = [
         ("companies{} passed through untouched (no tracked-company fresh roles given)", merged_snapshot["companies"] == {}),
-        ("stale bayt role pruned past EXPIRY_DAYS", all(r["url"] != "https://x.test/OM-OLD" for r in om_roles_out)),
+        ("stale naukrigulf role pruned past EXPIRY_DAYS", all(r["url"] != "https://x.test/OM-OLD" for r in om_roles_out)),
         ("recent li role carried over even though not refreshed this run",
          any(r["url"] == "https://x.test/OM-KEEP" for r in om_roles_out)),
         ("this run's new role present", any(r["url"] == "https://x.test/OM-NEW" for r in om_roles_out)),
