@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T21:57:03.998Z",
+  "generatedAt": "2026-12-21T00:55:28.168Z",
   "companies": {
     "adyen": {
       "ok": true,
@@ -105,7 +105,7 @@
     },
     "kiwibank": {
       "ok": true,
-      "found": 7,
+      "found": 10,
       "roles": [
         {
           "title": "Senior Proposition Designer",
@@ -206,8 +206,22 @@
       ]
     },
     "bmw-group": {
-      "ok": false,
-      "error": "https://jobs.bmwgroup.com/search?q=design: page.evaluate: Execution context was destroyed, most likely because of a navigation"
+      "ok": true,
+      "found": 10,
+      "roles": [
+        {
+          "title": "Creative Director, Automotive Design",
+          "url": "https://jobs.bmwgroup.com/job/Creative-Director%2C-Automotive-Design/200580-en_US",
+          "location": "Santa Monica, CA, USA,",
+          "postedDate": null
+        },
+        {
+          "title": "Associate Director - New Business Design",
+          "url": "https://jobs.bmwgroup.com/job/Associate-Director-New-Business-Design/192470-en_US",
+          "location": "Santa Monica, CA, USA,",
+          "postedDate": null
+        }
+      ]
     },
     "google": {
       "ok": true,
@@ -516,7 +530,7 @@
     },
     "telenor": {
       "ok": true,
-      "found": 42,
+      "found": 41,
       "roles": []
     },
     "triodos-bank": {
@@ -545,12 +559,14 @@
       "roles": []
     },
     "hexagon": {
-      "ok": false,
-      "error": "https://hexagon.com/company/careers/job-listings: page.evaluate: Error: job search answered HTTP 403\n    at eval (eval at evaluate (:377:30), <anonymous>:7:28)\n    at async <anonymous>:388:23"
+      "ok": true,
+      "found": 70,
+      "roles": []
     },
     "natwest-group": {
-      "ok": false,
-      "error": "all 6 pages on jobs.natwestgroup.com: page blocked or unavailable (HTTP 403, page \"Just a moment...\")"
+      "ok": true,
+      "found": 0,
+      "roles": []
     },
     "klm": {
       "ok": false,
@@ -558,7 +574,7 @@
     },
     "goldman-sachs": {
       "ok": true,
-      "found": 60,
+      "found": 59,
       "roles": [
         {
           "title": "GBM - Public Dept-London-Vice President-UX Designer – Design the Future of Operations Internal Workflow Platforms",
@@ -617,8 +633,9 @@
       "roles": []
     },
     "vodafoneziggo": {
-      "ok": false,
-      "error": "all 6 pages on careers.vodafoneziggo.com: page.evaluate: Execution context was destroyed, most likely because of a navigation"
+      "ok": true,
+      "found": 28,
+      "roles": []
     },
     "odido": {
       "ok": true,
@@ -703,12 +720,20 @@
       ]
     },
     "rabobank": {
-      "ok": false,
-      "error": "https://rabobank.jobs/en/search/?q=design: page blocked or unavailable (HTTP 403, page \"\")"
+      "ok": true,
+      "found": 4,
+      "roles": [
+        {
+          "title": "Design Lead - Online Banking",
+          "url": "https://rabobank.jobs/en/job/design-lead-online-banking/JR_00146837/?",
+          "location": "Sydney, au",
+          "postedDate": null
+        }
+      ]
     },
     "optus": {
       "ok": true,
-      "found": 65,
+      "found": 64,
       "roles": []
     },
     "lloyds-banking-group": {
@@ -718,7 +743,7 @@
     },
     "siemens": {
       "ok": true,
-      "found": 16,
+      "found": 17,
       "roles": [
         {
           "title": "Account Technology Manager (ATM) - IC Design & Verification",
@@ -727,14 +752,14 @@
           "postedDate": null
         },
         {
-          "title": "Senior UX Designer",
-          "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/532403",
+          "title": "UX Designer",
+          "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/532941",
           "location": "Chennai, Tamil Nadu, India",
           "postedDate": null
         },
         {
-          "title": "UX Designer",
-          "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/532941",
+          "title": "Senior UX Designer",
+          "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/532403",
           "location": "Chennai, Tamil Nadu, India",
           "postedDate": null
         },
@@ -761,8 +786,9 @@
       "roles": []
     },
     "revolut": {
-      "ok": false,
-      "error": "https://www.revolut.com/careers/: page blocked or unavailable (HTTP 403, page \"Just a moment...\")"
+      "ok": true,
+      "found": 187,
+      "roles": []
     },
     "hyperoptic": {
       "ok": true,
