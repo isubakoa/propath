@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T19:43:11Z",
+  "generatedAt": "2026-12-21T22:38:57Z",
   "companies": {
     "adyen": {
       "roles": [
@@ -3280,7 +3280,7 @@
         "name": "VDAB",
         "country": "Belgium",
         "url": "https://www.vdab.be/vindeenjob/jobs/jobs-in-belgium",
-        "rows": 180,
+        "rows": 179,
         "pages": 14,
         "total": null,
         "error": null
@@ -3310,10 +3310,10 @@
         "name": "Workindenmark",
         "country": "Denmark",
         "url": "https://workindenmark.jobnet.dk/find-job",
-        "rows": 1773,
-        "pages": 18,
+        "rows": 1600,
+        "pages": 16,
         "total": 1773,
-        "error": null
+        "error": "page 17: HTTP 500"
       },
       {
         "id": "arbetsformedlingen",
@@ -3332,7 +3332,7 @@
         "url": "https://skane.com/live-work/international-house/stem-jobportal/",
         "rows": 229,
         "pages": 23,
-        "total": 223,
+        "total": 229,
         "error": null
       },
       {
@@ -3360,9 +3360,9 @@
         "name": "Hire Helsinki",
         "country": "Finland",
         "url": "https://www.myhelsinki.fi/hire-helsinki/",
-        "rows": 674,
+        "rows": 675,
         "pages": 14,
-        "total": 674,
+        "total": 675,
         "error": null
       },
       {
@@ -3370,9 +3370,9 @@
         "name": "Work in Finland",
         "country": "Finland",
         "url": "https://www.workinfinland.com/en/jobs",
-        "rows": 1186,
+        "rows": 1184,
         "pages": 12,
-        "total": 1186,
+        "total": 1184,
         "error": null
       },
       {
@@ -3410,7 +3410,7 @@
         "name": "Workforce Australia",
         "country": "Australia",
         "url": "https://www.workforceaustralia.gov.au/individuals/jobs/search",
-        "rows": 759,
+        "rows": 761,
         "pages": 12,
         "total": null,
         "error": null
@@ -3420,19 +3420,19 @@
         "name": "Job Bank",
         "country": "Canada",
         "url": "https://www.jobbank.gc.ca/jobsearch/jobsearch",
-        "rows": 59,
-        "pages": 8,
+        "rows": 4,
+        "pages": 1,
         "total": null,
-        "error": null
+        "error": "'product owner' page 1: HTTPSConnectionPool(host='www.jobbank.gc.ca', port=443): Read timed out. (read timeout=25)"
       },
       {
         "id": "jobsireland",
         "name": "JobsIreland",
         "country": "Ireland",
         "url": "https://jobsireland.ie/search-jobs",
-        "rows": 4344,
+        "rows": 4348,
         "pages": 5,
-        "total": 4344,
+        "total": 4348,
         "error": null
       },
       {
@@ -3440,7 +3440,7 @@
         "name": "GOV.UK Find a job",
         "country": "United Kingdom",
         "url": "https://www.jobs.service.gov.uk/jobs",
-        "rows": 232,
+        "rows": 234,
         "pages": 14,
         "total": null,
         "error": null
@@ -3470,5 +3470,5 @@
       "Bulgaria"
     ]
   },
-  "checkedAt": "2026-12-21T19:27:55Z"
+  "checkedAt": "2026-12-21T22:23:27Z"
 }
