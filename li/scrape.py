@@ -12,8 +12,7 @@ from datetime import datetime, timezone
 
 from companies import COMPANIES, ALIASES
 from match import build_index
-from roles import (ROLE_GROUPS, SEARCH_TERMS, SEARCHED_MARKETS, build_fresh_roles, load_snapshot, market_for_location, merge_and_prune,
-                   result_urls, write_snapshot)
+from roles import ROLE_GROUPS, SEARCH_TERMS, SEARCHED_MARKETS, build_fresh_roles, load_snapshot, merge_and_prune, result_urls, write_snapshot
 
 DATA_DIR = os.environ.get("PP_DATA_DIR") or os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "data")
 OUTPUT_PATH = os.path.normpath(os.path.join(DATA_DIR, "li-snapshot.json"))
@@ -26,21 +25,13 @@ LOCATIONS = [
     "Germany",
 ]
 
-NAUKRIGULF_LOCATIONS = ["Dubai"]
-
 
 def _canonical_market_name(location_entry):
     return location_entry.split(",")[-1].strip() if "," in location_entry else location_entry
 
 
-BOARD_MARKETS = {
-    "li": list(dict.fromkeys(_canonical_market_name(loc) for loc in LOCATIONS)),
-    "indeed": list(dict.fromkeys(_canonical_market_name(loc) for loc in LOCATIONS)),
-    "naukrigulf": list(dict.fromkeys(market_for_location(loc) for loc in NAUKRIGULF_LOCATIONS)),
-}
-
-assert list(dict.fromkeys(m for ms in BOARD_MARKETS.values() for m in ms)) == SEARCHED_MARKETS, \
-    "roles.SEARCHED_MARKETS must be the job boards' markets, in order"
+assert list(dict.fromkeys(_canonical_market_name(loc) for loc in LOCATIONS)) == SEARCHED_MARKETS, \
+    "roles.SEARCHED_MARKETS must be LOCATIONS collapsed to countries, in order"
 
 
 INDEED_COUNTRY = {
@@ -55,20 +46,6 @@ HOURS_OLD = 36
 
 PAUSE_BETWEEN_SEARCHES_SECONDS_MIN = 5
 PAUSE_BETWEEN_SEARCHES_SECONDS_MAX = 11
-
-BOARD_SOURCES = set(BOARD_MARKETS)
-
-NAUKRIGULF_SEARCH_URL = "https://www.naukrigulf.com/spapi/jobapi/search"
-NAUKRIGULF_HEADERS = {
-    "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36",
-    "Accept": "application/json",
-    "appid": "205",
-    "systemid": "2323",
-    "client-type": "desktop",
-}
-NAUKRIGULF_PAGE_SIZE = 30
-NAUKRIGULF_MAX_PAGES = 3
-NAUKRIGULF_DAYS_OLD = 14
 
 LI_PAUSE_SECONDS = (60, 90)
 LI_WINDOW_MARGIN_SECONDS = 3600
@@ -305,68 +282,6 @@ def run_indeed_searches(combos, debug=False, scrape_jobs=None, sleep=time.sleep)
                   "hoursOld": HOURS_OLD, "capped": capped, "cappedByMarket": capped_by_market}
 
 
-def naukrigulf_row(job):
-    url = str(job.get("JdURL") or "")
-    if url and not url.startswith("http"):
-        url = "https://www.naukrigulf.com/" + url.lstrip("/")
-    try:
-        posted = datetime.fromtimestamp(int(job.get("LatestPostedDate")), timezone.utc).strftime("%Y-%m-%d")
-    except (TypeError, ValueError):
-        posted = None
-    return {"job_url": url, "company": (job.get("Company") or {}).get("Name") or "", "title": job.get("Designation") or "",
-            "location": job.get("Location") or "", "date_posted": posted, "description": job.get("jobInfo") or ""}
-
-
-def run_naukrigulf_searches(terms, get=None, sleep=time.sleep, now=time.time, debug=False):
-    if get is None:
-        import requests
-
-        session = requests.Session()
-        session.headers.update(NAUKRIGULF_HEADERS)
-        get = session.get
-
-    oldest = datetime.fromtimestamp(now() - NAUKRIGULF_DAYS_OLD * 86400, timezone.utc).strftime("%Y-%m-%d")
-    combos = [(term, loc) for loc in NAUKRIGULF_LOCATIONS for term in terms]
-    rows, failed, requests_made, older = [], 0, 0, 0
-    errors = []
-    for i, (term, location) in enumerate(combos):
-        if i:
-            sleep(random.uniform(PAUSE_BETWEEN_SEARCHES_SECONDS_MIN, PAUSE_BETWEEN_SEARCHES_SECONDS_MAX))
-        try:
-            for page in range(1, NAUKRIGULF_MAX_PAGES + 1):
-                if page > 1:
-                    sleep(random.uniform(PAUSE_BETWEEN_SEARCHES_SECONDS_MIN, PAUSE_BETWEEN_SEARCHES_SECONDS_MAX))
-                requests_made += 1
-                resp = get(NAUKRIGULF_SEARCH_URL, params={
-                    "Keywords": term, "Location": location.lower(), "Limit": NAUKRIGULF_PAGE_SIZE,
-                    "Offset": (page - 1) * NAUKRIGULF_PAGE_SIZE, "pageNo": page, "breadcrumb": 1,
-                }, timeout=30)
-                if resp.status_code != 200:
-                    raise RuntimeError(f"HTTP {resp.status_code}")
-                data = resp.json()
-                jobs = [j.get("Job") or {} for j in data.get("Jobs") or []]
-                for job in jobs:
-                    row = naukrigulf_row(job)
-                    if location.lower() not in row["location"].lower():
-                        continue
-                    if not row["date_posted"] or row["date_posted"] < oldest:
-                        older += 1
-                        continue
-                    rows.append(("naukrigulf", row))
-                if len(jobs) < NAUKRIGULF_PAGE_SIZE or page * NAUKRIGULF_PAGE_SIZE >= int(data.get("TotalJobsCount") or 0):
-                    break
-            if debug:
-                print(f"[scrape] searched (naukrigulf): {term!r} @ {location!r}", file=sys.stderr)
-        except Exception as e:
-            failed += 1
-            errors.append(f"{type(e).__name__}: {e}"[:120])
-            print(f"[scrape] naukrigulf search failed ({term!r} @ {location!r}): {type(e).__name__}: {e}", file=sys.stderr)
-    print(f"[scrape] naukrigulf: {len(combos) - failed} of {len(combos)} searches ok, {requests_made} requests, "
-          f"{len(rows)} results from the last {NAUKRIGULF_DAYS_OLD} days", file=sys.stderr)
-    return rows, {"searches": len(combos), "failed": failed, "requests": requests_made, "rows": len(rows),
-                  "daysOld": NAUKRIGULF_DAYS_OLD, "where": list(NAUKRIGULF_LOCATIONS), "lastError": errors[-1] if errors else None}
-
-
 @contextmanager
 def snapshot_lock(path=OUTPUT_PATH):
     with open(f"{path}.lock", "w") as lock:
@@ -380,7 +295,7 @@ def merge_rows_into(existing, rows, debug=False, counts=None):
     fresh_roles, fresh_open_market_roles = build_fresh_roles(rows, index, today_iso, debug=debug, markets=SEARCHED_MARKETS)
     merge_stats = {}
     snapshot = merge_and_prune(existing, fresh_roles, today_iso, fresh_open_market_roles=fresh_open_market_roles,
-                               debug=debug, keep_sources=BOARD_SOURCES, seen_urls=result_urls(rows),
+                               debug=debug, keep_sources={"li", "indeed", "bayt"}, seen_urls=result_urls(rows),
                                stats_out=merge_stats, markets=SEARCHED_MARKETS)
     if counts is not None:
         counts.update(found=len(rows), relevant=len(fresh_roles) + len(fresh_open_market_roles), new=merge_stats.get("added", 0))
@@ -394,7 +309,6 @@ def merge_rows_into(existing, rows, debug=False, counts=None):
 def market_fields():
     return {
         "searchedMarkets": list(SEARCHED_MARKETS),
-        "boardMarkets": {k: list(v) for k, v in BOARD_MARKETS.items()},
         "searchTerms": list(SEARCH_TERMS),
     }
 
@@ -410,22 +324,18 @@ def trickle_settings():
             "groups": [[p.strip('"') for p in g.split(" OR ")] for g in li_keyword_groups()]}
 
 
-def run_indeed_all(every_hours, debug=False, scrape=None, naukrigulf=None):
+def run_indeed_all(every_hours, debug=False, scrape=None):
     combos = all_combos()
     print(f"[scrape] Indeed: all {len(LOCATIONS)} markets ({', '.join(LOCATIONS)}) x {len(SEARCH_TERMS)} terms = "
-          f"{len(combos)} searches; Naukrigulf: {len(SEARCH_TERMS)} terms in {', '.join(NAUKRIGULF_LOCATIONS)}. "
-          f"LinkedIn runs separately, one search at a time.")
+          f"{len(combos)} searches. LinkedIn runs separately, one search at a time.")
     checked_at = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
     indeed_rows, indeed_health = (scrape or run_indeed_searches)(combos, debug=debug)
-    ng_rows, ng_health = (naukrigulf or run_naukrigulf_searches)(SEARCH_TERMS, debug=debug)
-    print(f"[scrape] {len(indeed_rows)} raw Indeed results, {len(ng_rows)} raw Naukrigulf results this run")
+    print(f"[scrape] {len(indeed_rows)} raw Indeed results this run")
     with snapshot_lock():
         existing = load_snapshot(OUTPUT_PATH)
-        indeed_counts, ng_counts = {}, {}
-        snapshot = merge_rows_into(existing, indeed_rows, debug=debug, counts=indeed_counts)
-        snapshot = merge_rows_into(snapshot, ng_rows, debug=debug, counts=ng_counts)
-        indeed_health.update(relevant=indeed_counts["relevant"], new=indeed_counts["new"])
-        ng_health.update(relevant=ng_counts["relevant"], new=ng_counts["new"])
+        counts = {}
+        snapshot = merge_rows_into(existing, indeed_rows, debug=debug, counts=counts)
+        indeed_health.update(relevant=counts["relevant"], new=counts["new"])
         om = snapshot["openMarket"]
         for key in ("fullCycleHours", "prioritySweepHours", "priorityMarkets", "unsearchedMarkets"):
             om.pop(key, None)
@@ -438,14 +348,13 @@ def run_indeed_all(every_hours, debug=False, scrape=None, naukrigulf=None):
             "liEveryHours": trickle_round_hours(),
         })
         health = dict(om.get("sourceHealth") or {})
-        health.update({"checkedAt": checked_at, "indeed": indeed_health, "naukrigulf": ng_health})
+        health.update({"checkedAt": checked_at, "indeed": indeed_health})
         om["sourceHealth"] = health
         if debug:
             print(f"[debug] {len(om['roles'])} open-market roles — not written (--debug mode)", file=sys.stderr)
             return snapshot
         write_snapshot(OUTPUT_PATH, snapshot)
-    print(f"[scrape] Indeed this run: {indeed_counts['found']} found, {indeed_counts['relevant']} relevant, {indeed_counts['new']} new to the list")
-    print(f"[scrape] Naukrigulf this run: {ng_counts['found']} found, {ng_counts['relevant']} relevant, {ng_counts['new']} new to the list")
+    print(f"[scrape] Indeed this run: {counts['found']} found, {counts['relevant']} relevant, {counts['new']} new to the list")
     print(f"[scrape] wrote {OUTPUT_PATH}: {len(snapshot['openMarket']['roles'])} open-market roles")
     return snapshot
 
@@ -632,22 +541,21 @@ def main():
     combos_this_run = all_combos()
     print(f"[scrape] LI: {len(li_searches())} searches ({len(LOCATIONS)} markets x keyword groups), every run. "
           f"Indeed: all {len(combos_this_run)} searches ({len(SEARCH_TERMS)} terms x {len(LOCATIONS)} markets: "
-          f"{', '.join(LOCATIONS)}), every run. Naukrigulf: {len(SEARCH_TERMS)} terms in {', '.join(NAUKRIGULF_LOCATIONS)}, every run; LI up to {LI_MAX_REQUESTS_PER_RUN} requests")
+          f"{', '.join(LOCATIONS)}), every run; LI up to {LI_MAX_REQUESTS_PER_RUN} requests")
 
     index = build_index(COMPANIES, ALIASES)
     checked_at = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
     with ThreadPoolExecutor(max_workers=1) as pool:
         li_job = pool.submit(run_li, existing.get("liCoverage"))
         indeed_rows, indeed_health = run_indeed_searches(combos_this_run, debug=debug)
-        ng_rows, ng_health = run_naukrigulf_searches(SEARCH_TERMS, debug=debug)
         li_rows, coverage, li_health, li_log = li_job.result()
-    rows = li_rows + indeed_rows + ng_rows
-    print(f"[scrape] {len(rows)} raw results this run ({len(li_rows)} li, {len(indeed_rows)} indeed, {len(ng_rows)} naukrigulf)")
+    rows = li_rows + indeed_rows
+    print(f"[scrape] {len(rows)} raw results this run ({len(li_rows)} li, {len(indeed_rows)} indeed)")
 
     today_iso = datetime.now(timezone.utc).strftime("%Y-%m-%d")
     fresh_roles, fresh_open_market_roles = build_fresh_roles(rows, index, today_iso, debug=debug, markets=SEARCHED_MARKETS)
     snapshot = merge_and_prune(existing, fresh_roles, today_iso, fresh_open_market_roles=fresh_open_market_roles,
-                               debug=debug, keep_sources=BOARD_SOURCES, seen_urls=result_urls(rows),
+                               debug=debug, keep_sources={"li", "indeed", "bayt"}, seen_urls=result_urls(rows),
                                markets=SEARCHED_MARKETS)
     snapshot["liCoverage"] = coverage
     snapshot["liLastRun"] = li_log
@@ -655,15 +563,15 @@ def main():
     snapshot["liHistory"] = (history + [{"at": checked_at, **li_health}])[-LI_HISTORY_RUNS:]
     run_gap = observed_run_gap_hours(snapshot["liHistory"])
 
-    snapshot["openMarket"].update(market_fields())
     snapshot["openMarket"].update({
+        "searchedMarkets": list(SEARCHED_MARKETS),
+        "searchTerms": list(SEARCH_TERMS),
         "runEveryHours": round(run_gap, 1),
         "liEveryHours": round(math.ceil(li_health["searches"] / LI_MAX_REQUESTS_PER_RUN) * run_gap),
         "sourceHealth": {
             "checkedAt": checked_at,
             "li": li_health,
             "indeed": indeed_health,
-            "naukrigulf": ng_health,
         },
     })
 
