@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-21T14:27:34.922Z",
+  "generatedAt": "2026-12-21T22:46:43.365Z",
   "companies": {
     "adyen": {
       "ok": true,
-      "found": 8,
+      "found": 9,
       "roles": []
     },
     "klarna": {
       "ok": true,
-      "found": 96,
+      "found": 95,
       "roles": []
     },
     "atlassian": {
@@ -245,12 +245,6 @@
           "postedDate": null
         },
         {
-          "title": "UX Designer, YouTube Creator Ads",
-          "url": "https://www.google.com/about/careers/applications/jobs/results/100996523508015814-ux-designer-youtube-creator-ads?q=UX",
-          "location": "",
-          "postedDate": null
-        },
-        {
           "title": "Senior UX Designer, YouTube Creators Monetization",
           "url": "https://www.google.com/about/careers/applications/jobs/results/130812464575980230-senior-ux-designer-youtube-creators-monetization?q=UX",
           "location": "",
@@ -275,12 +269,6 @@
           "postedDate": null
         },
         {
-          "title": "Senior UX Designer, Google Images, Search",
-          "url": "https://www.google.com/about/careers/applications/jobs/results/125916404795744966-senior-ux-designer-google-images-search?q=UX",
-          "location": "",
-          "postedDate": null
-        },
-        {
           "title": "Senior UX Researcher, Retail Ads",
           "url": "https://www.google.com/about/careers/applications/jobs/results/79935463103570630-senior-ux-researcher-retail-ads?q=UX",
           "location": "",
@@ -289,18 +277,6 @@
         {
           "title": "Senior UX Designer, Chrome Agents",
           "url": "https://www.google.com/about/careers/applications/jobs/results/134765303367115462-senior-ux-designer-chrome-agents?q=UX",
-          "location": "",
-          "postedDate": null
-        },
-        {
-          "title": "Staff UX Researcher, Mixed Methods",
-          "url": "https://www.google.com/about/careers/applications/jobs/results/121343312597525190-staff-ux-researcher-mixed-methods?q=UX",
-          "location": "",
-          "postedDate": null
-        },
-        {
-          "title": "Senior UX Designer, Agentic Seller Experiences",
-          "url": "https://www.google.com/about/careers/applications/jobs/results/139610822119695046-senior-ux-designer-agentic-seller-experiences?q=UX",
           "location": "",
           "postedDate": null
         },
@@ -327,12 +303,36 @@
           "url": "https://www.google.com/about/careers/applications/jobs/results/76851938578047686-senior-ux-researcher-youtube-shorts-ads?q=UX",
           "location": "",
           "postedDate": null
+        },
+        {
+          "title": "Staff UX Researcher, Search Ads",
+          "url": "https://www.google.com/about/careers/applications/jobs/results/101442229444190918-staff-ux-researcher-search-ads?q=UX",
+          "location": "",
+          "postedDate": null
+        },
+        {
+          "title": "Senior UX Program Manager, Google Pay India",
+          "url": "https://www.google.com/about/careers/applications/jobs/results/81690146222547654-senior-ux-program-manager-google-pay-india?q=UX",
+          "location": "",
+          "postedDate": null
+        },
+        {
+          "title": "Senior Staff UX Designer, Search App Foundations",
+          "url": "https://www.google.com/about/careers/applications/jobs/results/111554990861886150-senior-staff-ux-designer-search-app-foundations?q=UX",
+          "location": "",
+          "postedDate": null
+        },
+        {
+          "title": "Senior UX Writer and Content Designer",
+          "url": "https://www.google.com/about/careers/applications/jobs/results/137588574349337286-senior-ux-writer-and-content-designer?q=UX",
+          "location": "",
+          "postedDate": null
         }
       ]
     },
     "ericsson": {
       "ok": true,
-      "found": 19,
+      "found": 17,
       "roles": [
         {
           "title": "Manager of System Design Team 1",
@@ -347,24 +347,6 @@
           "postedDate": null
         },
         {
-          "title": "New Grad-Board Power Design-BJ",
-          "url": "https://jobs.ericsson.com/careers/job/563121777172791?domain=ericsson.com",
-          "location": "Beijing, China",
-          "postedDate": null
-        },
-        {
-          "title": "Radio Unit Design Lead",
-          "url": "https://jobs.ericsson.com/careers/job/563121777152640?domain=ericsson.com",
-          "location": "Yokohama, Japan",
-          "postedDate": null
-        },
-        {
-          "title": "Mobile Networks E2E Design and Optimization RAN Core Specialist",
-          "url": "https://jobs.ericsson.com/careers/job/563121777570604?domain=ericsson.com",
-          "location": "Madrid, Spain",
-          "postedDate": null
-        },
-        {
           "title": "Radio HW Design Power Amplifier",
           "url": "https://jobs.ericsson.com/careers/job/563121777705308?domain=ericsson.com",
           "location": "Yokohama, Japan",
@@ -374,36 +356,12 @@
     },
     "vodafone": {
       "ok": true,
-      "found": 18,
+      "found": 19,
       "roles": [
-        {
-          "title": "Secure by Design Manager",
-          "url": "https://jobs.vodafone.com/careers/job/563018698117127?domain=vodafone.com",
-          "location": "Lisbon, Portugal",
-          "postedDate": null
-        },
         {
           "title": "Praktikant Innovation Garage mit Schwerpunkt IoT Backend Development & Design (m/w/d) in Düsseldorf",
           "url": "https://jobs.vodafone.com/careers/job/563018687652949?domain=vodafone.com",
           "location": "Düsseldorf, Germany",
-          "postedDate": null
-        },
-        {
-          "title": "GTM Design Manager",
-          "url": "https://jobs.vodafone.com/careers/job/563018697959954?domain=vodafone.com",
-          "location": "Madrid, Spain",
-          "postedDate": null
-        },
-        {
-          "title": "VodafoneThree - Organisation Design and Transformation Manager",
-          "url": "https://jobs.vodafone.com/careers/job/563018698507620?domain=vodafone.com",
-          "location": "London, United Kingdom; Newbury, United Kingdom",
-          "postedDate": null
-        },
-        {
-          "title": "Secure by Design Ops (Network Security Risk Management)",
-          "url": "https://jobs.vodafone.com/careers/job/563018698419262?domain=vodafone.com",
-          "location": "Pune, India",
           "postedDate": null
         },
         {
@@ -413,33 +371,33 @@
           "postedDate": null
         },
         {
+          "title": "VodafoneThree - Organisation Design and Transformation Manager",
+          "url": "https://jobs.vodafone.com/careers/job/563018698507606?domain=vodafone.com",
+          "location": "London, United Kingdom",
+          "postedDate": null
+        },
+        {
+          "title": "VodafoneThree - Technical Design Authority",
+          "url": "https://jobs.vodafone.com/careers/job/563018698560523?domain=vodafone.com",
+          "location": "Farnborough, United Kingdom; Newbury, United Kingdom",
+          "postedDate": null
+        },
+        {
           "title": "Secure by Design Manager Telecom Networks",
           "url": "https://jobs.vodafone.com/careers/job/563018698373038?domain=vodafone.com",
           "location": "Lisbon, Portugal",
           "postedDate": null
         },
         {
-          "title": "VodafoneThree - Fixed Network Lead Design Authority",
-          "url": "https://jobs.vodafone.com/careers/job/563018698416005?domain=vodafone.com",
-          "location": "Newbury, United Kingdom",
+          "title": "GTM Design Manager",
+          "url": "https://jobs.vodafone.com/careers/job/563018697959954?domain=vodafone.com",
+          "location": "Madrid, Spain",
           "postedDate": null
         },
         {
-          "title": "Senior Manager Secure by Design - CIS",
-          "url": "https://jobs.vodafone.com/careers/job/563018698580021?domain=vodafone.com",
-          "location": "Flexible Location",
-          "postedDate": null
-        },
-        {
-          "title": "Senior Manager - Secure by Design - CIS - VOIS",
-          "url": "https://jobs.vodafone.com/careers/job/563018698178807?domain=vodafone.com",
-          "location": "Pune, India",
-          "postedDate": null
-        },
-        {
-          "title": "Secure by Design Solution Expert",
-          "url": "https://jobs.vodafone.com/careers/job/563018698421674?domain=vodafone.com",
-          "location": "Pune, India",
+          "title": "VodafoneThree - Solution Design Authority (SD-WAN)",
+          "url": "https://jobs.vodafone.com/careers/job/563018698091320?domain=vodafone.com",
+          "location": "",
           "postedDate": null
         }
       ]
@@ -470,12 +428,6 @@
           "title": "Director, Product Design",
           "url": "https://www.metacareers.com/profile/job_details/1590981789387161",
           "location": "San Francisco, United States",
-          "postedDate": null
-        },
-        {
-          "title": "Product Design Prototyper, Human Interface",
-          "url": "https://www.metacareers.com/profile/job_details/29440839905500455",
-          "location": "Burlingame, United States; New York, United States; Seattle, United States",
           "postedDate": null
         },
         {
@@ -559,7 +511,7 @@
     },
     "telenor": {
       "ok": true,
-      "found": 44,
+      "found": 43,
       "roles": []
     },
     "triodos-bank": {
@@ -569,12 +521,12 @@
     },
     "backbase": {
       "ok": true,
-      "found": 45,
+      "found": 44,
       "roles": []
     },
     "euronext": {
       "ok": true,
-      "found": 107,
+      "found": 106,
       "roles": []
     },
     "nn-group": {
@@ -637,12 +589,12 @@
     },
     "transavia": {
       "ok": true,
-      "found": 19,
+      "found": 18,
       "roles": []
     },
     "vanderlande": {
       "ok": true,
-      "found": 221,
+      "found": 220,
       "roles": []
     },
     "tomtom": {
@@ -679,7 +631,7 @@
     },
     "sky": {
       "ok": true,
-      "found": 18,
+      "found": 17,
       "roles": [
         {
           "title": "Senior Product Designer",
@@ -708,12 +660,6 @@
         {
           "title": "Senior UI Designer",
           "url": "https://careers.sky.com/jobs/t-R0060025",
-          "location": "London",
-          "postedDate": null
-        },
-        {
-          "title": "Manager, Organisation Design & Transformation",
-          "url": "https://careers.sky.com/jobs/t-R0060184",
           "location": "London",
           "postedDate": null
         },
@@ -768,7 +714,7 @@
     },
     "optus": {
       "ok": true,
-      "found": 63,
+      "found": 61,
       "roles": []
     },
     "lloyds-banking-group": {
@@ -780,12 +726,6 @@
       "ok": true,
       "found": 17,
       "roles": [
-        {
-          "title": "Electrical Designer(Draftsman)",
-          "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/532397",
-          "location": "Gurugram, Haryana, India",
-          "postedDate": null
-        },
         {
           "title": "UX Designer",
           "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/532941",
@@ -826,7 +766,7 @@
     },
     "hyperoptic": {
       "ok": true,
-      "found": 4,
+      "found": 3,
       "roles": []
     },
     "mercari": {
