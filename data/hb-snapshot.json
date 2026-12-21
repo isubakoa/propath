@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T10:03:48Z",
+  "generatedAt": "2026-12-21T19:43:11Z",
   "companies": {
     "adyen": {
       "roles": [
@@ -432,7 +432,7 @@
         {
           "title": "Web designer",
           "location": "Sylvan Lake, Canada",
-          "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50782511;jsessionid=2109B0C554A7460681230084EF1A766B.jobsearch74",
+          "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50782511;jsessionid=A234D97FA3F69213C7BC906AF87DB52F.jobsearch75",
           "postedDate": "2026-11-22",
           "source": "jobbank",
           "sources": [
@@ -841,6 +841,48 @@
         "lastSeenAt": "2026-12-21"
       },
       {
+        "employer": "Lumion",
+        "market": "Netherlands",
+        "title": "Senior Product Designer",
+        "location": "Sassenheim, Netherlands",
+        "url": "https://uxwork.nl/en/job/seniorproductdesigner-lumion_4506/",
+        "postedDate": "2026-12-21",
+        "source": "uxwork",
+        "sources": [
+          "uxwork"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-12-21"
+      },
+      {
+        "employer": "Flexport",
+        "market": "Netherlands",
+        "title": "Senior Product Designer",
+        "location": "Amsterdam, Netherlands",
+        "url": "https://uxwork.nl/en/job/seniorproductdesigner-flexport_4504/",
+        "postedDate": "2026-12-21",
+        "source": "uxwork",
+        "sources": [
+          "uxwork"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-12-21"
+      },
+      {
+        "employer": "JobBusters Aktiebolag",
+        "market": "Sweden",
+        "title": "UX Designer",
+        "location": "Stockholm, Sweden",
+        "url": "https://arbetsformedlingen.se/platsbanken/annonser/31885072",
+        "postedDate": "2026-12-21",
+        "source": "arbetsformedlingen",
+        "sources": [
+          "arbetsformedlingen"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-12-21"
+      },
+      {
         "employer": "de.indeed.com",
         "market": "Germany",
         "title": "UI/UX Designer:in / Art Director:in Screendesign (m/w/d)",
@@ -916,7 +958,7 @@
         "market": "Canada",
         "title": "product designer",
         "location": "Toronto, Canada",
-        "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50941847;jsessionid=9C09689F3AC31015D6D1A79923520C94.jobsearch74",
+        "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50941847;jsessionid=1A02FBD374796990D3D24514E60720BF.jobsearch76",
         "postedDate": "2026-12-17",
         "source": "jobbank",
         "sources": [
@@ -1676,7 +1718,7 @@
         "market": "Canada",
         "title": "product designer",
         "location": "Saanichton, Canada",
-        "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50855613;jsessionid=9C09689F3AC31015D6D1A79923520C94.jobsearch74",
+        "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50855613;jsessionid=1A02FBD374796990D3D24514E60720BF.jobsearch76",
         "postedDate": "2026-12-03",
         "source": "jobbank",
         "sources": [
@@ -1804,7 +1846,7 @@
         "market": "Canada",
         "title": "product designer",
         "location": "Onward Willow, Canada",
-        "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50915175;jsessionid=9C09689F3AC31015D6D1A79923520C94.jobsearch74",
+        "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50915175;jsessionid=A234D97FA3F69213C7BC906AF87DB52F.jobsearch75",
         "postedDate": "2026-11-28",
         "source": "jobbank",
         "sources": [
@@ -2484,7 +2526,7 @@
         "market": "Canada",
         "title": "product designer",
         "location": "Wingham, Canada",
-        "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50307941;jsessionid=9C09689F3AC31015D6D1A79923520C94.jobsearch74",
+        "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50307941;jsessionid=A234D97FA3F69213C7BC906AF87DB52F.jobsearch75",
         "postedDate": "2026-09-17",
         "source": "jobbank",
         "sources": [
@@ -3168,7 +3210,7 @@
         "name": "Work in South Holland",
         "country": "Netherlands",
         "url": "https://jobs.workinsouthholland.nl/jobs",
-        "rows": 635,
+        "rows": 631,
         "pages": 47,
         "total": null,
         "error": null
@@ -3188,8 +3230,8 @@
         "name": "Make it in the North",
         "country": "Netherlands",
         "url": "https://www.makeitinthenorth.nl/jobs/",
-        "rows": 126,
-        "pages": 12,
+        "rows": 141,
+        "pages": 13,
         "total": null,
         "error": null
       },
@@ -3208,7 +3250,7 @@
         "name": "UX Work",
         "country": "Netherlands",
         "url": "https://uxwork.nl/en/jobs/",
-        "rows": 75,
+        "rows": 72,
         "pages": 14,
         "total": null,
         "error": null
@@ -3238,7 +3280,7 @@
         "name": "VDAB",
         "country": "Belgium",
         "url": "https://www.vdab.be/vindeenjob/jobs/jobs-in-belgium",
-        "rows": 179,
+        "rows": 180,
         "pages": 14,
         "total": null,
         "error": null
@@ -3258,9 +3300,9 @@
         "name": "Work in Austria",
         "country": "Austria",
         "url": "https://www.workinaustria.com/en/employees/jobs",
-        "rows": 944,
+        "rows": 939,
         "pages": 10,
-        "total": 944,
+        "total": 939,
         "error": null
       },
       {
@@ -3268,17 +3310,17 @@
         "name": "Workindenmark",
         "country": "Denmark",
         "url": "https://workindenmark.jobnet.dk/find-job",
-        "rows": 1300,
-        "pages": 13,
-        "total": 1735,
-        "error": "page 14: HTTP 500"
+        "rows": 1773,
+        "pages": 18,
+        "total": 1773,
+        "error": null
       },
       {
         "id": "arbetsformedlingen",
         "name": "Arbetsf\u00f6rmedlingen",
         "country": "Sweden",
         "url": "https://arbetsformedlingen.se/platsbanken",
-        "rows": 376,
+        "rows": 380,
         "pages": 10,
         "total": null,
         "error": null
@@ -3288,7 +3330,7 @@
         "name": "Sk\u00e5ne STEM jobs",
         "country": "Sweden",
         "url": "https://skane.com/live-work/international-house/stem-jobportal/",
-        "rows": 223,
+        "rows": 229,
         "pages": 23,
         "total": 223,
         "error": null
@@ -3308,7 +3350,7 @@
         "name": "NAV arbeidsplassen",
         "country": "Norway",
         "url": "https://arbeidsplassen.nav.no/stillinger?v=6&workLanguage=Engelsk",
-        "rows": 322,
+        "rows": 325,
         "pages": 21,
         "total": null,
         "error": null
@@ -3318,9 +3360,9 @@
         "name": "Hire Helsinki",
         "country": "Finland",
         "url": "https://www.myhelsinki.fi/hire-helsinki/",
-        "rows": 663,
+        "rows": 674,
         "pages": 14,
-        "total": 663,
+        "total": 674,
         "error": null
       },
       {
@@ -3328,9 +3370,9 @@
         "name": "Work in Finland",
         "country": "Finland",
         "url": "https://www.workinfinland.com/en/jobs",
-        "rows": 1168,
+        "rows": 1186,
         "pages": 12,
-        "total": 1168,
+        "total": 1186,
         "error": null
       },
       {
@@ -3338,8 +3380,8 @@
         "name": "Work in Estonia",
         "country": "Estonia",
         "url": "https://workinestonia.com/job/",
-        "rows": 278,
-        "pages": 25,
+        "rows": 260,
+        "pages": 23,
         "total": null,
         "error": null
       },
@@ -3348,9 +3390,9 @@
         "name": "Work in Lithuania",
         "country": "Lithuania",
         "url": "https://jobs.workinlithuania.com/",
-        "rows": 219,
+        "rows": 228,
         "pages": 19,
-        "total": 219,
+        "total": 228,
         "error": null
       },
       {
@@ -3368,7 +3410,7 @@
         "name": "Workforce Australia",
         "country": "Australia",
         "url": "https://www.workforceaustralia.gov.au/individuals/jobs/search",
-        "rows": 765,
+        "rows": 759,
         "pages": 12,
         "total": null,
         "error": null
@@ -3378,19 +3420,19 @@
         "name": "Job Bank",
         "country": "Canada",
         "url": "https://www.jobbank.gc.ca/jobsearch/jobsearch",
-        "rows": 9,
-        "pages": 6,
+        "rows": 59,
+        "pages": 8,
         "total": null,
-        "error": "'service designer' page 1: HTTPSConnectionPool(host='www.jobbank.gc.ca', port=443): Read timed out. (read timeout=25)"
+        "error": null
       },
       {
         "id": "jobsireland",
         "name": "JobsIreland",
         "country": "Ireland",
         "url": "https://jobsireland.ie/search-jobs",
-        "rows": 4202,
+        "rows": 4344,
         "pages": 5,
-        "total": 4202,
+        "total": 4344,
         "error": null
       },
       {
@@ -3398,7 +3440,7 @@
         "name": "GOV.UK Find a job",
         "country": "United Kingdom",
         "url": "https://www.jobs.service.gov.uk/jobs",
-        "rows": 229,
+        "rows": 232,
         "pages": 14,
         "total": null,
         "error": null
@@ -3428,5 +3470,5 @@
       "Bulgaria"
     ]
   },
-  "checkedAt": "2026-12-21T09:48:59Z"
+  "checkedAt": "2026-12-21T19:27:55Z"
 }
