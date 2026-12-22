@@ -20,6 +20,7 @@ import hire_helsinki
 import job_bank
 import jobs_ireland
 import jobsplus
+import make_it_in_germany
 import make_it_in_munich
 import make_it_in_the_north
 import nav
@@ -361,7 +362,7 @@ rows, health = gothenburg.read(sleep=NO_SLEEP, search=no_answer)
 check("missing search answer reported", health["error"], "'product manager' page 1: Timeout 30000ms exceeded")
 
 print("-- registry, switches, markets --")
-check("25 hubs", len(HUB_IDS), 25)
+check("26 hubs", len(HUB_IDS), 26)
 check("every hub's country is a market", all(h["country"] in CANONICAL_MARKETS for h in HUBS), True)
 HUB_ONLY = ("Finland", "Estonia", "Austria", "Denmark", "Sweden", "Norway", "Belgium", "Luxembourg", "Lithuania", "Malta",
             "France", "Spain", "Portugal", "Switzerland", "Cyprus", "Latvia", "Hungary", "Bulgaria")
@@ -443,6 +444,35 @@ check("offset paging", [c[2]["params"]["offset"] for c in http.calls if c[2]["pa
 check("only English ads kept", len(rows), 60)
 check("row", (rows[0]["location"], rows[1]["location"], rows[0]["date_posted"], rows[0]["company"]),
       ("Solna, Sweden", "Stockholm, Sweden", "2026-11-25", "Legora AB"))
+
+print("-- Make it in Germany (BA job board) --")
+
+
+def ba_answer(method, url, kw):
+    p = kw["params"]
+    if p["was"] == "blocked":
+        return Resp(403)
+    if p["was"] != "ux designer":
+        return Resp(200, {"maxErgebnisse": 0, "page": 1, "size": 100})
+    jobs = [{"stellenangebotsTitel": f"UI / UX Designer (m/w/d) {(p['page'] - 1) * 100 + i}", "firma": "Celonis SE",
+             "referenznummer": f"10000-{(p['page'] - 1) * 100 + i}-S", "datumErsteVeroeffentlichung": "2026-12-15",
+             "stellenlokationen": [{"adresse": {"ort": "München" if i else None, "land": "DEUTSCHLAND"}}]}
+            for i in range(100 if p["page"] == 1 else 7)] + [{"stellenangebotsTitel": "No ref"}]
+    return Resp(200, {"ergebnisliste": jobs, "maxErgebnisse": 107, "page": p["page"], "size": 100})
+
+
+http = FakeHttp(ba_answer)
+rows, health = make_it_in_germany.read(http=http, sleep=NO_SLEEP)
+ux_calls = [c[2] for c in http.calls if c[2]["params"]["was"] == "ux designer"]
+check("pages until the total", [c["params"]["page"] for c in ux_calls], [1, 2])
+check("API key, work offers, last 14 days", (ux_calls[0]["headers"]["X-API-Key"], ux_calls[0]["params"]["angebotsart"],
+                                              ux_calls[0]["params"]["veroeffentlichtseit"]), ("jobboerse-jobsuche", 1, 14))
+check("rows without a reference number skipped", len(rows), 107)
+check("row", (rows[1]["job_url"], rows[1]["company"], rows[1]["location"], rows[0]["location"], rows[1]["date_posted"]),
+      ("https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1-S", "Celonis SE", "München, Germany", "Germany", "2026-12-15"))
+check("an empty search is not an error", health["error"], None)
+rows, health = make_it_in_germany.read(http=FakeHttp(lambda m, u, kw: Resp(403)), sleep=NO_SLEEP)
+check("a refused search is reported", health["error"], "'product manager' page 1: HTTP 403")
 
 print("-- NAV arbeidsplassen --")
 

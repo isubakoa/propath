@@ -10,6 +10,7 @@ import hire_helsinki
 import job_bank
 import jobs_ireland
 import jobsplus
+import make_it_in_germany
 import make_it_in_munich
 import make_it_in_the_north
 import nav
@@ -45,6 +46,8 @@ HUBS = [
      "url": "https://talent.berlin/jobs", "read": talent_berlin.read},
     {"id": "makeitinmunich", "name": "Make it in Munich", "country": "Germany",
      "url": "https://www.make-it-in-munich.com/munich-job-board/", "read": make_it_in_munich.read},
+    {"id": "makeitingermany", "name": "Make it in Germany", "country": "Germany",
+     "url": "https://www.make-it-in-germany.com/en/working-in-germany/job-listings", "read": make_it_in_germany.read},
     {"id": "vdab", "name": "VDAB", "country": "Belgium",
      "url": "https://www.vdab.be/vindeenjob/jobs/jobs-in-belgium", "read": vdab.read},
     {"id": "workinluxembourg", "name": "Work in Luxembourg", "country": "Luxembourg",
