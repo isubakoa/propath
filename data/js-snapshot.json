@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T18:41:48.211Z",
+  "generatedAt": "2026-12-22T23:24:47.757Z",
   "companies": {
     "adyen": {
       "ok": true,
@@ -57,7 +57,7 @@
     },
     "national-australia-bank-nab": {
       "ok": true,
-      "found": 18,
+      "found": 19,
       "roles": []
     },
     "abn-amro": {
@@ -293,14 +293,14 @@
           "postedDate": null
         },
         {
-          "title": "Senior UX Researcher, YouTube Shorts Ads",
-          "url": "https://www.google.com/about/careers/applications/jobs/results/76851938578047686-senior-ux-researcher-youtube-shorts-ads?q=UX",
+          "title": "Staff UX Researcher, Search Ads",
+          "url": "https://www.google.com/about/careers/applications/jobs/results/101442229444190918-staff-ux-researcher-search-ads?q=UX",
           "location": "",
           "postedDate": null
         },
         {
-          "title": "Staff UX Researcher, Search Ads",
-          "url": "https://www.google.com/about/careers/applications/jobs/results/101442229444190918-staff-ux-researcher-search-ads?q=UX",
+          "title": "Senior UX Researcher, YouTube Shorts Ads",
+          "url": "https://www.google.com/about/careers/applications/jobs/results/76851938578047686-senior-ux-researcher-youtube-shorts-ads?q=UX",
           "location": "",
           "postedDate": null
         },
@@ -351,6 +351,12 @@
           "url": "https://jobs.ericsson.com/careers/job/563121777705308?domain=ericsson.com",
           "location": "Yokohama, Japan",
           "postedDate": null
+        },
+        {
+          "title": "CAD Design Enablement TPM",
+          "url": "https://jobs.ericsson.com/careers/job/563121777484574?domain=ericsson.com",
+          "location": "Austin, United States",
+          "postedDate": null
         }
       ]
     },
@@ -365,21 +371,9 @@
           "postedDate": null
         },
         {
-          "title": "VodafoneThree - Solution Design Authority (SD-WAN)",
-          "url": "https://jobs.vodafone.com/careers/job/563018698091320?domain=vodafone.com",
-          "location": "",
-          "postedDate": null
-        },
-        {
-          "title": "Senior Manager - Secure by Design - CIS - VOIS",
-          "url": "https://jobs.vodafone.com/careers/job/563018698178807?domain=vodafone.com",
-          "location": "Pune, India",
-          "postedDate": null
-        },
-        {
-          "title": "Secure by Design Solution Expert",
-          "url": "https://jobs.vodafone.com/careers/job/563018698421674?domain=vodafone.com",
-          "location": "Pune, India",
+          "title": "VodafoneThree - Technical Design Authority",
+          "url": "https://jobs.vodafone.com/careers/job/563018698560523?domain=vodafone.com",
+          "location": "Farnborough, United Kingdom; Newbury, United Kingdom",
           "postedDate": null
         },
         {
@@ -389,21 +383,33 @@
           "postedDate": null
         },
         {
-          "title": "Secure by Design Manager Telecom Networks",
-          "url": "https://jobs.vodafone.com/careers/job/563018698373038?domain=vodafone.com",
-          "location": "Lisbon, Portugal",
-          "postedDate": null
-        },
-        {
-          "title": "VodafoneThree - Fixed Network Lead Design Authority",
-          "url": "https://jobs.vodafone.com/careers/job/563018698416005?domain=vodafone.com",
-          "location": "Newbury, United Kingdom",
+          "title": "Secure by Design Solution Expert",
+          "url": "https://jobs.vodafone.com/careers/job/563018698421674?domain=vodafone.com",
+          "location": "Pune, India",
           "postedDate": null
         },
         {
           "title": "GTM Design Manager",
           "url": "https://jobs.vodafone.com/careers/job/563018697959954?domain=vodafone.com",
           "location": "Madrid, Spain",
+          "postedDate": null
+        },
+        {
+          "title": "VodafoneThree - Organisation Design and Transformation Manager",
+          "url": "https://jobs.vodafone.com/careers/job/563018698507620?domain=vodafone.com",
+          "location": "London, United Kingdom; Newbury, United Kingdom",
+          "postedDate": null
+        },
+        {
+          "title": "VodafoneThree - Solution Design Authority (SD-WAN)",
+          "url": "https://jobs.vodafone.com/careers/job/563018698091320?domain=vodafone.com",
+          "location": "",
+          "postedDate": null
+        },
+        {
+          "title": "Specialist: Fibre Optic Design & Plannin",
+          "url": "https://jobs.vodafone.com/careers/job/563018698007839?domain=vodafone.com",
+          "location": "DSM, Tanzania",
           "postedDate": null
         }
       ]
@@ -479,15 +485,15 @@
           "postedDate": null
         },
         {
-          "title": "International Office Design & Utility Lead - Vice President",
-          "url": "https://citi.eightfold.ai/careers/job/859038663684?domain=citi.com",
-          "location": "Mumbai, India",
-          "postedDate": null
-        },
-        {
           "title": "Design Lead: Multimedia",
           "url": "https://citi.eightfold.ai/careers/job/859037414561?domain=citi.com",
           "location": "Schaumburg, United States; Irving, United States; New Castle, United States",
+          "postedDate": null
+        },
+        {
+          "title": "International Office Design & Utility Lead - Vice President",
+          "url": "https://citi.eightfold.ai/careers/job/859038663684?domain=citi.com",
+          "location": "Mumbai, India",
           "postedDate": null
         },
         {
@@ -526,7 +532,7 @@
     },
     "euronext": {
       "ok": true,
-      "found": 109,
+      "found": 108,
       "roles": []
     },
     "nn-group": {
@@ -540,8 +546,9 @@
       "roles": []
     },
     "hexagon": {
-      "ok": false,
-      "error": "https://hexagon.com/company/careers/job-listings: page.evaluate: Error: job search answered HTTP 403\n    at eval (eval at evaluate (:377:30), <anonymous>:7:28)\n    at async <anonymous>:388:23"
+      "ok": true,
+      "found": 70,
+      "roles": []
     },
     "natwest-group": {
       "ok": false,
@@ -615,12 +622,20 @@
     },
     "bunq": {
       "ok": true,
-      "found": 19,
+      "found": 20,
       "roles": []
     },
     "vodafoneziggo": {
-      "ok": false,
-      "error": "all 6 pages on careers.vodafoneziggo.com: page.evaluate: Execution context was destroyed, most likely because of a navigation"
+      "ok": true,
+      "found": 28,
+      "roles": [
+        {
+          "title": "Medior UX Strateeg",
+          "url": "https://careers.vodafoneziggo.com/vacatures/medior-ux-strateeg-7061",
+          "location": "Utrecht, Netherlands",
+          "postedDate": null
+        }
+      ]
     },
     "odido": {
       "ok": true,
@@ -644,14 +659,14 @@
           "postedDate": null
         },
         {
-          "title": "Senior Content Designer, AI-First (FTC)",
-          "url": "https://careers.sky.com/jobs/t-R0061207",
+          "title": "Senior Product Designer, AI-First (FTC)",
+          "url": "https://careers.sky.com/jobs/t-R0061205",
           "location": "London",
           "postedDate": null
         },
         {
-          "title": "Senior Product Designer, AI-First (FTC)",
-          "url": "https://careers.sky.com/jobs/t-R0061205",
+          "title": "Senior Content Designer, AI-First (FTC)",
+          "url": "https://careers.sky.com/jobs/t-R0061207",
           "location": "London",
           "postedDate": null
         },
@@ -734,8 +749,14 @@
     },
     "siemens": {
       "ok": true,
-      "found": 17,
+      "found": 16,
       "roles": [
+        {
+          "title": "Senior UX Designer",
+          "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/532403",
+          "location": "Chennai, Tamil Nadu, India",
+          "postedDate": null
+        },
         {
           "title": "UX Designer",
           "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/532941",
@@ -743,9 +764,9 @@
           "postedDate": null
         },
         {
-          "title": "Senior UX Designer",
-          "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/532403",
-          "location": "Chennai, Tamil Nadu, India",
+          "title": "R&D Mechanical Designer",
+          "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/528324",
+          "location": "Sibiu, Sibiu, Romania",
           "postedDate": null
         },
         {
@@ -781,7 +802,7 @@
     },
     "mercari": {
       "ok": true,
-      "found": 137,
+      "found": 141,
       "roles": [
         {
           "title": "Senior UX Researcher- Mercari Marketplace (Commerce New Service)",
