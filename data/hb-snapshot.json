@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T08:11:20Z",
+  "generatedAt": "2026-12-23T15:59:20Z",
   "companies": {
     "adyen": {
       "roles": [
@@ -954,7 +954,7 @@
       {
         "employer": "Bayer AG Pharmaceuticals",
         "market": "Germany",
-        "title": "Regional UX Lead EMEA",
+        "title": "Regional UX Lead EMEA (m,f,d)",
         "location": "Barcelona, Germany",
         "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12708-1667002-1-S",
         "postedDate": "2026-12-22",
@@ -1265,7 +1265,7 @@
         "market": "Canada",
         "title": "product designer",
         "location": "Toronto, Canada",
-        "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50941847;jsessionid=5B0F7148CE66B5F0DD15F4A6D3A49561.jobsearch76",
+        "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50941847;jsessionid=A1ECF367C8DBB5EDA44D19FC01800758.jobsearch75",
         "postedDate": "2026-12-17",
         "source": "jobbank",
         "sources": [
@@ -2109,7 +2109,7 @@
         "market": "Canada",
         "title": "product designer",
         "location": "Saanichton, Canada",
-        "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50855613;jsessionid=A36F1339BAE367A48135FC53B0B40134.jobsearch76",
+        "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50855613;jsessionid=99D3DD45B92302A49F59EF78522599FE.jobsearch74",
         "postedDate": "2026-12-03",
         "source": "jobbank",
         "sources": [
@@ -2251,7 +2251,7 @@
         "market": "Canada",
         "title": "product designer",
         "location": "Onward Willow, Canada",
-        "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50973852;jsessionid=A36F1339BAE367A48135FC53B0B40134.jobsearch76",
+        "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50973852;jsessionid=99D3DD45B92302A49F59EF78522599FE.jobsearch74",
         "postedDate": "2026-11-28",
         "source": "jobbank",
         "sources": [
@@ -2945,7 +2945,7 @@
         "market": "Canada",
         "title": "product designer",
         "location": "Wingham, Canada",
-        "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50307941;jsessionid=A36F1339BAE367A48135FC53B0B40134.jobsearch76",
+        "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50307941;jsessionid=99D3DD45B92302A49F59EF78522599FE.jobsearch74",
         "postedDate": "2026-09-17",
         "source": "jobbank",
         "sources": [
@@ -3657,7 +3657,7 @@
         "name": "Work in South Holland",
         "country": "Netherlands",
         "url": "https://jobs.workinsouthholland.nl/jobs",
-        "rows": 607,
+        "rows": 620,
         "pages": 46,
         "total": null,
         "error": null
@@ -3677,7 +3677,7 @@
         "name": "Make it in the North",
         "country": "Netherlands",
         "url": "https://www.makeitinthenorth.nl/jobs/",
-        "rows": 143,
+        "rows": 147,
         "pages": 14,
         "total": null,
         "error": null
@@ -3687,9 +3687,9 @@
         "name": "Twente Jobportal",
         "country": "Netherlands",
         "url": "https://twente.com/en/job-portal/",
-        "rows": 3511,
-        "pages": 37,
-        "total": 3511,
+        "rows": 3576,
+        "pages": 38,
+        "total": 3576,
         "error": null
       },
       {
@@ -3698,7 +3698,7 @@
         "country": "Netherlands",
         "url": "https://uxwork.nl/en/jobs/",
         "rows": 73,
-        "pages": 13,
+        "pages": 14,
         "total": null,
         "error": null
       },
@@ -3727,7 +3727,7 @@
         "name": "Make it in Germany",
         "country": "Germany",
         "url": "https://www.make-it-in-germany.com/en/working-in-germany/job-listings",
-        "rows": 510,
+        "rows": 535,
         "pages": 12,
         "total": null,
         "error": null
@@ -3737,7 +3737,7 @@
         "name": "VDAB",
         "country": "Belgium",
         "url": "https://www.vdab.be/vindeenjob/jobs/jobs-in-belgium",
-        "rows": 178,
+        "rows": 177,
         "pages": 14,
         "total": null,
         "error": null
@@ -3757,9 +3757,9 @@
         "name": "Work in Austria",
         "country": "Austria",
         "url": "https://www.workinaustria.com/en/employees/jobs",
-        "rows": 905,
+        "rows": 909,
         "pages": 10,
-        "total": 905,
+        "total": 909,
         "error": null
       },
       {
@@ -3767,9 +3767,9 @@
         "name": "Workindenmark",
         "country": "Denmark",
         "url": "https://workindenmark.jobnet.dk/find-job",
-        "rows": 1875,
+        "rows": 1870,
         "pages": 19,
-        "total": 1875,
+        "total": 1870,
         "error": null
       },
       {
@@ -3777,8 +3777,8 @@
         "name": "Arbetsf\u00f6rmedlingen",
         "country": "Sweden",
         "url": "https://arbetsformedlingen.se/platsbanken",
-        "rows": 381,
-        "pages": 10,
+        "rows": 386,
+        "pages": 11,
         "total": null,
         "error": null
       },
@@ -3787,9 +3787,9 @@
         "name": "Sk\u00e5ne STEM jobs",
         "country": "Sweden",
         "url": "https://skane.com/live-work/international-house/stem-jobportal/",
-        "rows": 224,
+        "rows": 226,
         "pages": 23,
-        "total": 228,
+        "total": 224,
         "error": null
       },
       {
@@ -3807,7 +3807,7 @@
         "name": "NAV arbeidsplassen",
         "country": "Norway",
         "url": "https://arbeidsplassen.nav.no/stillinger?v=6&workLanguage=Engelsk",
-        "rows": 321,
+        "rows": 328,
         "pages": 21,
         "total": null,
         "error": null
@@ -3817,9 +3817,9 @@
         "name": "Hire Helsinki",
         "country": "Finland",
         "url": "https://www.myhelsinki.fi/hire-helsinki/",
-        "rows": 685,
-        "pages": 14,
-        "total": 685,
+        "rows": 702,
+        "pages": 15,
+        "total": 702,
         "error": null
       },
       {
@@ -3827,9 +3827,9 @@
         "name": "Work in Finland",
         "country": "Finland",
         "url": "https://www.workinfinland.com/en/jobs",
-        "rows": 1209,
+        "rows": 1238,
         "pages": 13,
-        "total": 1209,
+        "total": 1238,
         "error": null
       },
       {
@@ -3837,7 +3837,7 @@
         "name": "Work in Estonia",
         "country": "Estonia",
         "url": "https://workinestonia.com/job/",
-        "rows": 305,
+        "rows": 303,
         "pages": 27,
         "total": null,
         "error": null
@@ -3857,7 +3857,7 @@
         "name": "Jobsplus",
         "country": "Malta",
         "url": "https://jobsplus.gov.mt/vacancy",
-        "rows": 16,
+        "rows": 17,
         "pages": 4,
         "total": null,
         "error": null
@@ -3867,7 +3867,7 @@
         "name": "Workforce Australia",
         "country": "Australia",
         "url": "https://www.workforceaustralia.gov.au/individuals/jobs/search",
-        "rows": 757,
+        "rows": 765,
         "pages": 12,
         "total": null,
         "error": null
@@ -3887,9 +3887,9 @@
         "name": "JobsIreland",
         "country": "Ireland",
         "url": "https://jobsireland.ie/search-jobs",
-        "rows": 4511,
+        "rows": 4611,
         "pages": 5,
-        "total": 4511,
+        "total": 4611,
         "error": null
       },
       {
@@ -3897,7 +3897,7 @@
         "name": "GOV.UK Find a job",
         "country": "United Kingdom",
         "url": "https://www.jobs.service.gov.uk/jobs",
-        "rows": 236,
+        "rows": 242,
         "pages": 14,
         "total": null,
         "error": null
@@ -3927,5 +3927,5 @@
       "Bulgaria"
     ]
   },
-  "checkedAt": "2026-12-23T07:56:50Z"
+  "checkedAt": "2026-12-23T15:45:03Z"
 }
