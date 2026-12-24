@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T01:37:15Z",
+  "generatedAt": "2026-12-24T08:06:53Z",
   "companies": {
     "adyen": {
       "roles": [
@@ -94,7 +94,7 @@
             "uxwork"
           ],
           "sponsorshipSignal": [],
-          "lastSeenAt": "2026-12-23"
+          "lastSeenAt": "2026-12-24"
         }
       ]
     },
@@ -172,7 +172,7 @@
             "uxwork"
           ],
           "sponsorshipSignal": [],
-          "lastSeenAt": "2026-12-23"
+          "lastSeenAt": "2026-12-24"
         },
         {
           "title": "Senior Usability Designer",
@@ -203,7 +203,7 @@
           "title": "Usability Designer",
           "location": "Eindhoven, Netherlands",
           "url": "https://www.careers.philips.com/na/en/job/596151",
-          "postedDate": "2026-12-13",
+          "postedDate": "2026-12-17",
           "source": "welcometonl",
           "sources": [
             "welcometonl",
@@ -301,7 +301,7 @@
           "title": "Senior Product Manager, Google Design Platform (Product Owner)",
           "location": "Munich, Germany",
           "url": "https://europa.eu/eures/portal/jv-se/jv-details/MTc0ODYtNzk1NzgxMzU3ODMxODcxNDItUyAx?jvDisplayLanguage=de",
-          "postedDate": "2026-12-23",
+          "postedDate": "2026-12-24",
           "source": "makeitinmunich",
           "sources": [
             "makeitinmunich"
@@ -313,7 +313,7 @@
           "title": "Senior UX Designer, Chrome",
           "location": "Bavaria, Germany",
           "url": "https://www.adzuna.de/details/5923540742",
-          "postedDate": "2026-12-23",
+          "postedDate": "2026-12-24",
           "source": "makeitinmunich",
           "sources": [
             "makeitinmunich"
@@ -329,7 +329,7 @@
           "title": "Praktikant UX/UI Design f\u00fcr interne Applikationen (w/m/x)",
           "location": "Bavaria, Germany",
           "url": "https://www.jobstairs.de/stellenangebot-praktikant-uxui-design-fuer-interne-applikationen-wmx-bmw-ag-80809-muenchen--2427388.html",
-          "postedDate": "2026-12-23",
+          "postedDate": "2026-12-24",
           "source": "makeitinmunich",
           "sources": [
             "makeitinmunich"
@@ -341,7 +341,7 @@
           "title": "Werkstudent UI/UX-Validierung und E/E-Funktionsabsicherung (w/m/x)",
           "location": "Munich, Germany",
           "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12462-1662556-1-S",
-          "postedDate": "2026-12-23",
+          "postedDate": "2026-12-24",
           "source": "makeitinmunich",
           "sources": [
             "makeitinmunich"
@@ -353,7 +353,7 @@
           "title": "Praktikant Creative Technologist im UX/UI- und Interaction Design (w/m/x)",
           "location": "Bavaria, Germany",
           "url": "https://www.jobstairs.de/stellenangebot-praktikant-creative-technologist-im-uxui-und-interaction-design-wmx-bmw-ag-80809-muenchen--2435423.html",
-          "postedDate": "2026-12-23",
+          "postedDate": "2026-12-24",
           "source": "makeitinmunich",
           "sources": [
             "makeitinmunich"
@@ -369,7 +369,7 @@
           "title": "Senior UX/UI Designer - Online Banking (all genders) - Inklusiver Job",
           "location": "Bavaria, Germany",
           "url": "https://www.adzuna.de/details/5921753378",
-          "postedDate": "2026-12-23",
+          "postedDate": "2026-12-24",
           "source": "makeitinmunich",
           "sources": [
             "makeitinmunich"
@@ -401,7 +401,7 @@
           "title": "Praktikum im Bereich UI/UX - Design",
           "location": "Munich, Germany",
           "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/15986-REF302332S-014b7e3-S",
-          "postedDate": "2026-12-23",
+          "postedDate": "2026-12-24",
           "source": "makeitinmunich",
           "sources": [
             "makeitinmunich"
@@ -527,7 +527,7 @@
             "uxwork"
           ],
           "sponsorshipSignal": [],
-          "lastSeenAt": "2026-12-23"
+          "lastSeenAt": "2026-12-24"
         }
       ]
     },
@@ -543,7 +543,7 @@
             "uxwork"
           ],
           "sponsorshipSignal": [],
-          "lastSeenAt": "2026-12-23"
+          "lastSeenAt": "2026-12-24"
         }
       ]
     },
@@ -559,7 +559,7 @@
             "uxwork"
           ],
           "sponsorshipSignal": [],
-          "lastSeenAt": "2026-12-23"
+          "lastSeenAt": "2026-12-24"
         }
       ]
     },
@@ -575,7 +575,7 @@
             "uxwork"
           ],
           "sponsorshipSignal": [],
-          "lastSeenAt": "2026-12-23"
+          "lastSeenAt": "2026-12-24"
         }
       ]
     },
@@ -647,8 +647,9 @@
           "location": "Rotterdam, Netherlands",
           "url": "https://nl.linkedin.com/jobs/view/team-manager-solution-design-at-kpn-4503500751",
           "postedDate": "2026-12-23",
-          "source": "southholland",
+          "source": "welcometonl",
           "sources": [
+            "welcometonl",
             "southholland"
           ],
           "sponsorshipSignal": [],
@@ -659,6 +660,244 @@
   },
   "openMarket": {
     "roles": [
+      {
+        "employer": "MVST GmbH",
+        "market": "Germany",
+        "title": "UX/UI Product Designer (m/f/d)",
+        "location": "Munich, Germany",
+        "url": "https://www.stepstone.de/stellenangebote--ux-ui-product-designer-m-f-d-80802-muenchen-mvst-gmbh--14838345-inline.html?cid=partner_jobnet___Y&adjust_t=1bbth7ql_1bjy99sm&adjust_campaign=partner_jobnet___Y",
+        "postedDate": "2026-12-24",
+        "source": "makeitinmunich",
+        "sources": [
+          "makeitinmunich"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-12-24"
+      },
+      {
+        "employer": "HappyOps",
+        "market": "Germany",
+        "title": "Senior UX & Interaction Designer (m/w/d) | Industrial Software | Teilzeit",
+        "location": "Bavaria, Germany",
+        "url": "https://join.com/companies/happyops/14354897-senior-ux-und-interaction-designer-m-w-d-oder-industrial-software-oder-teilzeit?pid=a13795120131dbe48464",
+        "postedDate": "2026-12-24",
+        "source": "makeitinmunich",
+        "sources": [
+          "makeitinmunich"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-12-24"
+      },
+      {
+        "employer": "Quantum-Systems",
+        "market": "Germany",
+        "title": "UX/UI Designer (m/f/d)",
+        "location": "Bavaria, Germany",
+        "url": "https://career.quantum-systems.com/l/en/o/uxui-designer-mfd?source=Indeed",
+        "postedDate": "2026-12-24",
+        "source": "makeitinmunich",
+        "sources": [
+          "makeitinmunich"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-12-24"
+      },
+      {
+        "employer": "dental bauer GmbH",
+        "market": "Germany",
+        "title": "Senior UX-Designer (m/w/d) - befristet als Elternzeitvertretung (in Teilzeit mit mind. 50% m\u00f6glich)",
+        "location": "Bavaria, Germany",
+        "url": "https://jobs.bnn.de/jobs/SDE-133095/Senior_UX_Designer_(m_w_d)_befristet_als_Elternze?ModuleUrl=__F4WZF__%2FSagsProxy%2FGetJobOffer%2FSDE-133095",
+        "postedDate": "2026-12-24",
+        "source": "makeitinmunich",
+        "sources": [
+          "makeitinmunich"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-12-24"
+      },
+      {
+        "employer": "Sthree Germany",
+        "market": "Germany",
+        "title": "UX/UI Consultant (m/w/d)",
+        "location": "Bavaria, Germany",
+        "url": "https://www.adzuna.de/details/5926636619",
+        "postedDate": "2026-12-24",
+        "source": "makeitinmunich",
+        "sources": [
+          "makeitinmunich"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-12-24"
+      },
+      {
+        "employer": "Atruvia AG",
+        "market": "Germany",
+        "title": "Werkstudent UX/UI Design - Banking Apps (m/w/d)",
+        "location": "Bavaria, Germany",
+        "url": "https://www.adzuna.de/details/5912842639",
+        "postedDate": "2026-12-24",
+        "source": "makeitinmunich",
+        "sources": [
+          "makeitinmunich"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-12-24"
+      },
+      {
+        "employer": "Twentyfour Industries",
+        "market": "Germany",
+        "title": "(Senior) UX Designer",
+        "location": "Bavaria, Germany",
+        "url": "https://www.adzuna.de/details/5903845585",
+        "postedDate": "2026-12-24",
+        "source": "makeitinmunich",
+        "sources": [
+          "makeitinmunich"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-12-24"
+      },
+      {
+        "employer": "Cobe",
+        "market": "Germany",
+        "title": "(Parental leave cover) Senior UX Researcher/Designer (m/w/d)",
+        "location": "Bavaria, Germany",
+        "url": "https://www.adzuna.de/details/5904067827",
+        "postedDate": "2026-12-24",
+        "source": "makeitinmunich",
+        "sources": [
+          "makeitinmunich"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-12-24"
+      },
+      {
+        "employer": "de.indeed.com",
+        "market": "Germany",
+        "title": "UX / UI Designer",
+        "location": "Bavaria, Germany",
+        "url": "https://apply.workable.com/j/EA48AAD78A",
+        "postedDate": "2026-12-24",
+        "source": "makeitinmunich",
+        "sources": [
+          "makeitinmunich"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-12-24"
+      },
+      {
+        "employer": "SANOVIO GmbH",
+        "market": "Germany",
+        "title": "UX Designer",
+        "location": "Bavaria, Germany",
+        "url": "https://www.stepstone.de/stellenangebote--ux-designer-muenchen-sanovio-gmbh--14861026-inline.html?cid=partner_jobnet___Y&adjust_t=1bbth7ql_1bjy99sm&adjust_campaign=partner_jobnet___Y",
+        "postedDate": "2026-12-24",
+        "source": "makeitinmunich",
+        "sources": [
+          "makeitinmunich"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-12-24"
+      },
+      {
+        "employer": "DEERSTREET-EXPERIENCE GMBH",
+        "market": "Germany",
+        "title": "UX/UI Design Praktikum (Werkstudent/Pflichtpraktikant) (m/w/d)",
+        "location": "Bavaria, Germany",
+        "url": "https://www.stepstone.de/stellenangebote--ux-ui-design-praktikum-werkstudent-pflichtpraktikant-m-w-d-munich-deerstreet-experience-gmbh--12669438-inline.html?cid=partner_jobnet___Y&adjust_t=1bbth7ql_1bjy99sm&adjust_campaign=partner_jobnet___Y",
+        "postedDate": "2026-12-24",
+        "source": "makeitinmunich",
+        "sources": [
+          "makeitinmunich"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-12-24"
+      },
+      {
+        "employer": "RLE INTERNATIONAL Group",
+        "market": "Germany",
+        "title": "Softwareentwickler (m/w/d) User Experience UX/UI (Softwareentwickler/in)",
+        "location": "Munich, Germany",
+        "url": "https://europa.eu/eures/portal/jv-se/jv-details/MTIyODgtNTAyMjMxMjgwMi1TIDE?jvDisplayLanguage=de",
+        "postedDate": "2026-12-24",
+        "source": "makeitinmunich",
+        "sources": [
+          "makeitinmunich"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-12-24"
+      },
+      {
+        "employer": "BridgingIT GmbH",
+        "market": "Germany",
+        "title": "(Senior) UX Designer (w|m|d) (UX-Designer/in)",
+        "location": "Bavaria, Germany",
+        "url": "https://europa.eu/eures/portal/jv-se/jv-details/MTU4MzUtMDAwOTAzMDA0NTkwMDItUyAx?jvDisplayLanguage=de",
+        "postedDate": "2026-12-24",
+        "source": "makeitinmunich",
+        "sources": [
+          "makeitinmunich"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-12-24"
+      },
+      {
+        "employer": "Reev",
+        "market": "Germany",
+        "title": "WerkstudentIn UX / UI Design (all genders)",
+        "location": "Munich, Germany",
+        "url": "https://t.gohiring.com/h/6f4cf4d3e8b65ded53694f9adc89b586562211b466384c95c310e940efb35ab1?source=Indeed",
+        "postedDate": "2026-12-24",
+        "source": "makeitinmunich",
+        "sources": [
+          "makeitinmunich"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-12-24"
+      },
+      {
+        "employer": "Lebensversicherung von 1871 a. G.",
+        "market": "Germany",
+        "title": "UX-Designer (m/w/d) befristet f\u00fcr 2 Jahre",
+        "location": "Bavaria, Germany",
+        "url": "https://www.stepstone.de/stellenangebote--ux-designer-m-w-d-befristet-fuer-2-jahre-muenchen-lebensversicherung-von-1871-a-g--14932524-inline.html?cid=partner_jobnet___Y&adjust_t=1bbth7ql_1bjy99sm&adjust_campaign=partner_jobnet___Y",
+        "postedDate": "2026-12-24",
+        "source": "makeitinmunich",
+        "sources": [
+          "makeitinmunich"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-12-24"
+      },
+      {
+        "employer": "Deloitte GmbH",
+        "market": "Germany",
+        "title": "Product Designer (UX/UI) - AI & Digital Products (m/w/d)",
+        "location": "D\u00fcsseldorf, Germany",
+        "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/15794-472078_50635-1-S",
+        "postedDate": "2026-12-24",
+        "source": "makeitingermany",
+        "sources": [
+          "makeitingermany"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-12-24"
+      },
+      {
+        "employer": "Str\u00f6er SE & Co. KGaA",
+        "market": "Germany",
+        "title": "Senior UX Designer (m/w/d)",
+        "location": "M\u00fcnchen, Germany",
+        "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/19533-991868469-S",
+        "postedDate": "2026-12-24",
+        "source": "makeitingermany",
+        "sources": [
+          "makeitingermany"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-12-24"
+      },
       {
         "employer": "Talentus",
         "market": "Belgium",
@@ -674,207 +913,11 @@
         "lastSeenAt": "2026-12-24"
       },
       {
-        "employer": "MVST GmbH",
-        "market": "Germany",
-        "title": "UX/UI Product Designer (m/f/d)",
-        "location": "Munich, Germany",
-        "url": "https://www.stepstone.de/stellenangebote--ux-ui-product-designer-m-f-d-80802-muenchen-mvst-gmbh--14838345-inline.html?cid=partner_jobnet___Y&adjust_t=1bbth7ql_1bjy99sm&adjust_campaign=partner_jobnet___Y",
-        "postedDate": "2026-12-23",
-        "source": "makeitinmunich",
-        "sources": [
-          "makeitinmunich"
-        ],
-        "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-24"
-      },
-      {
-        "employer": "HappyOps",
-        "market": "Germany",
-        "title": "Senior UX & Interaction Designer (m/w/d) | Industrial Software | Teilzeit",
-        "location": "Bavaria, Germany",
-        "url": "https://join.com/companies/happyops/14354897-senior-ux-und-interaction-designer-m-w-d-oder-industrial-software-oder-teilzeit?pid=a13795120131dbe48464",
-        "postedDate": "2026-12-23",
-        "source": "makeitinmunich",
-        "sources": [
-          "makeitinmunich"
-        ],
-        "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-24"
-      },
-      {
-        "employer": "Quantum-Systems",
-        "market": "Germany",
-        "title": "UX/UI Designer (m/f/d)",
-        "location": "Bavaria, Germany",
-        "url": "https://career.quantum-systems.com/l/en/o/uxui-designer-mfd?source=Indeed",
-        "postedDate": "2026-12-23",
-        "source": "makeitinmunich",
-        "sources": [
-          "makeitinmunich"
-        ],
-        "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-24"
-      },
-      {
-        "employer": "dental bauer GmbH",
-        "market": "Germany",
-        "title": "Senior UX-Designer (m/w/d) - befristet als Elternzeitvertretung (in Teilzeit mit mind. 50% m\u00f6glich)",
-        "location": "Bavaria, Germany",
-        "url": "https://jobs.bnn.de/jobs/SDE-133095/Senior_UX_Designer_(m_w_d)_befristet_als_Elternze?ModuleUrl=__F4WZF__%2FSagsProxy%2FGetJobOffer%2FSDE-133095",
-        "postedDate": "2026-12-23",
-        "source": "makeitinmunich",
-        "sources": [
-          "makeitinmunich"
-        ],
-        "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-24"
-      },
-      {
-        "employer": "Sthree Germany",
-        "market": "Germany",
-        "title": "UX/UI Consultant (m/w/d)",
-        "location": "Bavaria, Germany",
-        "url": "https://www.adzuna.de/details/5926636619",
-        "postedDate": "2026-12-23",
-        "source": "makeitinmunich",
-        "sources": [
-          "makeitinmunich"
-        ],
-        "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-24"
-      },
-      {
-        "employer": "Atruvia AG",
-        "market": "Germany",
-        "title": "Werkstudent UX/UI Design - Banking Apps (m/w/d)",
-        "location": "Bavaria, Germany",
-        "url": "https://www.adzuna.de/details/5912842639",
-        "postedDate": "2026-12-23",
-        "source": "makeitinmunich",
-        "sources": [
-          "makeitinmunich"
-        ],
-        "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-24"
-      },
-      {
-        "employer": "Twentyfour Industries",
-        "market": "Germany",
-        "title": "(Senior) UX Designer",
-        "location": "Bavaria, Germany",
-        "url": "https://www.adzuna.de/details/5903845585",
-        "postedDate": "2026-12-23",
-        "source": "makeitinmunich",
-        "sources": [
-          "makeitinmunich"
-        ],
-        "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-24"
-      },
-      {
-        "employer": "Cobe",
-        "market": "Germany",
-        "title": "(Parental leave cover) Senior UX Researcher/Designer (m/w/d)",
-        "location": "Bavaria, Germany",
-        "url": "https://www.adzuna.de/details/5904067827",
-        "postedDate": "2026-12-23",
-        "source": "makeitinmunich",
-        "sources": [
-          "makeitinmunich"
-        ],
-        "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-24"
-      },
-      {
         "employer": "]init[ AG",
         "market": "Germany",
         "title": "Senior UI/UX Designer (all genders)",
         "location": "Bavaria, Germany",
         "url": "https://www.adzuna.de/details/5894542932",
-        "postedDate": "2026-12-23",
-        "source": "makeitinmunich",
-        "sources": [
-          "makeitinmunich"
-        ],
-        "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-24"
-      },
-      {
-        "employer": "de.indeed.com",
-        "market": "Germany",
-        "title": "UX / UI Designer",
-        "location": "Bavaria, Germany",
-        "url": "https://apply.workable.com/j/EA48AAD78A",
-        "postedDate": "2026-12-23",
-        "source": "makeitinmunich",
-        "sources": [
-          "makeitinmunich"
-        ],
-        "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-24"
-      },
-      {
-        "employer": "SANOVIO GmbH",
-        "market": "Germany",
-        "title": "UX Designer",
-        "location": "Bavaria, Germany",
-        "url": "https://www.stepstone.de/stellenangebote--ux-designer-muenchen-sanovio-gmbh--14861026-inline.html?cid=partner_jobnet___Y&adjust_t=1bbth7ql_1bjy99sm&adjust_campaign=partner_jobnet___Y",
-        "postedDate": "2026-12-23",
-        "source": "makeitinmunich",
-        "sources": [
-          "makeitinmunich"
-        ],
-        "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-24"
-      },
-      {
-        "employer": "DEERSTREET-EXPERIENCE GMBH",
-        "market": "Germany",
-        "title": "UX/UI Design Praktikum (Werkstudent/Pflichtpraktikant) (m/w/d)",
-        "location": "Bavaria, Germany",
-        "url": "https://www.stepstone.de/stellenangebote--ux-ui-design-praktikum-werkstudent-pflichtpraktikant-m-w-d-munich-deerstreet-experience-gmbh--12669438-inline.html?cid=partner_jobnet___Y&adjust_t=1bbth7ql_1bjy99sm&adjust_campaign=partner_jobnet___Y",
-        "postedDate": "2026-12-23",
-        "source": "makeitinmunich",
-        "sources": [
-          "makeitinmunich"
-        ],
-        "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-24"
-      },
-      {
-        "employer": "RLE INTERNATIONAL Group",
-        "market": "Germany",
-        "title": "Softwareentwickler (m/w/d) User Experience UX/UI (Softwareentwickler/in)",
-        "location": "Munich, Germany",
-        "url": "https://europa.eu/eures/portal/jv-se/jv-details/MTIyODgtNTAyMjMxMjgwMi1TIDE?jvDisplayLanguage=de",
-        "postedDate": "2026-12-23",
-        "source": "makeitinmunich",
-        "sources": [
-          "makeitinmunich"
-        ],
-        "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-24"
-      },
-      {
-        "employer": "BridgingIT GmbH",
-        "market": "Germany",
-        "title": "(Senior) UX Designer (w|m|d) (UX-Designer/in)",
-        "location": "Bavaria, Germany",
-        "url": "https://europa.eu/eures/portal/jv-se/jv-details/MTU4MzUtMDAwOTAzMDA0NTkwMDItUyAx?jvDisplayLanguage=de",
-        "postedDate": "2026-12-23",
-        "source": "makeitinmunich",
-        "sources": [
-          "makeitinmunich"
-        ],
-        "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-24"
-      },
-      {
-        "employer": "Reev",
-        "market": "Germany",
-        "title": "WerkstudentIn UX / UI Design (all genders)",
-        "location": "Munich, Germany",
-        "url": "https://t.gohiring.com/h/6f4cf4d3e8b65ded53694f9adc89b586562211b466384c95c310e940efb35ab1?source=Indeed",
         "postedDate": "2026-12-23",
         "source": "makeitinmunich",
         "sources": [
@@ -916,28 +959,30 @@
         "market": "Netherlands",
         "title": "Product Design Lead",
         "location": "Amsterdam, Netherlands",
-        "url": "https://uxwork.nl/en/job/productdesignlead-vandebron_4513/",
+        "url": "https://werkenbij.vandebron.nl/o/product-design-lead",
         "postedDate": "2026-12-23",
-        "source": "uxwork",
+        "source": "welcometonl",
         "sources": [
+          "welcometonl",
           "uxwork"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-23"
+        "lastSeenAt": "2026-12-24"
       },
       {
         "employer": "Picnic",
         "market": "Netherlands",
         "title": "UX Researcher",
         "location": "Amsterdam, Netherlands",
-        "url": "https://uxwork.nl/en/job/uxresearcher-picnic_4512/",
+        "url": "https://jobs.picnic.app/en/vacancies/JD3V4GVZ/creative/ux-researcher/amsterdam/north-holland/netherlands",
         "postedDate": "2026-12-23",
-        "source": "uxwork",
+        "source": "welcometonl",
         "sources": [
+          "welcometonl",
           "uxwork"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-23"
+        "lastSeenAt": "2026-12-24"
       },
       {
         "employer": "Liebherr-Digital Development Center GmbH",
@@ -1038,20 +1083,6 @@
         "lastSeenAt": "2026-12-24"
       },
       {
-        "employer": "appliedAI",
-        "market": "Germany",
-        "title": "Principal UX Designer (m/f/x) \u2013 AI Design",
-        "location": "Bavaria, Germany",
-        "url": "https://www.adzuna.de/details/5893870143",
-        "postedDate": "2026-12-22",
-        "source": "makeitinmunich",
-        "sources": [
-          "makeitinmunich"
-        ],
-        "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-23"
-      },
-      {
         "employer": "Saga",
         "market": "Netherlands",
         "title": "Senior Product Designer",
@@ -1063,7 +1094,7 @@
           "uxwork"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-23"
+        "lastSeenAt": "2026-12-24"
       },
       {
         "employer": "Stage Entertainment",
@@ -1075,6 +1106,20 @@
         "source": "uxwork",
         "sources": [
           "uxwork"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-12-24"
+      },
+      {
+        "employer": "appliedAI",
+        "market": "Germany",
+        "title": "Principal UX Designer (m/f/x) \u2013 AI Design",
+        "location": "Bavaria, Germany",
+        "url": "https://www.adzuna.de/details/5893870143",
+        "postedDate": "2026-12-22",
+        "source": "makeitinmunich",
+        "sources": [
+          "makeitinmunich"
         ],
         "sponsorshipSignal": [],
         "lastSeenAt": "2026-12-23"
@@ -1175,7 +1220,7 @@
           "uxwork"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-23"
+        "lastSeenAt": "2026-12-24"
       },
       {
         "employer": "Lumion",
@@ -1189,7 +1234,7 @@
           "uxwork"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-23"
+        "lastSeenAt": "2026-12-24"
       },
       {
         "employer": "Flexport",
@@ -1203,7 +1248,7 @@
           "uxwork"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-23"
+        "lastSeenAt": "2026-12-24"
       },
       {
         "employer": "SYNTEX GmbH",
@@ -1245,7 +1290,7 @@
           "uxwork"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-23"
+        "lastSeenAt": "2026-12-24"
       },
       {
         "employer": "Klaravik AB",
@@ -1309,7 +1354,7 @@
         "market": "Canada",
         "title": "product designer",
         "location": "Toronto, Canada",
-        "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50941847;jsessionid=ECFEEDB64DC628AC7AE0262AA2AD31C3.jobsearch74",
+        "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50985117;jsessionid=950F7FED2ECFC8509BD2EAB506E48655.jobsearch76",
         "postedDate": "2026-12-17",
         "source": "jobbank",
         "sources": [
@@ -1484,7 +1529,7 @@
           "uxwork"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-23"
+        "lastSeenAt": "2026-12-24"
       },
       {
         "employer": "Catalyzed",
@@ -1498,7 +1543,7 @@
           "uxwork"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-23"
+        "lastSeenAt": "2026-12-24"
       },
       {
         "employer": "Codekeeper",
@@ -1767,7 +1812,7 @@
           "skane"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-23"
+        "lastSeenAt": "2026-12-24"
       },
       {
         "employer": "Barbican Architectural Products Ltd.",
@@ -1851,7 +1896,7 @@
           "uxwork"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-23"
+        "lastSeenAt": "2026-12-24"
       },
       {
         "employer": "Loop Earplugs",
@@ -1865,7 +1910,7 @@
           "uxwork"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-23"
+        "lastSeenAt": "2026-12-24"
       },
       {
         "employer": "Ovivio",
@@ -2047,7 +2092,7 @@
           "uxwork"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-23"
+        "lastSeenAt": "2026-12-24"
       },
       {
         "employer": "Trackman A/S",
@@ -2103,7 +2148,7 @@
           "uxwork"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-23"
+        "lastSeenAt": "2026-12-24"
       },
       {
         "employer": "All Your BI",
@@ -2153,7 +2198,7 @@
         "market": "Canada",
         "title": "product designer",
         "location": "Saanichton, Canada",
-        "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50855613;jsessionid=E13814ED06B2A229BB4D547E36539170.jobsearch74",
+        "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50855613;jsessionid=84DAA870FFC04EDB9657DF3EA012405F.jobsearch74",
         "postedDate": "2026-12-03",
         "source": "jobbank",
         "sources": [
@@ -2174,7 +2219,7 @@
           "uxwork"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-23"
+        "lastSeenAt": "2026-12-24"
       },
       {
         "employer": "Tebi",
@@ -2188,7 +2233,7 @@
           "uxwork"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-23"
+        "lastSeenAt": "2026-12-24"
       },
       {
         "employer": "Incluso AB",
@@ -2216,7 +2261,7 @@
           "uxwork"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-23"
+        "lastSeenAt": "2026-12-24"
       },
       {
         "employer": "Nearfield Instruments",
@@ -2295,7 +2340,7 @@
         "market": "Canada",
         "title": "product designer",
         "location": "Onward Willow, Canada",
-        "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50973852;jsessionid=E13814ED06B2A229BB4D547E36539170.jobsearch74",
+        "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50973852;jsessionid=84DAA870FFC04EDB9657DF3EA012405F.jobsearch74",
         "postedDate": "2026-11-28",
         "source": "jobbank",
         "sources": [
@@ -2316,7 +2361,7 @@
           "uxwork"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-23"
+        "lastSeenAt": "2026-12-24"
       },
       {
         "employer": "Signifly",
@@ -2372,7 +2417,7 @@
           "uxwork"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-23"
+        "lastSeenAt": "2026-12-24"
       },
       {
         "employer": "Designit",
@@ -2386,7 +2431,7 @@
           "uxwork"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-23"
+        "lastSeenAt": "2026-12-24"
       },
       {
         "employer": "KU - SCIENCE - IGN frb campus omr. 3",
@@ -2470,7 +2515,7 @@
           "uxwork"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-23"
+        "lastSeenAt": "2026-12-24"
       },
       {
         "employer": "KU - SCIENCE - IGN frb campus omr. 3",
@@ -2498,7 +2543,7 @@
           "uxwork"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-23"
+        "lastSeenAt": "2026-12-24"
       },
       {
         "employer": "SkyCell AG",
@@ -2513,6 +2558,21 @@
         ],
         "sponsorshipSignal": [],
         "lastSeenAt": "2026-12-21"
+      },
+      {
+        "employer": "Picnic",
+        "market": "Netherlands",
+        "title": "Early career Product Designer - Mobile App",
+        "location": "Amsterdam, Netherlands",
+        "url": "https://jobs.picnic.app/en/vacancies/JH3JLP3F/consumer/early-career-product-designer-mobile-app/amsterdam/north-holland/netherlands",
+        "postedDate": "2026-11-20",
+        "source": "welcometonl",
+        "sources": [
+          "welcometonl",
+          "uxwork"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-12-24"
       },
       {
         "employer": "Realworks",
@@ -2584,7 +2644,7 @@
           "uxwork"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-23"
+        "lastSeenAt": "2026-12-24"
       },
       {
         "employer": "IT-Planet",
@@ -2613,7 +2673,7 @@
           "uxwork"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-23"
+        "lastSeenAt": "2026-12-24"
       },
       {
         "employer": "AGO JOBS & HR VILVOORDE",
@@ -2713,7 +2773,7 @@
           "uxwork"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-23"
+        "lastSeenAt": "2026-12-24"
       },
       {
         "employer": "ParkBee",
@@ -2769,7 +2829,7 @@
           "uxwork"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-23"
+        "lastSeenAt": "2026-12-24"
       },
       {
         "employer": "Mendix",
@@ -2799,7 +2859,7 @@
           "uxwork"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-23"
+        "lastSeenAt": "2026-12-24"
       },
       {
         "employer": "Booking Experts",
@@ -2813,7 +2873,7 @@
           "uxwork"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-23"
+        "lastSeenAt": "2026-12-24"
       },
       {
         "employer": "Picnic",
@@ -2824,21 +2884,6 @@
         "postedDate": "2026-10-21",
         "source": "uxwork",
         "sources": [
-          "uxwork"
-        ],
-        "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-23"
-      },
-      {
-        "employer": "Picnic",
-        "market": "Netherlands",
-        "title": "Early career Product Designer - Mobile App",
-        "location": "Amsterdam, Netherlands",
-        "url": "https://jobs.picnic.app/en/vacancies/JH3JLP3F/consumer/early-career-product-designer-mobile-app/amsterdam/north-holland/netherlands",
-        "postedDate": "2026-10-16",
-        "source": "welcometonl",
-        "sources": [
-          "welcometonl",
           "uxwork"
         ],
         "sponsorshipSignal": [],
@@ -2898,7 +2943,7 @@
           "uxwork"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-23"
+        "lastSeenAt": "2026-12-24"
       },
       {
         "employer": "ROCK RECRUITMENT",
@@ -2926,7 +2971,7 @@
           "uxwork"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-23"
+        "lastSeenAt": "2026-12-24"
       },
       {
         "employer": "Snowprint Studios AB",
@@ -2975,7 +3020,7 @@
         "market": "Canada",
         "title": "product designer",
         "location": "Wingham, Canada",
-        "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50307941;jsessionid=E13814ED06B2A229BB4D547E36539170.jobsearch74",
+        "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50307941;jsessionid=84DAA870FFC04EDB9657DF3EA012405F.jobsearch74",
         "postedDate": "2026-09-17",
         "source": "jobbank",
         "sources": [
@@ -3024,7 +3069,7 @@
           "uxwork"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-23"
+        "lastSeenAt": "2026-12-24"
       },
       {
         "employer": "Beyond Sports",
@@ -3066,7 +3111,7 @@
           "uxwork"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-23"
+        "lastSeenAt": "2026-12-24"
       },
       {
         "employer": "Hitachi Energy Sweden AB",
@@ -3094,7 +3139,7 @@
           "uxwork"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-23"
+        "lastSeenAt": "2026-12-24"
       },
       {
         "employer": "Sopra Steria",
@@ -3178,7 +3223,7 @@
           "uxwork"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-23"
+        "lastSeenAt": "2026-12-24"
       },
       {
         "employer": "XABLU",
@@ -3192,7 +3237,7 @@
           "uxwork"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-23"
+        "lastSeenAt": "2026-12-24"
       },
       {
         "employer": "Canonical",
@@ -3206,7 +3251,7 @@
           "uxwork"
         ],
         "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-23"
+        "lastSeenAt": "2026-12-24"
       },
       {
         "employer": "Academic Work",
@@ -3528,6 +3573,20 @@
         "lastSeenAt": "2026-12-24"
       },
       {
+        "employer": "Arc",
+        "market": "Netherlands",
+        "title": "CMF & Product Experience Designer",
+        "location": "Groningen, Netherlands",
+        "url": "https://vacancies.recruitee.com/o/cmf-product-experience-designer",
+        "postedDate": null,
+        "source": "makeitinthenorth",
+        "sources": [
+          "makeitinthenorth"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-12-24"
+      },
+      {
         "employer": "Tampereen yliopisto",
         "market": "Finland",
         "title": "Doctoral Researcher (Microelectronics/IC Design)",
@@ -3663,7 +3722,7 @@
         "name": "Welcome to NL",
         "country": "Netherlands",
         "url": "https://www.welcome-to-nl.nl/jobs/",
-        "rows": 357,
+        "rows": 326,
         "pages": 36,
         "total": null,
         "error": null
@@ -3673,7 +3732,7 @@
         "name": "Work in South Holland",
         "country": "Netherlands",
         "url": "https://jobs.workinsouthholland.nl/jobs",
-        "rows": 631,
+        "rows": 632,
         "pages": 47,
         "total": null,
         "error": null
@@ -3693,19 +3752,19 @@
         "name": "Make it in the North",
         "country": "Netherlands",
         "url": "https://www.makeitinthenorth.nl/jobs/",
-        "rows": 0,
-        "pages": 0,
+        "rows": 127,
+        "pages": 12,
         "total": null,
-        "error": "page 1: HTTP 403"
+        "error": null
       },
       {
         "id": "twente",
         "name": "Twente Jobportal",
         "country": "Netherlands",
         "url": "https://twente.com/en/job-portal/",
-        "rows": 3526,
+        "rows": 3495,
         "pages": 37,
-        "total": 3526,
+        "total": 3495,
         "error": null
       },
       {
@@ -3713,10 +3772,10 @@
         "name": "UX Work",
         "country": "Netherlands",
         "url": "https://uxwork.nl/en/jobs/",
-        "rows": 0,
-        "pages": 0,
+        "rows": 73,
+        "pages": 14,
         "total": null,
-        "error": "page 1: Page.evaluate: Execution context was destroyed, most likely because of a navigation"
+        "error": null
       },
       {
         "id": "talentberlin",
@@ -3733,7 +3792,7 @@
         "name": "Make it in Munich",
         "country": "Germany",
         "url": "https://www.make-it-in-munich.com/munich-job-board/",
-        "rows": 207,
+        "rows": 205,
         "pages": 6,
         "total": null,
         "error": null
@@ -3743,7 +3802,7 @@
         "name": "Make it in Germany",
         "country": "Germany",
         "url": "https://www.make-it-in-germany.com/en/working-in-germany/job-listings",
-        "rows": 516,
+        "rows": 519,
         "pages": 12,
         "total": null,
         "error": null
@@ -3783,9 +3842,9 @@
         "name": "Workindenmark",
         "country": "Denmark",
         "url": "https://workindenmark.jobnet.dk/find-job",
-        "rows": 1863,
+        "rows": 1854,
         "pages": 19,
-        "total": 1863,
+        "total": 1855,
         "error": null
       },
       {
@@ -3803,17 +3862,17 @@
         "name": "Sk\u00e5ne STEM jobs",
         "country": "Sweden",
         "url": "https://skane.com/live-work/international-house/stem-jobportal/",
-        "rows": 0,
-        "pages": 0,
-        "total": null,
-        "error": "page 1: no job list on the page (changed or blocked)"
+        "rows": 224,
+        "pages": 23,
+        "total": 224,
+        "error": null
       },
       {
         "id": "gothenburg",
         "name": "Careers in Gothenburg",
         "country": "Sweden",
         "url": "https://careersingothenburg.com/",
-        "rows": 96,
+        "rows": 103,
         "pages": 9,
         "total": null,
         "error": null
@@ -3823,7 +3882,7 @@
         "name": "NAV arbeidsplassen",
         "country": "Norway",
         "url": "https://arbeidsplassen.nav.no/stillinger?v=6&workLanguage=Engelsk",
-        "rows": 330,
+        "rows": 329,
         "pages": 21,
         "total": null,
         "error": null
@@ -3833,9 +3892,9 @@
         "name": "Hire Helsinki",
         "country": "Finland",
         "url": "https://www.myhelsinki.fi/hire-helsinki/",
-        "rows": 707,
+        "rows": 704,
         "pages": 15,
-        "total": 707,
+        "total": 704,
         "error": null
       },
       {
@@ -3843,9 +3902,9 @@
         "name": "Work in Finland",
         "country": "Finland",
         "url": "https://www.workinfinland.com/en/jobs",
-        "rows": 1239,
+        "rows": 1235,
         "pages": 13,
-        "total": 1239,
+        "total": 1235,
         "error": null
       },
       {
@@ -3853,7 +3912,7 @@
         "name": "Work in Estonia",
         "country": "Estonia",
         "url": "https://workinestonia.com/job/",
-        "rows": 305,
+        "rows": 303,
         "pages": 27,
         "total": null,
         "error": null
@@ -3883,7 +3942,7 @@
         "name": "Workforce Australia",
         "country": "Australia",
         "url": "https://www.workforceaustralia.gov.au/individuals/jobs/search",
-        "rows": 766,
+        "rows": 759,
         "pages": 12,
         "total": null,
         "error": null
@@ -3903,9 +3962,9 @@
         "name": "JobsIreland",
         "country": "Ireland",
         "url": "https://jobsireland.ie/search-jobs",
-        "rows": 4458,
+        "rows": 4464,
         "pages": 5,
-        "total": 4458,
+        "total": 4464,
         "error": null
       },
       {
@@ -3943,5 +4002,5 @@
       "Bulgaria"
     ]
   },
-  "checkedAt": "2026-12-24T01:23:45Z"
+  "checkedAt": "2026-12-24T07:51:04Z"
 }
