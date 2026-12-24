@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T15:34:31Z",
+  "generatedAt": "2026-12-24T20:59:44Z",
   "companies": {
     "adyen": {
       "roles": [
@@ -203,7 +203,7 @@
           "title": "Usability Designer",
           "location": "Eindhoven, Netherlands",
           "url": "https://www.careers.philips.com/na/en/job/596151",
-          "postedDate": "2026-12-13",
+          "postedDate": "2026-12-17",
           "source": "welcometonl",
           "sources": [
             "welcometonl",
@@ -477,6 +477,18 @@
           "title": "Senior Product Designer",
           "location": "London, London, United Kingdom",
           "url": "https://www.jobs.service.gov.uk/jobs/6b200480e312fcc9e02b7507",
+          "postedDate": null,
+          "source": "findajob",
+          "sources": [
+            "findajob"
+          ],
+          "sponsorshipSignal": [],
+          "lastSeenAt": "2026-12-24"
+        },
+        {
+          "title": "Service Designer - 12 Month FTC",
+          "location": "Edinburgh, Edinburgh, United Kingdom",
+          "url": "https://www.jobs.service.gov.uk/jobs/6b2d3f2e744afa7d0ddc6428",
           "postedDate": null,
           "source": "findajob",
           "sources": [
@@ -894,6 +906,20 @@
         "source": "makeitingermany",
         "sources": [
           "makeitingermany"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-12-24"
+      },
+      {
+        "employer": "Studytube",
+        "market": "Netherlands",
+        "title": "Senior UX Designer",
+        "location": "Amsterdam, Netherlands",
+        "url": "https://uxwork.nl/en/job/senioruxdesigner-studytube_4527/",
+        "postedDate": "2026-12-24",
+        "source": "uxwork",
+        "sources": [
+          "uxwork"
         ],
         "sponsorshipSignal": [],
         "lastSeenAt": "2026-12-24"
@@ -1354,7 +1380,7 @@
         "market": "Canada",
         "title": "product designer",
         "location": "Toronto, Canada",
-        "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50985117;jsessionid=19362A9DEFCDCD1A1FA71934627C1FCD.jobsearch76",
+        "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50985117;jsessionid=93189A3E6065E6A01DC56E90732ED38E.jobsearch75",
         "postedDate": "2026-12-17",
         "source": "jobbank",
         "sources": [
@@ -2198,7 +2224,7 @@
         "market": "Canada",
         "title": "product designer",
         "location": "Saanichton, Canada",
-        "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50855613;jsessionid=DFAC2557B59E66BC57AA8F169BE2AB21.jobsearch74",
+        "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50855613;jsessionid=B4B5D74ABF1A42E40B54494F5142C5E7.jobsearch75",
         "postedDate": "2026-12-03",
         "source": "jobbank",
         "sources": [
@@ -2340,7 +2366,7 @@
         "market": "Canada",
         "title": "product designer",
         "location": "Onward Willow, Canada",
-        "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50973852;jsessionid=DFAC2557B59E66BC57AA8F169BE2AB21.jobsearch74",
+        "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50973852;jsessionid=B4B5D74ABF1A42E40B54494F5142C5E7.jobsearch75",
         "postedDate": "2026-11-28",
         "source": "jobbank",
         "sources": [
@@ -2558,6 +2584,21 @@
         ],
         "sponsorshipSignal": [],
         "lastSeenAt": "2026-12-21"
+      },
+      {
+        "employer": "Picnic",
+        "market": "Netherlands",
+        "title": "Early career Product Designer - Mobile App",
+        "location": "Amsterdam, Netherlands",
+        "url": "https://jobs.picnic.app/en/vacancies/JH3JLP3F/consumer/early-career-product-designer-mobile-app/amsterdam/north-holland/netherlands",
+        "postedDate": "2026-11-20",
+        "source": "welcometonl",
+        "sources": [
+          "welcometonl",
+          "uxwork"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-12-24"
       },
       {
         "employer": "Realworks",
@@ -2875,21 +2916,6 @@
         "lastSeenAt": "2026-12-24"
       },
       {
-        "employer": "Picnic",
-        "market": "Netherlands",
-        "title": "Early career Product Designer - Mobile App",
-        "location": "Amsterdam, Netherlands",
-        "url": "https://jobs.picnic.app/en/vacancies/JH3JLP3F/consumer/early-career-product-designer-mobile-app/amsterdam/north-holland/netherlands",
-        "postedDate": "2026-10-16",
-        "source": "welcometonl",
-        "sources": [
-          "welcometonl",
-          "uxwork"
-        ],
-        "sponsorshipSignal": [],
-        "lastSeenAt": "2026-12-24"
-      },
-      {
         "employer": "Handpicked",
         "market": "Netherlands",
         "title": "UX Designer",
@@ -3020,7 +3046,7 @@
         "market": "Canada",
         "title": "product designer",
         "location": "Wingham, Canada",
-        "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50307941;jsessionid=DFAC2557B59E66BC57AA8F169BE2AB21.jobsearch74",
+        "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50307941;jsessionid=B4B5D74ABF1A42E40B54494F5142C5E7.jobsearch75",
         "postedDate": "2026-09-17",
         "source": "jobbank",
         "sources": [
@@ -3573,6 +3599,20 @@
         "lastSeenAt": "2026-12-24"
       },
       {
+        "employer": "Arc",
+        "market": "Netherlands",
+        "title": "CMF & Product Experience Designer",
+        "location": "Groningen, Netherlands",
+        "url": "https://vacancies.recruitee.com/o/cmf-product-experience-designer",
+        "postedDate": null,
+        "source": "makeitinthenorth",
+        "sources": [
+          "makeitinthenorth"
+        ],
+        "sponsorshipSignal": [],
+        "lastSeenAt": "2026-12-24"
+      },
+      {
         "employer": "Tampereen yliopisto",
         "market": "Finland",
         "title": "Doctoral Researcher (Microelectronics/IC Design)",
@@ -3718,7 +3758,7 @@
         "name": "Work in South Holland",
         "country": "Netherlands",
         "url": "https://jobs.workinsouthholland.nl/jobs",
-        "rows": 631,
+        "rows": 634,
         "pages": 47,
         "total": null,
         "error": null
@@ -3738,10 +3778,10 @@
         "name": "Make it in the North",
         "country": "Netherlands",
         "url": "https://www.makeitinthenorth.nl/jobs/",
-        "rows": 0,
-        "pages": 0,
+        "rows": 128,
+        "pages": 12,
         "total": null,
-        "error": "page 1: HTTP 403"
+        "error": null
       },
       {
         "id": "twente",
@@ -3758,10 +3798,10 @@
         "name": "UX Work",
         "country": "Netherlands",
         "url": "https://uxwork.nl/en/jobs/",
-        "rows": 0,
-        "pages": 0,
+        "rows": 76,
+        "pages": 14,
         "total": null,
-        "error": "page 1: Page.evaluate: Execution context was destroyed, most likely because of a navigation"
+        "error": null
       },
       {
         "id": "talentberlin",
@@ -3788,7 +3828,7 @@
         "name": "Make it in Germany",
         "country": "Germany",
         "url": "https://www.make-it-in-germany.com/en/working-in-germany/job-listings",
-        "rows": 524,
+        "rows": 522,
         "pages": 12,
         "total": null,
         "error": null
@@ -3828,9 +3868,9 @@
         "name": "Workindenmark",
         "country": "Denmark",
         "url": "https://workindenmark.jobnet.dk/find-job",
-        "rows": 1859,
+        "rows": 1860,
         "pages": 19,
-        "total": 1860,
+        "total": 1864,
         "error": null
       },
       {
@@ -3848,10 +3888,10 @@
         "name": "Sk\u00e5ne STEM jobs",
         "country": "Sweden",
         "url": "https://skane.com/live-work/international-house/stem-jobportal/",
-        "rows": 0,
-        "pages": 0,
-        "total": null,
-        "error": "page 1: no job list on the page (changed or blocked)"
+        "rows": 223,
+        "pages": 23,
+        "total": 223,
+        "error": null
       },
       {
         "id": "gothenburg",
@@ -3928,7 +3968,7 @@
         "name": "Workforce Australia",
         "country": "Australia",
         "url": "https://www.workforceaustralia.gov.au/individuals/jobs/search",
-        "rows": 758,
+        "rows": 755,
         "pages": 12,
         "total": null,
         "error": null
@@ -3958,7 +3998,7 @@
         "name": "GOV.UK Find a job",
         "country": "United Kingdom",
         "url": "https://www.jobs.service.gov.uk/jobs",
-        "rows": 235,
+        "rows": 234,
         "pages": 14,
         "total": null,
         "error": null
@@ -3988,5 +4028,5 @@
       "Bulgaria"
     ]
   },
-  "checkedAt": "2026-12-24T15:19:20Z"
+  "checkedAt": "2026-12-24T20:44:48Z"
 }
