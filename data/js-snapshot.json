@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T17:35:23.101Z",
+  "generatedAt": "2026-12-24T22:38:19.752Z",
   "companies": {
     "adyen": {
       "ok": true,
@@ -43,7 +43,7 @@
     },
     "fidelity-international": {
       "ok": true,
-      "found": 0,
+      "found": 20,
       "roles": []
     },
     "abu-dhabi-investment-authority-adia": {
@@ -53,7 +53,7 @@
     },
     "bank-of-new-zealand-bnz": {
       "ok": true,
-      "found": 9,
+      "found": 10,
       "roles": []
     },
     "national-australia-bank-nab": {
@@ -333,7 +333,7 @@
     },
     "ericsson": {
       "ok": true,
-      "found": 19,
+      "found": 18,
       "roles": [
         {
           "title": "Manager of System Design Team 1",
@@ -348,21 +348,15 @@
           "postedDate": null
         },
         {
-          "title": "New Grad-Board Power Design-BJ",
-          "url": "https://jobs.ericsson.com/careers/job/563121777172791?domain=ericsson.com",
-          "location": "Beijing, China",
-          "postedDate": null
-        },
-        {
-          "title": "Radio Unit Design Lead",
-          "url": "https://jobs.ericsson.com/careers/job/563121777152640?domain=ericsson.com",
-          "location": "Yokohama, Japan",
-          "postedDate": null
-        },
-        {
           "title": "CAD Design Enablement TPM",
           "url": "https://jobs.ericsson.com/careers/job/563121777484574?domain=ericsson.com",
           "location": "Austin, United States",
+          "postedDate": null
+        },
+        {
+          "title": "New Grad-Board Power Design-BJ",
+          "url": "https://jobs.ericsson.com/careers/job/563121777172791?domain=ericsson.com",
+          "location": "Beijing, China",
           "postedDate": null
         },
         {
@@ -375,7 +369,7 @@
     },
     "vodafone": {
       "ok": true,
-      "found": 20,
+      "found": 19,
       "roles": [
         {
           "title": "Praktikant Innovation Garage mit Schwerpunkt IoT Backend Development & Design (m/w/d) in Düsseldorf",
@@ -384,15 +378,9 @@
           "postedDate": null
         },
         {
-          "title": "Senior Manager - Secure by Design - CIS - VOIS",
-          "url": "https://jobs.vodafone.com/careers/job/563018698178807?domain=vodafone.com",
-          "location": "Pune, India",
-          "postedDate": null
-        },
-        {
-          "title": "VodafoneThree - Technical Design Authority",
-          "url": "https://jobs.vodafone.com/careers/job/563018698560523?domain=vodafone.com",
-          "location": "Farnborough, United Kingdom; Newbury, United Kingdom",
+          "title": "Praktikant IoT Solution Development & Design (m/w/d) in Düsseldorf",
+          "url": "https://jobs.vodafone.com/careers/job/563018675572200?domain=vodafone.com",
+          "location": "Düsseldorf, Germany",
           "postedDate": null
         },
         {
@@ -402,14 +390,8 @@
           "postedDate": null
         },
         {
-          "title": "VodafoneThree - Fixed Network Lead Design Authority",
-          "url": "https://jobs.vodafone.com/careers/job/563018698416005?domain=vodafone.com",
-          "location": "Newbury, United Kingdom",
-          "postedDate": null
-        },
-        {
-          "title": "Secure by Design Solution Expert",
-          "url": "https://jobs.vodafone.com/careers/job/563018698421674?domain=vodafone.com",
+          "title": "Senior Manager - Secure by Design - CIS - VOIS",
+          "url": "https://jobs.vodafone.com/careers/job/563018698178807?domain=vodafone.com",
           "location": "Pune, India",
           "postedDate": null
         },
@@ -420,15 +402,21 @@
           "postedDate": null
         },
         {
-          "title": "GTM Design Manager",
-          "url": "https://jobs.vodafone.com/careers/job/563018697959954?domain=vodafone.com",
-          "location": "Madrid, Spain",
+          "title": "VodafoneThree - Fixed Network Lead Design Authority",
+          "url": "https://jobs.vodafone.com/careers/job/563018698416005?domain=vodafone.com",
+          "location": "Newbury, United Kingdom",
           "postedDate": null
         },
         {
-          "title": "Praktikant IoT Solution Development & Design (m/w/d) in Düsseldorf",
-          "url": "https://jobs.vodafone.com/careers/job/563018675572200?domain=vodafone.com",
-          "location": "Düsseldorf, Germany",
+          "title": "Senior Digital & OSS E2E Solution Design Authority",
+          "url": "https://jobs.vodafone.com/careers/job/563018695387687?domain=vodafone.com",
+          "location": "Lisbon, Portugal",
+          "postedDate": null
+        },
+        {
+          "title": "VodafoneThree - Technical Design Authority",
+          "url": "https://jobs.vodafone.com/careers/job/563018698560523?domain=vodafone.com",
+          "location": "Farnborough, United Kingdom; Newbury, United Kingdom",
           "postedDate": null
         }
       ]
@@ -492,15 +480,15 @@
           "postedDate": null
         },
         {
-          "title": "Head of Design for Wealth",
-          "url": "https://citi.eightfold.ai/careers/job/859039537323?domain=citi.com",
-          "location": "New York, United States",
-          "postedDate": null
-        },
-        {
           "title": "Head of Design for US Credit Cards",
           "url": "https://citi.eightfold.ai/careers/job/859039537308?domain=citi.com",
           "location": "New York, United States; Irving, United States",
+          "postedDate": null
+        },
+        {
+          "title": "Head of Design for Wealth",
+          "url": "https://citi.eightfold.ai/careers/job/859039537323?domain=citi.com",
+          "location": "New York, United States",
           "postedDate": null
         },
         {
@@ -510,15 +498,15 @@
           "postedDate": null
         },
         {
-          "title": "International Office Design & Utility Lead - Vice President",
-          "url": "https://citi.eightfold.ai/careers/job/859038663684?domain=citi.com",
-          "location": "Mumbai, India",
-          "postedDate": null
-        },
-        {
           "title": "Design Lead: Multimedia",
           "url": "https://citi.eightfold.ai/careers/job/859037414561?domain=citi.com",
           "location": "Schaumburg, United States; Irving, United States; New Castle, United States",
+          "postedDate": null
+        },
+        {
+          "title": "International Office Design & Utility Lead - Vice President",
+          "url": "https://citi.eightfold.ai/careers/job/859038663684?domain=citi.com",
+          "location": "Mumbai, India",
           "postedDate": null
         },
         {
@@ -571,14 +559,12 @@
       "roles": []
     },
     "hexagon": {
-      "ok": true,
-      "found": 72,
-      "roles": []
+      "ok": false,
+      "error": "https://hexagon.com/company/careers/job-listings: page.evaluate: Error: job search answered HTTP 403\n    at eval (eval at evaluate (:377:30), <anonymous>:7:28)\n    at async <anonymous>:388:23"
     },
     "natwest-group": {
-      "ok": true,
-      "found": 0,
-      "roles": []
+      "ok": false,
+      "error": "all 6 pages on jobs.natwestgroup.com: page blocked or unavailable (HTTP 403, page \"Just a moment...\")"
     },
     "klm": {
       "ok": false,
@@ -601,15 +587,15 @@
       "found": 19,
       "roles": [
         {
-          "title": "Client Segment Risk Conduct, Controls & Governance - Control Design - Vice President",
-          "url": "https://morganstanley.eightfold.ai/careers/job/549799090035?domain=morganstanley.com",
-          "location": "Harrison, United States",
-          "postedDate": null
-        },
-        {
           "title": "Senior UX Design Lead - Advisory - Vice President",
           "url": "https://morganstanley.eightfold.ai/careers/job/549800099839?domain=morganstanley.com",
           "location": "New York, United States",
+          "postedDate": null
+        },
+        {
+          "title": "Client Segment Risk Conduct, Controls & Governance - Control Design - Vice President",
+          "url": "https://morganstanley.eightfold.ai/careers/job/549799090035?domain=morganstanley.com",
+          "location": "Harrison, United States",
           "postedDate": null
         }
       ]
@@ -746,16 +732,8 @@
       ]
     },
     "rabobank": {
-      "ok": true,
-      "found": 4,
-      "roles": [
-        {
-          "title": "Conversation Designer",
-          "url": "https://rabobank.jobs/en/job/conversation-designer/JR_00149480/?",
-          "location": "Utrecht, nl",
-          "postedDate": null
-        }
-      ]
+      "ok": false,
+      "error": "https://rabobank.jobs/en/search/?q=design: page blocked or unavailable (HTTP 403, page \"\")"
     },
     "optus": {
       "ok": true,
@@ -802,7 +780,7 @@
     },
     "lebara": {
       "ok": true,
-      "found": 0,
+      "found": 2,
       "roles": []
     },
     "revolut": {
