@@ -80,7 +80,7 @@ t = T0
 for _ in range(len(searches)):
     check_status = step(t)
     picked.append(calls[-1][0])
-    t += 15 * 60
+    t += scrape.TRICKLE_PACE_MINUTES[0] * 60
 check("every search ran once in the round", len(set(zip(picked, [c[1] for c in calls]))), len(searches))
 check("only the open-market markets are searched", set(picked), set(LOCATIONS))
 check("coverage recorded for every search", len(snap()["liCoverage"]), len(searches))
@@ -99,9 +99,9 @@ check("health carries the last search's relevant and new counts", "lastNew" in s
 
 print("-- pacing --")
 n = len(calls)
-check("not due before the pace gap", step(t - 15 * 60 + 60), "not due")
+check("not due before the pace gap", step(t - scrape.TRICKLE_PACE_MINUTES[0] * 60 + 60), "not due")
 check("no search made", len(calls), n)
-check("Run now (force) searches straight away", step(t - 15 * 60 + 120, force=True), "ok")
+check("Run now (force) searches straight away", step(t - scrape.TRICKLE_PACE_MINUTES[0] * 60 + 120, force=True), "ok")
 
 print("-- refusal pauses LinkedIn for an hour --")
 replies.append("refused")
