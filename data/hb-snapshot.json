@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T15:27:57Z",
+  "generatedAt": "2026-12-25T20:56:46Z",
   "companies": {
     "adyen": {
       "roles": [
@@ -1378,7 +1378,7 @@
         "market": "Canada",
         "title": "product designer",
         "location": "Toronto, Canada",
-        "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50985117;jsessionid=2134FF2C901516F83724B450B4B5986F.jobsearch75",
+        "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50985117;jsessionid=58D01435DD464B767EF327DD3C43BA54.jobsearch74",
         "postedDate": "2026-12-17",
         "source": "jobbank",
         "sources": [
@@ -2222,7 +2222,7 @@
         "market": "Canada",
         "title": "product designer",
         "location": "Saanichton, Canada",
-        "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50855613;jsessionid=5349004D25DE0A52BD1D0F6C172F6B5A.jobsearch75",
+        "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50855613;jsessionid=1D4D8ADD8B7A0E286CBC3618796E6496.jobsearch75",
         "postedDate": "2026-12-03",
         "source": "jobbank",
         "sources": [
@@ -2350,7 +2350,7 @@
         "market": "Canada",
         "title": "product designer",
         "location": "Onward Willow, Canada",
-        "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50973852;jsessionid=5349004D25DE0A52BD1D0F6C172F6B5A.jobsearch75",
+        "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50973852;jsessionid=1D4D8ADD8B7A0E286CBC3618796E6496.jobsearch75",
         "postedDate": "2026-11-28",
         "source": "jobbank",
         "sources": [
@@ -3030,7 +3030,7 @@
         "market": "Canada",
         "title": "product designer",
         "location": "Wingham, Canada",
-        "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50307941;jsessionid=5349004D25DE0A52BD1D0F6C172F6B5A.jobsearch75",
+        "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50307941;jsessionid=1D4D8ADD8B7A0E286CBC3618796E6496.jobsearch75",
         "postedDate": "2026-09-17",
         "source": "jobbank",
         "sources": [
@@ -3728,7 +3728,7 @@
         "name": "Work in South Holland",
         "country": "Netherlands",
         "url": "https://jobs.workinsouthholland.nl/jobs",
-        "rows": 651,
+        "rows": 653,
         "pages": 47,
         "total": null,
         "error": null
@@ -3798,7 +3798,7 @@
         "name": "Make it in Germany",
         "country": "Germany",
         "url": "https://www.make-it-in-germany.com/en/working-in-germany/job-listings",
-        "rows": 510,
+        "rows": 513,
         "pages": 12,
         "total": null,
         "error": null
@@ -3838,10 +3838,10 @@
         "name": "Workindenmark",
         "country": "Denmark",
         "url": "https://workindenmark.jobnet.dk/find-job",
-        "rows": 1847,
-        "pages": 19,
-        "total": 1847,
-        "error": null
+        "rows": 1100,
+        "pages": 11,
+        "total": 1841,
+        "error": "page 12: HTTP 500"
       },
       {
         "id": "arbetsformedlingen",
@@ -3858,9 +3858,9 @@
         "name": "Sk\u00e5ne STEM jobs",
         "country": "Sweden",
         "url": "https://skane.com/live-work/international-house/stem-jobportal/",
-        "rows": 222,
+        "rows": 223,
         "pages": 23,
-        "total": 224,
+        "total": 223,
         "error": null
       },
       {
@@ -3878,7 +3878,7 @@
         "name": "NAV arbeidsplassen",
         "country": "Norway",
         "url": "https://arbeidsplassen.nav.no/stillinger?v=6&workLanguage=Engelsk",
-        "rows": 332,
+        "rows": 331,
         "pages": 21,
         "total": null,
         "error": null
@@ -3938,7 +3938,7 @@
         "name": "Workforce Australia",
         "country": "Australia",
         "url": "https://www.workforceaustralia.gov.au/individuals/jobs/search",
-        "rows": 755,
+        "rows": 756,
         "pages": 12,
         "total": null,
         "error": null
@@ -3958,9 +3958,9 @@
         "name": "JobsIreland",
         "country": "Ireland",
         "url": "https://jobsireland.ie/search-jobs",
-        "rows": 4365,
+        "rows": 4368,
         "pages": 5,
-        "total": 4365,
+        "total": 4368,
         "error": null
       },
       {
@@ -3998,5 +3998,5 @@
       "Bulgaria"
     ]
   },
-  "checkedAt": "2026-12-25T15:12:58Z"
+  "checkedAt": "2026-12-25T20:42:51Z"
 }
