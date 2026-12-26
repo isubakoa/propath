@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T07:02:38Z",
+  "generatedAt": "2026-12-26T14:04:31Z",
   "companies": {
     "adyen": {
       "roles": [
@@ -1404,7 +1404,7 @@
         "market": "Canada",
         "title": "product designer",
         "location": "Toronto, Canada",
-        "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50985117;jsessionid=B8C7130FF51EBB81F457CD2A0FA6AECE.jobsearch75",
+        "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50985117;jsessionid=BDB74ED010B582295880BFDAAA17FC5C.jobsearch75",
         "postedDate": "2026-12-17",
         "source": "jobbank",
         "sources": [
@@ -2206,7 +2206,7 @@
         "market": "Canada",
         "title": "product designer",
         "location": "Saanichton, Canada",
-        "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50855613;jsessionid=C0A4BDDBCE7D2AD7FB1C8DED048C5F0F.jobsearch74",
+        "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50855613;jsessionid=F938C403725476E4AC01C634187C0327.jobsearch74",
         "postedDate": "2026-12-03",
         "source": "jobbank",
         "sources": [
@@ -2334,7 +2334,7 @@
         "market": "Canada",
         "title": "product designer",
         "location": "Onward Willow, Canada",
-        "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50973852;jsessionid=C0A4BDDBCE7D2AD7FB1C8DED048C5F0F.jobsearch74",
+        "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50973852;jsessionid=F938C403725476E4AC01C634187C0327.jobsearch74",
         "postedDate": "2026-11-28",
         "source": "jobbank",
         "sources": [
@@ -3014,7 +3014,7 @@
         "market": "Canada",
         "title": "product designer",
         "location": "Wingham, Canada",
-        "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50307941;jsessionid=C0A4BDDBCE7D2AD7FB1C8DED048C5F0F.jobsearch74",
+        "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50307941;jsessionid=F938C403725476E4AC01C634187C0327.jobsearch74",
         "postedDate": "2026-09-17",
         "source": "jobbank",
         "sources": [
@@ -3698,7 +3698,7 @@
         "name": "Work in South Holland",
         "country": "Netherlands",
         "url": "https://jobs.workinsouthholland.nl/jobs",
-        "rows": 655,
+        "rows": 646,
         "pages": 47,
         "total": null,
         "error": null
@@ -3728,9 +3728,9 @@
         "name": "Twente Jobportal",
         "country": "Netherlands",
         "url": "https://twente.com/en/job-portal/",
-        "rows": 3366,
+        "rows": 3410,
         "pages": 36,
-        "total": 3366,
+        "total": 3410,
         "error": null
       },
       {
@@ -3768,7 +3768,7 @@
         "name": "Make it in Germany",
         "country": "Germany",
         "url": "https://www.make-it-in-germany.com/en/working-in-germany/job-listings",
-        "rows": 475,
+        "rows": 477,
         "pages": 11,
         "total": null,
         "error": null
@@ -3808,9 +3808,9 @@
         "name": "Workindenmark",
         "country": "Denmark",
         "url": "https://workindenmark.jobnet.dk/find-job",
-        "rows": 1823,
+        "rows": 1818,
         "pages": 19,
-        "total": 1823,
+        "total": 1818,
         "error": null
       },
       {
@@ -3848,7 +3848,7 @@
         "name": "NAV arbeidsplassen",
         "country": "Norway",
         "url": "https://arbeidsplassen.nav.no/stillinger?v=6&workLanguage=Engelsk",
-        "rows": 329,
+        "rows": 327,
         "pages": 21,
         "total": null,
         "error": null
@@ -3868,9 +3868,9 @@
         "name": "Work in Finland",
         "country": "Finland",
         "url": "https://www.workinfinland.com/en/jobs",
-        "rows": 1229,
+        "rows": 1228,
         "pages": 13,
-        "total": 1229,
+        "total": 1228,
         "error": null
       },
       {
@@ -3878,7 +3878,7 @@
         "name": "Work in Estonia",
         "country": "Estonia",
         "url": "https://workinestonia.com/job/",
-        "rows": 295,
+        "rows": 294,
         "pages": 26,
         "total": null,
         "error": null
@@ -3908,7 +3908,7 @@
         "name": "Workforce Australia",
         "country": "Australia",
         "url": "https://www.workforceaustralia.gov.au/individuals/jobs/search",
-        "rows": 753,
+        "rows": 757,
         "pages": 12,
         "total": null,
         "error": null
@@ -3968,5 +3968,5 @@
       "Bulgaria"
     ]
   },
-  "checkedAt": "2026-12-26T06:48:34Z"
+  "checkedAt": "2026-12-26T13:50:38Z"
 }
